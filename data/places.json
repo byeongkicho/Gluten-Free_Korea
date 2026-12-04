@@ -21,6 +21,14 @@
     "location": "Seoul, Yongsan-gu (Haebangchon)",
     "addressEn": "59 Sinheung-ro, Yongsan-gu, Seoul",
     "note_ko": "해방촌의 100% 비건 레스토랑. 메뉴에 글루텐프리·견과류프리 표시가 있음. GF 옵션: 부리또볼, 랩, 파스타, 라임파이, 캐럿케이크, 브라우니 등. 전용 GF 시설은 아니므로 교차오염 가능성 있음.",
+    "visits": "Not visited — we read the shop's own menu in September 2026.",
+    "visits_ko": "방문하지 않았습니다. 2026년 9월에 가게 메뉴를 확인했습니다.",
+    "details": [
+      "The gluten-free labels are the shop's, not our test — reading a menu is not checking an ingredient."
+    ],
+    "details_ko": [
+      "글루텐프리 표시는 가게가 붙인 것이고 우리가 확인한 것이 아닙니다. 메뉴를 읽는 것은 재료를 확인하는 것과 다릅니다."
+    ],
     "updatedAt": "2026-11-23",
     "images": [
       "places/vegetus/01",
@@ -409,6 +417,16 @@
     "location": "Seoul, Jongno-gu (Cheongun-dong)",
     "addressEn": "125 Jahamun-ro, Jongno-gu, Seoul",
     "note_ko": "큐레이션된 네이버 저장 목록에서 추가된 한정식 식당입니다. 한식 코스는 간장, 전류 반죽, 밑반찬 등을 통해 밀 성분이 들어갈 수 있으니 재료와 교차오염 여부를 직원에게 꼼꼼히 확인하세요.",
+    "visits": "Not visited — we confirmed the gluten-free course on the menu in September 2026, and have not eaten it.",
+    "visits_ko": "방문하지 않았습니다. 2026년 9월에 메뉴의 글루텐프리 코스를 확인했고, 먹어 보지는 않았습니다.",
+    "details": [
+      "The menu carries a gluten-free course. A set course is easier to make safe than an à la carte order, because the kitchen plans the whole sequence.",
+      "Still a high-effort option: Korean set meals hide wheat in soy sauce, jeon batter and banchan, so confirm item by item with staff."
+    ],
+    "details_ko": [
+      "메뉴에 글루텐프리 코스가 있습니다. 주방이 전체 순서를 미리 짜기 때문에 단품 주문보다 코스가 안전하게 맞추기 쉽습니다.",
+      "그래도 손이 많이 가는 곳입니다. 한식 코스는 간장·전 반죽·반찬에 밀이 숨어 있으니 직원과 하나씩 확인하세요."
+    ],
     "updatedAt": "2026-11-23",
     "images": [
       "places/jihwaja/01"
@@ -440,6 +458,17 @@
     "location": "Seoul, Jongno-gu (Changsin)",
     "addressEn": "1F, 96 Jibong-ro, Jongno-gu, Seoul",
     "note_ko": "창신동 닭강정 가게. 네이버 플레이스에 “Gluten-free 6Day-chicken” 문구가 명시되어 있지만, 실제로 어떤 메뉴/가루/소스가 글루텐프리인지와 기름 공유 여부는 주문 전에 다시 확인하세요.",
+    "verified": "visited",
+    "visits": "Visited November 2025.",
+    "visits_ko": "2025년 11월에 방문했습니다.",
+    "details": [
+      "The shop markets its fried chicken as gluten-free, and rice-flour batter is the draw.",
+      "Rice batter does not settle it on its own: ask which menu items qualify, what is in the seasoning powders and sauces, and whether the frying oil is shared with wheat-battered items."
+    ],
+    "details_ko": [
+      "가게가 프라이드치킨을 글루텐프리로 내세우며, 쌀가루 반죽이 이 집의 특징입니다.",
+      "쌀 반죽만으로 끝나지 않습니다. 어떤 메뉴가 해당되는지, 양념 가루와 소스에 무엇이 들었는지, 튀김 기름을 밀가루 반죽 메뉴와 같이 쓰는지 물어보세요."
+    ],
     "updatedAt": "2026-11-23",
     "images": [
       "places/6day-chicken/01",
@@ -584,6 +613,17 @@
     "note_ko": "쌀가루 기반 프라이드치킨 프랜차이즈로 여러 지점 운영. 일부 지점은 배달 전용일 수 있으니 방문 전 확인하세요. 일반 후라이드는 보통 글루텐프리이나, 간장·고추장·데리야키 등 소스는 글루텐이 포함될 수 있으니 주문 전 재료와 교차오염 여부를 직원에게 확인하세요.",
     "images": [
       "places/ssal-tongdak-rice-fried-chicken-dangsan/01"
+    ],
+    "verified": "visited",
+    "visits": "Visited; the month was not recorded.",
+    "visits_ko": "방문했지만 날짜는 기록하지 않았습니다.",
+    "details": [
+      "A franchise, and branches set their own kitchen practice — what holds at one branch may not hold at another.",
+      "Rice batter does not help if the frying oil is shared with wheat-battered items; ask before you order."
+    ],
+    "details_ko": [
+      "프랜차이즈라 지점마다 주방 운영이 다릅니다. 한 지점에서 확인한 내용이 다른 지점에도 맞는다고 볼 수 없습니다.",
+      "튀김 기름을 밀가루 반죽 메뉴와 같이 쓰면 쌀 반죽도 소용이 없습니다. 주문 전에 물어보세요."
     ],
     "updatedAt": "2026-11-23"
   },
@@ -912,6 +952,15 @@
     "location": "Seoul, Seodaemun-gu (Yeonhui-dong)",
     "addressEn": "2F, 53 Yeonhui-ro 11ga-gil, Seodaemun-gu, Seoul",
     "note_ko": "신촌 인근 레스토랑으로 팬케이크 포함 글루텐프리 브런치 옵션 제공. 알레르기에 대해 직원이 친절하게 응대하지만, 방문 시 구체적인 메뉴 항목과 교차오염 여부를 꼭 확인하세요. 2층이며 엘리베이터 없음.",
+    "verified": "visited",
+    "visits": "Two visits: January and March 2026.",
+    "visits_ko": "두 번 방문했습니다: 2026년 1월과 3월.",
+    "details": [
+      "One of the easier gluten-free brunches in the city — but confirm the specific items and cross-contact handling before you order."
+    ],
+    "details_ko": [
+      "서울에서 글루텐프리 브런치를 먹기 쉬운 편에 속하는 곳입니다. 다만 주문 전에 구체적인 메뉴와 교차 접촉 처리 방식은 확인하세요."
+    ],
     "updatedAt": "2026-11-23",
     "images": [
       "places/grain-seoul/02",

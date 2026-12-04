@@ -177,9 +177,9 @@
 
 ## 현재 상태
 
-- **마지막 업데이트:** 2026-12-04 17:29
+- **마지막 업데이트:** 2026-12-04 17:32
 - **작업자:** Claude Code
-- **마지막 커밋:** `320cb44` feat(places): 매장별 색인 해제(indexable) + 12월 계획 1페이지
+- **마지막 커밋:** `315dd33` docs(plan): 첫 주 A-1·A-2 체크포인트 + 12/5 push 승인 항목
 - **브랜치:** main
 - **CI:** 🟢 **Harness Eval 9-28부터 8연속 success**(마지막 10-22 `1476152` · 9-07~9-27 실패는 9-28 `gate-overrides` 도입으로 복구 — 상단 9-28) · Deploy 🟢(마지막 10-22) — 10-27 `gh run list` 확인. ⚠️ 단 **로컬 `eval-runner`는 7/8** — `harness-001` freshness가 선재 이슈로 빨갛고, **CI는 임계값 5.0 회귀 판정이라 이걸 잡지 않는다**. 이전 기록 8/8 — content-001 포함 전원 녹색 (5편 PASS). baseline 갱신됨(`content-001,1,1`), 이제부터 회귀 감지가 실제로 작동한다
 - **✅ 이미지 79/79 resolve** (`node scripts/check-images.mjs live`, 08-20 확인) — "알려진 이슈"에 남아 있던 **cafe-pepper 404 4건은 08-07 `c53196b`로 이미 해소된 스테일 항목**이었다(원인은 `build_places`가 `.jpg` 원본까지 스캔해 없는 Cloudinary id를 만든 것, 83→79 참조). 목록에서 제거함. "IG 토큰 만료 추정"도 08-12 재인증(2026-11-10까지)으로 해소 → 제거.
@@ -219,7 +219,7 @@
 ## 알려진 이슈
 
 - About 페이지: EN 개인 서사 있음, KO 미번역 (3편 발행 후 선별 번역 예정)
-- 🔸 **`<title>` 접미사 중복** — `layout.js` 템플릿의 ` | Gluten-Free Korea`가 붙어 글 제목이 77자로 SERP 잘림 + "Gluten-Free" 중복. 사이트 전역, 발행 차단은 아님 (평가자 지적).
+- ~~🔸 `<title>` 접미사 중복~~ → ✅ 이미 해소(12-04 빌드 확인: `SITE_NAME` = 「No Gluten Korea」, 글 제목 51~65자). 남은 것: 홈 `<title>` 77자(「No Gluten Korea \| Gluten-Free Living in Korea — Cooking, Ingredients & Dining」) — SERP 잘림 후보.
 - 🔸 **블로그 글에 이미지 0** — 스낵/라벨 글은 실사 있으면 스니펫·신뢰도 상승 (버터떡 사진과 함께 처리)
 
 ## 컨텍스트 노트
