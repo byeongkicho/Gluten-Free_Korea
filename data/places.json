@@ -487,6 +487,7 @@
       "places/cucciolo-seoul/menu-dessert-2026-10"
     ],
     "verified": "visited",
+    "indexable": true,
     "visits": "Two visits: July 2025, and lunch in October 2026.",
     "visits_ko": "두 번 방문했습니다: 2025년 7월, 그리고 2026년 10월 점심.",
     "details": [
@@ -760,6 +761,7 @@
       "places/monil2-house/07"
     ],
     "verified": "visited",
+    "indexable": true,
     "visits": "Six visits: June, July and September 2025, then June, July and October 2026.",
     "visits_ko": "여섯 번 방문했습니다: 2025년 6·7·9월, 2026년 6·7·10월.",
     "details": [

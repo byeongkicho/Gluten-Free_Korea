@@ -1,4 +1,6 @@
+import places from "@/data/places.json";
 import { getAllPosts } from "@/app/lib/blog";
+import { isIndexable } from "@/app/lib/places";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://noglutenkorea.com";
 
@@ -62,9 +64,17 @@ export default function sitemap() {
     },
   ];
 
-  // 매장 상세는 sitemap에서 뺀다 — 페이지 레벨에서도 noindex다
-  // (app/place/[slug]/page.js 참조). 디렉터리 진입점은 /places 와 /area/* 가
-  // 맡는다. 매장별 고유 콘텐츠가 충분해지면 둘 다 되돌릴 것.
+  // 매장 상세는 기본적으로 sitemap 에서 뺀다 — 페이지 레벨에서도 noindex 다
+  // (app/place/[slug]/page.js 참조). 고유 내용을 채워 `indexable: true` 를 단
+  // 매장만 넣는다(isIndexable — 페이지 robots 와 같은 기준).
+  const placeRoutes = (Array.isArray(places) ? places : [])
+    .filter((place) => place?.slug && isIndexable(place))
+    .map((place) => ({
+      url: `${base}/place/${place.slug}`,
+      lastModified: buildDate,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    }));
 
   const areaRoutes = ["seoul", "gyeonggi", "cheonan"].map((area) => ({
     url: `${base}/area/${area}`,
@@ -80,5 +90,5 @@ export default function sitemap() {
     priority: post.pillar ? 0.95 : 0.85,
   }));
 
-  return [...staticRoutes, ...areaRoutes, ...blogRoutes];
+  return [...staticRoutes, ...areaRoutes, ...blogRoutes, ...placeRoutes];
 }

@@ -56,3 +56,11 @@ export function listablePlaces(list) {
     ? list.filter((place) => !isClosed(place) && !isUnverified(place))
     : [];
 }
+
+// 매장 상세 색인. 2026-08-18 부터 전부 noindex 였다(템플릿 반복 = AdSense thin
+// content 반려). 매장 고유 내용을 채운 곳만 overrides.json 에 `indexable: true`
+// 를 달아 하나씩 되돌린다 — 판단은 매장마다 사람이 한다(임계값 자동화 ✗).
+// 닫힘·미확인은 표시가 있어도 색인하지 않는다.
+export function isIndexable(place) {
+  return place?.indexable === true && !isClosed(place) && !isUnverified(place);
+}
