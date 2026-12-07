@@ -8,9 +8,9 @@ const AREAS = {
     nameEn: "Seoul",
     nameKo: "서울",
     descEn:
-      "Gluten-free restaurants, cafes, and bakeries in Seoul, from Yongsan to Mapo — each with what we checked and when.",
+      "Gluten-free restaurants, cafes, and bakeries in Seoul, from Yongsan to Mapo — with dated notes on the places we have checked.",
     descKo:
-      "서울의 글루텐프리 레스토랑, 카페, 베이커리. 용산부터 마포까지, 매장마다 무엇을 언제 확인했는지 함께 적었습니다.",
+      "서울의 글루텐프리 레스토랑, 카페, 베이커리. 용산부터 마포까지, 직접 확인한 곳은 무엇을 언제 확인했는지 적었습니다.",
   },
   gyeonggi: {
     nameEn: "Gyeonggi",

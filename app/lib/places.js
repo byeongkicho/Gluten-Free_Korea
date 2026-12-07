@@ -64,7 +64,9 @@ export function isIndexable(place) {
 }
 
 // 「매장에서 물었을 때 글루텐프리라고 들었다」 — 운영자가 실제로 가서 물어본 곳만.
-// overrides.json 의 `askedInShop`(영문 시기 구) · `askedInShop_ko` 가 있으면 참이다.
+// overrides.json 의 `askedInShop`(영문) · `askedInShop_ko` 가 있으면 참이다. 값은 문장 뒤
+// 괄호에 들어가는 「날짜가 남은 기록」이다(방문 기간 · 기록한 달 · 현장 촬영한 달) —
+// 물어본 날을 모르면 지어내지 않고 기록에 있는 일을 그대로 적는다.
 // 안전 보증이 아니라 들은 사실의 기록이다. 예전 "Dedicated GF" 태그·배지를 대체한다
 // (docs/DECISIONS.md 2026-12-07).
 export function toldGlutenFreeInShop(place) {

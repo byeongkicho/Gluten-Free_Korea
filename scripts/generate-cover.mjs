@@ -49,12 +49,11 @@ function createOverlaySvg(place) {
   );
   const cx = SIZE / 2; // center x
 
-  const isDedicated =
-    DEDICATED_SLUGS.has(place.slug) ||
-    place.note?.toLowerCase().includes("dedicated") ||
-    place.note?.toLowerCase().includes("100%");
-  const badge = isDedicated ? "DEDICATED GLUTEN-FREE" : "GLUTEN-FREE FRIENDLY";
-  const badgeColor = isDedicated ? "#4ADE80" : "#FBBF24";
+  // 초록 배지 = 운영자가 매장에서 글루텐프리라고 들은 곳(askedInShop)만. v2 와 같은 조건이다
+  // (2026-12-07 · 「DEDICATED GLUTEN-FREE」 배지와 note 낱말 추정을 걷었다).
+  const toldInShop = typeof place.askedInShop === "string" && place.askedInShop.trim() !== "";
+  const badge = toldInShop ? "TOLD GLUTEN-FREE IN SHOP" : "GLUTEN-FREE FRIENDLY";
+  const badgeColor = toldInShop ? "#4ADE80" : "#FBBF24";
   const badgeWidth = badge.length * 15 + 40;
 
   return `<svg width="${SIZE}" height="${SIZE}" xmlns="http://www.w3.org/2000/svg">
@@ -88,14 +87,6 @@ function createOverlaySvg(place) {
   <text x="${SIZE - 44}" y="50" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="rgba(255,255,255,0.5)" text-anchor="end">noglutenkorea.com</text>
 </svg>`;
 }
-
-// Slugs that should always show "DEDICATED GLUTEN-FREE"
-const DEDICATED_SLUGS = new Set([
-  "237-pizza",
-  "cafe-rebirths",
-  "monil2-house",
-  // feeke, sisemdal-atelier, x-ake: 미방문 미확인 → 확인 후 추가
-]);
 
 async function generateCover(place) {
   const srcImage = path.join(imagesDir, place.slug, "01.webp");

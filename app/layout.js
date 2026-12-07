@@ -51,7 +51,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://noglutenkorea.com";
 const gaId = "G-Z9FQ9CNJJN";
 const defaultTitle = `${SITE_NAME} | 한국 글루텐프리 레스토랑 & 카페 가이드`;
 const defaultDescription =
-  "Find gluten-free restaurants, cafes, and bakeries across Korea. Places with dated notes on what we checked, maps, and Korean phrases for celiac and gluten-sensitive travelers.";
+  "Find gluten-free restaurants, cafes, and bakeries across Korea. Dated notes on the places we have checked, maps, and Korean phrases for celiac and gluten-sensitive travelers.";
 const defaultOgImage = "/og-default.png";
 
 export const metadata = {

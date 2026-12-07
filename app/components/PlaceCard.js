@@ -16,9 +16,7 @@ function getCardGradient(tags, type, toldInShop) {
   return { bg: "from-slate-400/15 via-gray-300/10 to-zinc-400/10", emoji: "📍" };
 }
 
-function getTagClass() {
-  return "rounded px-2 py-0.5 text-[11px] border border-rim text-muted";
-}
+const TAG_CLASS = "rounded px-2 py-0.5 text-[11px] border border-rim text-muted";
 
 function formatDistance(distanceKm) {
   if (typeof distanceKm !== "number" || Number.isNaN(distanceKm)) return null;
@@ -167,7 +165,7 @@ export default function PlaceCard({ place, priority = false }) {
         {/* Tags */}
         <div className="mt-4 flex flex-wrap gap-1.5">
           {sortTags(place.tags).slice(0, 3).map((tag) => (
-            <span key={tag} className={getTagClass(tag)}>
+            <span key={tag} className={TAG_CLASS}>
               <span className="lang-en">{tag}</span>
               <span className="lang-ko">{TAG_MAP[tag] || tag}</span>
             </span>

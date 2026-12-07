@@ -52,7 +52,10 @@
     "naverMapUrl": "https://map.naver.com/p/entry/place/1295145460",
     "website": "https://feeke.co.kr/",
     "instagram": "https://www.instagram.com/feeke.coffee.cake/",
-    "sources": [],
+    "sources": [
+      "Shop website https://feeke.co.kr/ meta description (read 2026-12-07)",
+      "Shop Instagram @feeke.coffee.cake profile text (read 2026-12-05)"
+    ],
     "naverPlaceId": "1295145460",
     "lat": 35.25603,
     "lng": 128.6357883,
@@ -300,7 +303,7 @@
     "name": "sisemdal atelier",
     "type": "Cafe",
     "address": "서울 성북구 보문로30길 74-1",
-    "note": "Hanok dessert cafe near Sungshin Women's University. We have not visited. By the shop's own Instagram, it introduced rice-flour cakes in April 2024, by April 2025 said all its cakes use rice sheets, and says nothing it bakes uses wheat flour. In posts published the same day in September 2025 it labelled its rice financiers gluten-free but its rice galettes \"no wheat flour, low gluten\", and its granola is baked with oats and comes in a misugaru (roasted mixed-grain powder) flavour. Ask about the item you want before you order.",
+    "note": "Hanok dessert cafe near Sungshin Women's University. We have not visited. By the shop's own Instagram, it introduced rice-flour cakes in April 2024, by April 2025 said all its cakes use rice sheets, and in March 2026 said its cakes, granola and cookies are all made without wheat flour. In posts published the same day in September 2025 it labelled its rice financiers gluten-free but its rice galettes \"no wheat flour, low gluten\", and its granola is baked with oats and comes in a misugaru (roasted mixed-grain powder) flavour. Ask about the item you want before you order.",
     "tags": [
       "Cafe",
       "Dessert"
@@ -311,7 +314,8 @@
     "instagram": "https://www.instagram.com/sisemdal_atelier/",
     "sources": [
       "User curated Naver save list (2026-03-23)",
-      "Naver Place 1930937320"
+      "Naver Place 1930937320",
+      "Shop Instagram @sisemdal_atelier (captions read 2026-12-05): rice cakes introduced https://www.instagram.com/reel/C5UdhurP2Ok/ (2024-04-04) · all cakes on rice sheets https://www.instagram.com/p/DIXuJkepGTx/ (2025-04-13) · rice financier 'gluten-free' https://www.instagram.com/p/DPN4G1bk3GC/ and galette 'low gluten' https://www.instagram.com/p/DPN2DpYE4us/ (2025-09-30) · granola with oats and misugaru https://www.instagram.com/p/DPN67tqk-dY/ (2025-09-30) · no wheat flour https://www.instagram.com/p/DV7pTD_k5v3/ (2026-03-16)"
     ],
     "naverPlaceId": "1930937320",
     "lat": 37.5908147,
@@ -331,7 +335,7 @@
     "nameEn": "Sisemdal Atelier",
     "location": "Seoul, Seongbuk-gu (Sungshin Women's Univ.)",
     "addressEn": "74-1 Bomun-ro 30-gil, Seongbuk-gu, Seoul",
-    "note_ko": "성신여대 인근 한옥 디저트 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램에 따르면 2024년 4월에 쌀가루 케이크를 처음 내놓았고, 2025년 4월에는 케이크가 모두 쌀 시트라고 했으며, 굽는 제품에 밀가루를 쓰지 않는다고 합니다. 2025년 9월 같은 날 올린 게시물에서 쌀 휘낭시에는 「글루텐프리」, 쌀 갈레트는 「no 밀가루, 로우 글루텐」으로 적었고, 그래놀라는 오트밀로 굽고 미숫가루 맛이 있습니다. 드실 품목은 주문 전에 직원에게 확인하세요.",
+    "note_ko": "성신여대 인근 한옥 디저트 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램에 따르면 2024년 4월에 쌀가루 케이크를 처음 내놓았고, 2025년 4월에는 케이크가 모두 쌀 시트라고 했으며, 2026년 3월에는 케이크·그래놀라·쿠키 모두 밀가루 없이 만든다고 했습니다. 2025년 9월 같은 날 올린 게시물에서 쌀 휘낭시에는 「글루텐프리」, 쌀 갈레트는 「no 밀가루, 로우 글루텐」으로 적었고, 그래놀라는 오트밀로 굽고 미숫가루 맛이 있습니다. 드실 품목은 주문 전에 직원에게 확인하세요.",
     "updatedAt": "2026-11-23",
     "images": [
       "places/sisemdal-atelier/01"
@@ -342,7 +346,7 @@
     "name": "Angbearbake",
     "type": "Cafe",
     "address": "서울 마포구 성미산로29길 14",
-    "note": "Dessert cafe in Yeonnam. We asked in the shop in September 2026 and were told the whole menu is gluten-free — not a gluten-free line inside a wheat kitchen. Rice-flour egg scones are the signature. One flight up; daily 12:00-21:00. Shared equipment is still worth asking about if you have celiac disease.",
+    "note": "Dessert cafe in Yeonnam. We asked in the shop and were told the whole menu is gluten-free (noted September 2026). The shop's Instagram also describes itself as selling only gluten-free desserts (post of 16 March 2026). Rice-flour egg scones are the signature. One flight up; daily 12:00-21:00. Shared equipment is still worth asking about if you have celiac disease.",
     "tags": [
       "Cafe",
       "Dessert"
@@ -354,7 +358,8 @@
     "sources": [
       "User curated Naver save list (2026-03-23)",
       "Naver Place 2065218107",
-      "Owner confirmation (2026-09-08) + Instagram @angbear.bake bio"
+      "Owner confirmation (2026-09-08) + Instagram @angbear.bake bio",
+      "Shop Instagram: sells only gluten-free desserts — https://www.instagram.com/p/DV7tZdYEi6-/ (2026-03-16)"
     ],
     "naverPlaceId": "2065218107",
     "lat": 37.5647429,
@@ -370,9 +375,9 @@
     "nameEn": "Ang Bear Bake",
     "location": "Seoul, Mapo-gu (Yeonnam)",
     "addressEn": "2F, 14 Seongmisan-ro 29-gil, Mapo-gu, Seoul",
-    "note_ko": "연남동의 디저트 카페. 2026년 9월 매장에서 물었을 때, 밀가루를 쓰는 주방 한켠이 아니라 전 메뉴가 글루텐프리라고 들었다. 쌀가루 에그 스콘이 대표 메뉴다. 건물 2층, 매일 12:00~21:00. 셀리악병이 있다면 기구를 어떻게 다루는지는 확인해두는 편이 좋다.",
-    "askedInShop": "September 2026",
-    "askedInShop_ko": "2026년 9월",
+    "note_ko": "연남동의 디저트 카페. 매장에서 물었을 때 전 메뉴가 글루텐프리라고 들었다(2026년 9월 기록). 가게 인스타그램도 글루텐프리 디저트만 판매한다고 소개한다(2026년 3월 16일 게시물). 쌀가루 에그 스콘이 대표 메뉴다. 건물 2층, 매일 12:00~21:00. 셀리악병이 있다면 기구를 어떻게 다루는지는 확인해두는 편이 좋다.",
+    "askedInShop": "noted September 2026",
+    "askedInShop_ko": "2026년 9월 기록",
     "updatedAt": "2026-11-23",
     "images": [
       "places/ang-bear-bake/01"
@@ -540,7 +545,7 @@
     "name": "237Pizza",
     "type": "Restaurant",
     "address": "서울 용산구 이태원로 237",
-    "note": "A gluten-free pizza shop in Hannam (B1) with made-to-order pies. Its in-store menu carried the GFCO certified gluten-free mark alongside Caputo Fioreglut gluten-free flour (photographed on site, June 2025) — as far as we know the only GFCO-certified gluten-free pizza in Korea.",
+    "note": "A gluten-free pizza shop in Hannam (B1) with made-to-order pies. Its in-store menu carried the GFCO certified gluten-free mark alongside Caputo Fioreglut gluten-free flour (photographed on site, June 2025); we could not re-verify the certification in the GFCO directory in August 2026.",
     "tags": [
       "Pizza"
     ],
@@ -560,12 +565,12 @@
     "nameEn": "237 Pizza",
     "location": "Seoul, Yongsan-gu (Hannam)",
     "addressEn": "237 Itaewon-ro, Yongsan-gu, Seoul",
-    "note_ko": "한남동 지하 1층의 글루텐프리 피자 전문점. 매장 메뉴판에 GFCO 인증 마크와 카푸토 피오레글루트 글루텐프리 밀가루가 함께 표기돼 있습니다(2025년 6월 현장 촬영). 우리가 아는 한 국내 유일의 GFCO 인증 글루텐프리 피자입니다.",
-    "askedInShop": "June 2025",
-    "askedInShop_ko": "2025년 6월",
+    "note_ko": "한남동 지하 1층의 글루텐프리 피자 가게. 매장 메뉴판에 GFCO 인증 마크와 카푸토 피오레글루트 글루텐프리 밀가루가 함께 표기돼 있었습니다(2025년 6월 현장 촬영). 2026년 8월에는 GFCO 디렉터리에서 이 인증을 다시 확인하지 못했습니다.",
+    "askedInShop": "on-site menu photographed June 2025",
+    "askedInShop_ko": "2025년 6월 현장 메뉴판 촬영",
     "status": "unverified",
-    "statusNote": "Temporarily closed — confirmed September 2026, not just unconfirmed. A Korean food blogger writing on 3 September 2026 opens by describing the Hannam shop's closure while looking for a replacement, and the official site (237pizza.com) has been returning a server error since August 2026. It was shut for remodelling when we last visited in summer 2026. We have not been able to reach anyone to ask whether it is coming back.\n\nPlease don't make the trip on this listing. If you pass by and find it open, tell us at contact@noglutenkorea.com or @noglutenkorea and we'll restore the entry the same day — this is the only GFCO-certified gluten-free pizza we know of in Korea, and we would rather have it back than right.",
-    "statusNote_ko": "휴업 중 — 2026년 9월 확인. 미확인이 아니라 확인된 휴업입니다. 2026년 9월 3일 작성된 국내 블로그 글이 \"이태원 237 피자의 휴업\"을 전제로 대체 매장을 찾아다닌 내용으로 시작하고, 공식 사이트(237pizza.com)는 2026년 8월부터 서버 오류로 응답하지 않습니다. 2026년 여름 마지막 방문 때도 리모델링 휴업이었습니다. 재개 여부는 연락이 닿지 않아 확인하지 못했습니다.\n\n이 항목만 보고 찾아가지 마세요. 혹시 지나다 문이 열려 있는 걸 보시면 contact@noglutenkorea.com 이나 @noglutenkorea 로 알려주세요. 확인되는 대로 당일에 되살리겠습니다. 국내에서 우리가 아는 유일한 GFCO 인증 글루텐프리 피자라, 맞는 것보다 돌아오는 편이 낫습니다.",
+    "statusNote": "Temporarily closed — confirmed September 2026, not just unconfirmed. A Korean food blogger writing on 3 September 2026 opens by describing the Hannam shop's closure while looking for a replacement, and the official site (237pizza.com) has been returning a server error since August 2026. It was shut for remodelling when we last visited in summer 2026. We have not been able to reach anyone to ask whether it is coming back.\n\nPlease don't make the trip on this listing. If you pass by and find it open, tell us at contact@noglutenkorea.com or @noglutenkorea and we'll restore the entry the same day — this is the only gluten-free pizzeria we know of in Korea, and we would rather have it back than right.",
+    "statusNote_ko": "휴업 중 — 2026년 9월 확인. 미확인이 아니라 확인된 휴업입니다. 2026년 9월 3일 작성된 국내 블로그 글이 \"이태원 237 피자의 휴업\"을 전제로 대체 매장을 찾아다닌 내용으로 시작하고, 공식 사이트(237pizza.com)는 2026년 8월부터 서버 오류로 응답하지 않습니다. 2026년 여름 마지막 방문 때도 리모델링 휴업이었습니다. 재개 여부는 연락이 닿지 않아 확인하지 못했습니다.\n\n이 항목만 보고 찾아가지 마세요. 혹시 지나다 문이 열려 있는 걸 보시면 contact@noglutenkorea.com 이나 @noglutenkorea 로 알려주세요. 확인되는 대로 당일에 되살리겠습니다. 국내에서 우리가 아는 유일한 글루텐프리 피자 가게라, 맞는 것보다 돌아오는 편이 낫습니다.",
     "updatedAt": "2026-11-23",
     "images": [
       "places/237-pizza/01",
@@ -631,7 +636,7 @@
     "name": "Cafe rebirth",
     "type": "Cafe",
     "address": "경기 평택시 고덕여염4로 41",
-    "note": "Cake cafe in Pyeongtaek (Godeok). We have not visited. On Instagram the shop has described its range as \"all products gluten-free\" (전 제품 글루텐프리); the latest post we found saying so is dated 2 October 2025. Its posts from 2022–2023 list oat flour among the flours it blends, and a December 2025 post announces an oatmeal pudding. Ask whether the oats are certified gluten-free and how cross-contact is handled before you order.",
+    "note": "Cake cafe in Pyeongtaek (Godeok). We have not visited. On Instagram the shop has described its range as \"all products gluten-free\" (전 제품 글루텐프리); the latest post we found saying so is dated 2 October 2025. Its posts from 2022–2023 list oat flour among the flours it blends, and it has posted oatmeal desserts since (for example an oatmeal pudding in December 2025). Ask whether the oats are certified gluten-free and how cross-contact is handled before you order.",
     "tags": [
       "Cafe"
     ],
@@ -640,7 +645,8 @@
     "website": "",
     "instagram": "http://instagram.com/cafe_rebirth",
     "sources": [
-      "naver-place-instagram"
+      "naver-place-instagram",
+      "Shop Instagram @cafe_rebirth (captions read 2026-12-05): 'all products gluten-free' https://www.instagram.com/p/DPUEIC_Ek2d/ (2025-10-02) · oat flour in the blend https://www.instagram.com/p/CbjPiIivkLj/ (2022-03-26), https://www.instagram.com/p/Csu84sVL7Bx/ (2023-05-27) · oatmeal pudding https://www.instagram.com/p/DSb0FpVEg12/ (2025-12-19)"
     ],
     "naverPlaceId": "1312707678",
     "lat": 37.0452933,
@@ -656,7 +662,7 @@
     "nameEn": "Cafe Rebirths",
     "location": "Gyeonggi, Pyeongtaek (Godeok)",
     "addressEn": "41 Godeok-yeoyeom 4-ro, Pyeongtaek, Gyeonggi-do",
-    "note_ko": "경기 평택 고덕의 케이크 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램은 「전 제품 글루텐프리」라고 소개해 왔습니다(저희가 찾은 가장 최근 게시물은 2025년 10월 2일). 2022~2023년 게시물에는 배합하는 가루에 귀리가루가 들어 있다고 적혀 있고, 2025년 12월 게시물에는 오트밀 푸딩이 나옵니다. 귀리가 글루텐프리 인증 제품인지, 교차오염은 어떻게 관리하는지 주문 전에 직원에게 확인하세요.",
+    "note_ko": "경기 평택 고덕의 케이크 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램은 「전 제품 글루텐프리」라고 소개해 왔습니다(저희가 찾은 가장 최근 게시물은 2025년 10월 2일). 2022~2023년 게시물에는 배합하는 가루에 귀리가루가 들어 있다고 적혀 있고, 그 뒤로도 오트밀 디저트를 올립니다(예: 2025년 12월 오트밀 푸딩). 귀리가 글루텐프리 인증 제품인지, 교차오염은 어떻게 관리하는지 주문 전에 직원에게 확인하세요.",
     "updatedAt": "2026-11-23",
     "images": [
       "places/cafe-rebirths/03",
