@@ -39,9 +39,9 @@ export default function AboutPage() {
 
           <p>
             <strong className="text-fg">No Gluten Korea</strong> is a community-driven guide
-            to gluten-free dining in Korea. Where we have checked something
-            ourselves, we write down what and when, so people with celiac disease,
-            gluten sensitivity, and wheat allergies can decide for themselves.
+            to gluten-free dining in Korea. Our notes say what we checked and when,
+            so people with celiac disease, gluten sensitivity, and wheat allergies
+            can decide for themselves.
           </p>
 
           <p>
@@ -51,10 +51,10 @@ export default function AboutPage() {
           </p>
 
           <p>
-            We have not been to every place listed here. Where we visited, asked in
-            the shop, or read the shop&apos;s own posts, the page says so, with the date
-            when we have it. Pages without such a note are listings we have not
-            checked ourselves yet. Always confirm again when you go.
+            We have not been to every place listed here, and not every visit is
+            written up yet. When a page says we visited, asked in the shop, or read
+            the shop&apos;s own posts, it gives the date when we have it. Treat a page
+            without such a note as unconfirmed, and always check again when you go.
           </p>
 
           <h2 className="text-lg font-semibold text-fg pt-2">What We Offer</h2>
@@ -106,8 +106,8 @@ export default function AboutPage() {
           <p>
             <strong className="text-fg">No Gluten Korea</strong>는
             한국의 글루텐프리 외식 정보를 모은 커뮤니티 기반 가이드입니다.
-            직접 확인한 곳은 무엇을 언제 확인했는지 적어, 셀리악병·글루텐 민감증·밀
-            알레르기가 있는 분들이 스스로 판단할 수 있게 돕습니다.
+            확인한 내용에는 무엇을 언제 확인했는지를 함께 적어, 셀리악병·글루텐
+            민감증·밀 알레르기가 있는 분들이 스스로 판단할 수 있게 돕습니다.
           </p>
 
           <p>
@@ -117,10 +117,10 @@ export default function AboutPage() {
           </p>
 
           <p>
-            등록된 모든 매장을 가 본 것은 아닙니다. 방문했거나 매장에서 물어봤거나
-            가게 게시물을 읽은 곳은 페이지에 그렇게 적고, 날짜가 남아 있으면 날짜도
-            적습니다. 그런 설명이 없는 페이지는 아직 저희가 직접 확인하지 못한
-            곳입니다. 방문할 때 꼭 다시 확인하세요.
+            등록된 모든 매장을 가 본 것은 아니고, 가 본 곳도 아직 다 적지는
+            못했습니다. 방문했다·매장에서 물어봤다·가게 게시물을 읽었다고 적힌
+            페이지에는 날짜가 남아 있으면 날짜도 적습니다. 그런 설명이 없는 페이지는
+            확인되지 않은 정보로 보시고, 방문할 때 꼭 다시 확인하세요.
           </p>
 
           <h2 className="text-lg font-semibold text-fg pt-2">제공 서비스</h2>
