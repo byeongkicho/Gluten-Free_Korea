@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import dynamic from "next/dynamic";
-import { TYPE_MAP } from "@/app/lib/places";
+import { TYPE_MAP, toldGlutenFreeInShop } from "@/app/lib/places";
 import { trackEvent } from "@/app/lib/analytics";
 import PlaceCard from "./PlaceCard";
 
@@ -135,9 +135,9 @@ export default function PlaceFilter({ places }) {
   const afterGfLevel =
     gfLevel === "All"
       ? afterDistrict
-      : gfLevel === "Dedicated GF"
-        ? afterDistrict.filter((p) => p.tags?.includes("Dedicated GF"))
-        : afterDistrict.filter((p) => !p.tags?.includes("Dedicated GF"));
+      : gfLevel === "Told in shop"
+        ? afterDistrict.filter((p) => toldGlutenFreeInShop(p))
+        : afterDistrict.filter((p) => !toldGlutenFreeInShop(p));
   const afterType =
     active === "All"
       ? afterGfLevel
@@ -533,14 +533,14 @@ export default function PlaceFilter({ places }) {
         {/* GF Level */}
         <div>
           <p className="mb-2.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-faint">
-            <span className="lang-en">Gluten-Free Level</span>
-            <span className="lang-ko">글루텐프리 수준</span>
+            <span className="lang-en">How we know</span>
+            <span className="lang-ko">근거</span>
           </p>
           <div className="flex flex-wrap gap-1.5">
             {[
               { value: "All", en: "All", ko: "전체" },
-              { value: "Dedicated GF", en: "Dedicated GF", ko: "전용 GF" },
-              { value: "GF Friendly", en: "GF-Friendly", ko: "GF 메뉴 있음" },
+              { value: "Told in shop", en: "Told GF in shop", ko: "매장에서 들음" },
+              { value: "Other", en: "Other places", ko: "그 외" },
             ].map((opt) => (
               <button
                 key={opt.value}

@@ -2,25 +2,21 @@ import Image from "next/image";
 import Link from "next/link";
 import { trackEvent } from "@/app/lib/analytics";
 import { cloudinaryUrl } from "@/app/lib/cloudinary";
-import { TYPE_MAP, TAG_MAP, sortTags } from "@/app/lib/places";
+import { TYPE_MAP, TAG_MAP, sortTags, toldGlutenFreeInShop } from "@/app/lib/places";
 import CopyButton from "./CopyButton";
 
-function getCardGradient(tags, type) {
-  const isDedicatedGF = tags?.includes("Dedicated GF");
+function getCardGradient(tags, type, toldInShop) {
   const isPizza = tags?.includes("Pizza") || type === "Pizza";
   const isCafe = type === "Cafe" || type === "Bakery" || tags?.includes("Bakery");
 
-  if (isDedicatedGF) return { bg: "from-emerald-500/20 via-green-400/15 to-teal-500/10", emoji: "✨" };
+  if (toldInShop) return { bg: "from-emerald-500/20 via-green-400/15 to-teal-500/10", emoji: "✨" };
   if (isPizza) return { bg: "from-red-500/20 via-orange-400/15 to-amber-500/10", emoji: "🍕" };
   if (isCafe) return { bg: "from-pink-400/20 via-rose-300/15 to-fuchsia-400/10", emoji: "☕" };
   if (type === "Restaurant") return { bg: "from-amber-500/20 via-orange-400/15 to-yellow-500/10", emoji: "🍽️" };
   return { bg: "from-slate-400/15 via-gray-300/10 to-zinc-400/10", emoji: "📍" };
 }
 
-function getTagClass(tag) {
-  if (tag === "Dedicated GF") {
-    return "rounded px-2 py-0.5 text-[11px] font-semibold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 ring-1 ring-emerald-300/50 dark:ring-emerald-600/40";
-  }
+function getTagClass() {
   return "rounded px-2 py-0.5 text-[11px] border border-rim text-muted";
 }
 
@@ -43,13 +39,14 @@ export default function PlaceCard({ place, priority = false }) {
   const distanceLabel = formatDistance(place.distanceKm);
   const copyText = [place.name || place.nameEn, place.address].filter(Boolean).join("\n");
 
-  const gradient = getCardGradient(place.tags, place.type);
+  const toldInShop = toldGlutenFreeInShop(place);
+  const gradient = getCardGradient(place.tags, place.type, toldInShop);
   const hasImage = place.images?.length > 0;
 
-  const gfBadge = place.tags?.includes("Dedicated GF") ? (
+  const gfBadge = toldInShop ? (
     <span className="absolute right-3 top-3 z-10 rounded-full bg-emerald-500 px-2 py-0.5 text-[10px] font-bold text-white shadow-sm">
-      <span className="lang-en">Dedicated GF</span>
-      <span className="lang-ko">전문점</span>
+      <span className="lang-en">Told GF in shop</span>
+      <span className="lang-ko">매장에서 GF라 들음</span>
     </span>
   ) : null;
 

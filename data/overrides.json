@@ -245,10 +245,9 @@
     "type": "Bakery",
     "location": "Gyeongnam, Changwon (Dogye-dong)",
     "addressEn": "46 Dogye-ro 4beon-gil, Uichang-gu, Changwon, Gyeongnam",
-    "note": "Dedicated gluten-free rice dessert brand. All products made with 100% domestic Korean rice flour — rice madeleines, mochi rice cookies, rice bread. Has both offline store and online shop.",
-    "note_ko": "글루텐프리 쌀 디저트 전문 브랜드. 100% 국내산 쌀가루로 만든 쌀 마들렌, 모찌쌀쿠키, 쌀빵 등. 오프라인 매장 + 온라인몰 운영.",
+    "note": "Rice dessert shop in Changwon that also sells online. We have not visited. Its website describes the range as \"gluten-free handmade desserts made only with 100% domestic rice flour\", and its Instagram profile reads \"GLUTEN FREE DESSERTS • COFFEE\" (both checked December 2026) — rice madeleines, mochi rice cookies, rice scones. Ask how cross-contact is handled before you order.",
+    "note_ko": "창원의 쌀 디저트 가게로 온라인몰도 운영합니다. 저희는 아직 가 보지 않았습니다. 가게 홈페이지는 「100% 국내산 쌀가루로만 만드는 글루텐프리 수제 디저트」라고 소개하고, 인스타그램 소개글에는 「GLUTEN FREE DESSERTS • COFFEE」라고 적혀 있습니다(둘 다 2026년 12월 확인). 쌀 마들렌, 모찌쌀쿠키, 쌀 스콘 등을 팝니다. 교차오염을 어떻게 관리하는지는 주문 전에 확인하세요.",
     "tags": [
-      "Dedicated GF",
       "Bakery",
       "Dessert"
     ],
@@ -262,10 +261,9 @@
     "coverImage": "03.webp",
     "location": "Gyeonggi, Pyeongtaek (Godeok)",
     "addressEn": "41 Godeok-yeoyeom 4-ro, Pyeongtaek, Gyeonggi-do",
-    "note": "Fully gluten-free cafe in the Pyeongtaek (Godeok) area. Recommended: seasonal fruit cake. Ample parking available. Still confirm any seasonal/menu changes and cross-contact handling with staff on visit.",
-    "note_ko": "경기 평택 고덕 지역의 완전 글루텐프리 카페. 추천 메뉴: 계절 과일 케이크. 주차 가능. 시즌별 메뉴 변경 및 교차오염 여부는 방문 시 직원에게 확인하세요.",
+    "note": "Cake cafe in Pyeongtaek (Godeok). We have not visited. On Instagram the shop has described its cakes as \"all products gluten-free\" (전 제품 글루텐프리 — most recently on 2 October 2025), and it also posts oatmeal desserts (most recently in December 2025). Ask whether the oats are certified gluten-free and how cross-contact is handled before you order.",
+    "note_ko": "경기 평택 고덕의 케이크 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램은 케이크를 「전 제품 글루텐프리」라고 소개해 왔고(가장 최근 2025년 10월 2일), 오트밀 디저트도 올립니다(가장 최근 2025년 12월). 귀리가 글루텐프리 인증 제품인지, 교차오염은 어떻게 관리하는지 주문 전에 직원에게 확인하세요.",
     "tags": [
-      "Dedicated GF",
       "Cafe"
     ]
   },
@@ -336,10 +334,11 @@
     "type": "Bakery",
     "location": "Seoul, Mapo-gu (Yeonnam)",
     "addressEn": "9 Sungmisan-ro 26-gil, Mapo-gu, Seoul",
-    "note": "Celiac-friendly bakery and cafe in Yeonnam known for gluten-free breads and desserts; confirm daily availability and handling with staff before ordering.",
-    "note_ko": "연남동의 셀리악 친화 베이커리·카페. 글루텐프리 빵과 디저트로 알려져 있습니다. 주문 전에 그날 나온 품목과 취급 방식을 직원에게 확인하세요.",
+    "note": "Bakery and cafe in Yeonnam known for gluten-free breads and desserts; confirm daily availability and handling with staff before ordering.",
+    "note_ko": "연남동의 베이커리·카페. 글루텐프리 빵과 디저트로 알려져 있습니다. 주문 전에 그날 나온 품목과 취급 방식을 직원에게 확인하세요.",
+    "askedInShop": "six visits, June 2025 – October 2026",
+    "askedInShop_ko": "2025년 6월~2026년 10월, 여섯 번 방문",
     "tags": [
-      "Dedicated GF",
       "Bread",
       "Dessert"
     ],
@@ -393,10 +392,11 @@
     "type": "Dining",
     "location": "Seoul, Yongsan-gu (Hannam)",
     "addressEn": "237 Itaewon-ro, Yongsan-gu, Seoul",
-    "note": "A dedicated gluten-free pizza shop in Hannam (B1) with made-to-order pies. Its in-store menu carries the GFCO certified gluten-free mark alongside Caputo Fioreglut gluten-free flour (photographed on site, June 2025) — as far as we know the only GFCO-certified gluten-free pizza in Korea.",
-    "note_ko": "한남동 지하 1층의 글루텐프리 전용 피자 전문점. 매장 메뉴판에 GFCO 인증 마크와 카푸토 피오레글루트 글루텐프리 밀가루가 함께 표기돼 있습니다(2025년 6월 현장 촬영). 우리가 아는 한 국내 유일의 GFCO 인증 글루텐프리 피자입니다.",
+    "note": "A gluten-free pizza shop in Hannam (B1) with made-to-order pies. Its in-store menu carried the GFCO certified gluten-free mark alongside Caputo Fioreglut gluten-free flour (photographed on site, June 2025) — as far as we know the only GFCO-certified gluten-free pizza in Korea.",
+    "note_ko": "한남동 지하 1층의 글루텐프리 피자 전문점. 매장 메뉴판에 GFCO 인증 마크와 카푸토 피오레글루트 글루텐프리 밀가루가 함께 표기돼 있습니다(2025년 6월 현장 촬영). 우리가 아는 한 국내 유일의 GFCO 인증 글루텐프리 피자입니다.",
+    "askedInShop": "June 2025",
+    "askedInShop_ko": "2025년 6월",
     "tags": [
-      "Dedicated GF",
       "Pizza"
     ],
     "website": "https://www.237pizza.com/",
@@ -461,12 +461,11 @@
     "type": "Cafe",
     "location": "Seoul, Seongbuk-gu (Sungshin Women's Univ.)",
     "addressEn": "74-1 Bomun-ro 30-gil, Seongbuk-gu, Seoul",
-    "note": "Hanok dessert cafe near Sungshin Women's University. Naver Place menus explicitly mark multiple items as rice-based GF cakes and granola; still reconfirm daily menu availability and handling before ordering.",
-    "note_ko": "성신여대 인근 한옥 디저트 카페. 네이버 플레이스 메뉴에 여러 케이크와 그래놀라가 [쌀, GF]로 표기되어 있지만, 당일 판매 메뉴와 교차오염 여부는 주문 전에 다시 확인하세요.",
+    "note": "Hanok dessert cafe near Sungshin Women's University. We have not visited. By the shop's own Instagram, it introduced rice-flour cakes in April 2024, by April 2025 said all its cakes use rice sheets, and says nothing it bakes uses wheat flour. In posts published the same day in September 2025 it labelled its rice financiers gluten-free but its rice galettes \"no wheat flour, low gluten\", and its granola is baked with oats and comes in a misugaru (roasted mixed-grain powder) flavour. Ask about the item you want before you order.",
+    "note_ko": "성신여대 인근 한옥 디저트 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램에 따르면 2024년 4월에 쌀가루 케이크를 처음 내놓았고, 2025년 4월에는 케이크가 모두 쌀 시트라고 했으며, 굽는 제품에 밀가루를 쓰지 않는다고 합니다. 2025년 9월 같은 날 올린 게시물에서 쌀 휘낭시에는 「글루텐프리」, 쌀 갈레트는 「no 밀가루, 로우 글루텐」으로 적었고, 그래놀라는 오트밀로 굽고 미숫가루 맛이 있습니다. 드실 품목은 주문 전에 직원에게 확인하세요.",
     "tags": [
       "Cafe",
-      "Dessert",
-      "Dedicated GF"
+      "Dessert"
     ],
     "sources": [
       "User curated Naver save list (2026-03-23)",
@@ -479,10 +478,11 @@
     "type": "Cafe",
     "location": "Seoul, Mapo-gu (Yeonnam)",
     "addressEn": "2F, 14 Seongmisan-ro 29-gil, Mapo-gu, Seoul",
-    "note": "Dedicated gluten-free dessert cafe in Yeonnam — the whole menu, not a gluten-free line inside a wheat kitchen (confirmed by the site owner, September 2026). Rice-flour egg scones are the signature. One flight up; daily 12:00-21:00. Shared equipment is still worth asking about if you have celiac disease.",
-    "note_ko": "연남동의 글루텐프리 전용 디저트 카페. 밀가루를 쓰는 주방 한켠이 아니라 전 메뉴가 글루텐프리다(2026년 9월 운영자 확인). 쌀가루 에그 스콘이 대표 메뉴다. 건물 2층, 매일 12:00~21:00. 셀리악병이 있다면 기구를 어떻게 다루는지는 확인해두는 편이 좋다.",
+    "note": "Dessert cafe in Yeonnam. We asked in the shop in September 2026 and were told the whole menu is gluten-free — not a gluten-free line inside a wheat kitchen. Rice-flour egg scones are the signature. One flight up; daily 12:00-21:00. Shared equipment is still worth asking about if you have celiac disease.",
+    "note_ko": "연남동의 디저트 카페. 2026년 9월 매장에서 물었을 때, 밀가루를 쓰는 주방 한켠이 아니라 전 메뉴가 글루텐프리라고 들었다. 쌀가루 에그 스콘이 대표 메뉴다. 건물 2층, 매일 12:00~21:00. 셀리악병이 있다면 기구를 어떻게 다루는지는 확인해두는 편이 좋다.",
+    "askedInShop": "September 2026",
+    "askedInShop_ko": "2026년 9월",
     "tags": [
-      "Dedicated GF",
       "Cafe",
       "Dessert"
     ],

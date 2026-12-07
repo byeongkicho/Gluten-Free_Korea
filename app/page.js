@@ -1,7 +1,7 @@
 import Link from "next/link";
 import places from "@/data/places.json";
 import { getPublishedPosts } from "@/app/lib/blog";
-import { listablePlaces } from "@/app/lib/places";
+import { listablePlaces, toldGlutenFreeInShop } from "@/app/lib/places";
 import FeaturedPlaces from "@/app/components/FeaturedPlaces";
 
 import { SITE_NAME } from "@/app/lib/site";
@@ -55,14 +55,13 @@ export default function HomePage() {
   const safePlaces = listablePlaces(places).filter((p) => p?.slug);
   const posts = getPublishedPosts().slice(0, 6);
 
-  // Featured restaurants: lead with Dedicated GF spots (the most differentiated),
-  // then fill with the rest, up to 6. Full directory lives at /places.
-  const dedicated = safePlaces.filter(
-    (p) => Array.isArray(p.tags) && p.tags.includes("Dedicated GF")
-  );
+  // Featured places: lead with the ones where we asked in the shop and were told
+  // the menu is gluten-free, then fill with the rest, up to 6. Full directory
+  // lives at /places.
+  const toldInShop = safePlaces.filter((p) => toldGlutenFreeInShop(p));
   const featured = [
-    ...dedicated,
-    ...safePlaces.filter((p) => !dedicated.includes(p)),
+    ...toldInShop,
+    ...safePlaces.filter((p) => !toldInShop.includes(p)),
   ].slice(0, 6);
 
   const websiteJsonLd = {

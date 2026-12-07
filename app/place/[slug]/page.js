@@ -6,7 +6,7 @@ import ImageLightbox from "@/app/components/ImageLightbox";
 import TrackedExternalLink from "@/app/components/TrackedExternalLink";
 import { cloudinaryUrl } from "@/app/lib/cloudinary";
 import places from "@/data/places.json";
-import { TYPE_MAP, sortTags, isClosed, isUnverified, isIndexable } from "@/app/lib/places";
+import { TYPE_MAP, sortTags, isClosed, isUnverified, isIndexable, toldGlutenFreeInShop } from "@/app/lib/places";
 import { getPostsLinkingToPlace } from "@/app/lib/blog";
 
 function getValidatedPlaces() {
@@ -230,7 +230,7 @@ export default async function PlaceDetailPage({ params }) {
                 name: place.nameEn || place.name,
                 type: displayTypeEn,
                 location: place.location,
-                isDedicatedGF: place.tags?.includes("Dedicated GF"),
+                toldInShop: toldGlutenFreeInShop(place),
               }}
             />
           );
@@ -315,11 +315,7 @@ export default async function PlaceDetailPage({ params }) {
               {sortTags(place.tags).map((tag) => (
                 <span
                   key={tag}
-                  className={
-                    tag === "Dedicated GF"
-                      ? "rounded px-2.5 py-1 text-xs font-semibold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 ring-1 ring-emerald-300/50 dark:ring-emerald-600/40"
-                      : "rounded border border-rim px-2.5 py-1 text-xs text-muted"
-                  }
+                  className="rounded border border-rim px-2.5 py-1 text-xs text-muted"
                 >
                   {tag}
                 </span>
@@ -462,10 +458,10 @@ export default async function PlaceDetailPage({ params }) {
               <span className="lang-ko">💡 방문 팁</span>
             </h2>
             <ul className="mt-3 space-y-2 text-sm leading-relaxed text-muted">
-              {place.tags.includes("Dedicated GF") && (
+              {toldGlutenFreeInShop(place) && (
                 <li>
-                  <span className="lang-en">✨ This is a dedicated gluten-free establishment — safer for celiac visitors.</span>
-                  <span className="lang-ko">✨ 글루텐프리 전문점으로, 셀리악병 환자에게 더 안전합니다.</span>
+                  <span className="lang-en">🗣️ When we asked in the shop, we were told it is gluten-free ({place.askedInShop}). If you have celiac disease, please confirm again before you eat.</span>
+                  <span className="lang-ko">🗣️ 매장에서 확인했을 때 글루텐프리라고 들었습니다({place.askedInShop_ko || place.askedInShop}). 셀리악이신 분은 드시기 전에 다시 한번 확인해 주세요.</span>
                 </li>
               )}
               {place.tags.includes("Pizza") && (
@@ -486,7 +482,7 @@ export default async function PlaceDetailPage({ params }) {
                   <span className="lang-ko">🍞 밀가루 제품과 같은 오븐을 사용하는지 확인하세요.</span>
                 </li>
               )}
-              {place.tags.includes("Restaurant") && !place.tags.includes("Dedicated GF") && (
+              {place.tags.includes("Restaurant") && !toldGlutenFreeInShop(place) && (
                 <li>
                   <span className="lang-en">🍽️ Ask staff about shared fryers, oils, and cooking utensils.</span>
                   <span className="lang-ko">🍽️ 튀김기/기름/조리도구 공유 여부를 직원에게 확인하세요.</span>

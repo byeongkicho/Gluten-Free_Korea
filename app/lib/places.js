@@ -5,7 +5,6 @@ export const TYPE_MAP = {
 };
 
 export const TAG_PRIORITY = [
-  "Dedicated GF",
   "Restaurant",
   "Cafe",
   "Bakery",
@@ -15,7 +14,6 @@ export const TAG_PRIORITY = [
 ];
 
 export const TAG_MAP = {
-  "Dedicated GF": "전문점",
   Restaurant: "음식점",
   Cafe: "카페",
   Bakery: "베이커리",
@@ -63,4 +61,12 @@ export function listablePlaces(list) {
 // 닫힘·미확인은 표시가 있어도 색인하지 않는다.
 export function isIndexable(place) {
   return place?.indexable === true && !isClosed(place) && !isUnverified(place);
+}
+
+// 「매장에서 물었을 때 글루텐프리라고 들었다」 — 운영자가 실제로 가서 물어본 곳만.
+// overrides.json 의 `askedInShop`(영문 시기 구) · `askedInShop_ko` 가 있으면 참이다.
+// 안전 보증이 아니라 들은 사실의 기록이다. 예전 "Dedicated GF" 태그·배지를 대체한다
+// (docs/DECISIONS.md 2026-12-07).
+export function toldGlutenFreeInShop(place) {
+  return typeof place?.askedInShop === "string" && place.askedInShop.trim() !== "";
 }

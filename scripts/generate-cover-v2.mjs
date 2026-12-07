@@ -9,7 +9,8 @@
  *     않는다(IG User Media 레퍼런스: "Must be within a 4:5 to 1.91:1 range").
  *   - 글자는 가운데 3:4 안전영역(폭 1012) 안에 둔다 — 격자 미리보기가 좌우를 자른다.
  *   - 위에 검색 의도 훅("Gluten-Free in Seoul"). 상호만으로는 여행자가 무슨 글인지 모른다.
- *   - 배지 색은 v1 과 같다(초록 = DEDICATED, 노랑 = FRIENDLY) — 기존 게시물과 이어지게.
+ *   - 배지 색은 v1 과 같다(초록 = 매장에서 글루텐프리라고 들은 곳, 노랑 = FRIENDLY) — 기존 게시물과 이어지게.
+ *     초록 배지 문구는 2026-12-07 「DEDICATED GLUTEN-FREE」 → 「TOLD GLUTEN-FREE IN SHOP」(DECISIONS).
  *
  * Usage:
  *   node scripts/generate-cover-v2.mjs cover <slug> <source.jpg> --hook "Gluten-Free in Seoul" \
@@ -55,9 +56,9 @@ function displayName(place) {
   return name || raw;
 }
 
-function overlaySvg({ hook, name, area, dedicated }) {
-  const badge = dedicated ? "DEDICATED GLUTEN-FREE" : "GLUTEN-FREE FRIENDLY";
-  const badgeColor = dedicated ? "#4ADE80" : "#FBBF24";
+function overlaySvg({ hook, name, area, toldInShop }) {
+  const badge = toldInShop ? "TOLD GLUTEN-FREE IN SHOP" : "GLUTEN-FREE FRIENDLY";
+  const badgeColor = toldInShop ? "#4ADE80" : "#FBBF24";
   // 좌우 여백 약 20px — v1(4월) 배지와 같은 숨통. 15+44 는 글자가 테두리에 붙었다(10-20 평가)
   const bw = badge.length * 17 + 40;
   return `<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
@@ -95,7 +96,7 @@ async function cover(slug, src, opts) {
     hook: opts.hook,
     name: displayName(place),
     area: opts.area,
-    dedicated: (place.tags || []).includes("Dedicated GF"),
+    toldInShop: typeof place.askedInShop === "string" && place.askedInShop.trim() !== "",
   });
 
   await fs.mkdir(outputDir, { recursive: true });

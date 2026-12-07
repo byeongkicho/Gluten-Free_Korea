@@ -75,8 +75,8 @@ export default function ImageLightbox({ images, alt, overlay }) {
           {overlay && (
             <div className="pointer-events-none absolute inset-0 flex flex-col justify-end rounded-2xl bg-gradient-to-t from-black/70 via-black/20 to-transparent p-4 sm:p-6">
               <div className="flex items-center gap-2">
-                <span className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider ${overlay.isDedicatedGF ? "bg-emerald-500/90 text-white" : "bg-amber-400/90 text-neutral-900"}`}>
-                  {overlay.isDedicatedGF ? "Dedicated Gluten-Free" : "Gluten-Free Friendly"}
+                <span className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider ${overlay.toldInShop ? "bg-emerald-500/90 text-white" : "bg-amber-400/90 text-neutral-900"}`}>
+                  {overlay.toldInShop ? "Told gluten-free in shop" : "Gluten-Free Friendly"}
                 </span>
               </div>
               <h2 className="mt-1.5 font-display text-xl font-semibold leading-tight text-white drop-shadow-lg sm:text-2xl">
