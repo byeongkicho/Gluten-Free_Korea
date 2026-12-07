@@ -84,8 +84,8 @@ export default function PlacesPage() {
           </p>
           <div className="mt-4 flex flex-wrap items-center gap-3">
             <p className="text-sm font-medium text-fg">
-              <span className="lang-en">{safePlaces.length} verified places</span>
-              <span className="lang-ko">검증된 장소 {safePlaces.length}곳</span>
+              <span className="lang-en">{safePlaces.length} places listed</span>
+              <span className="lang-ko">등록된 장소 {safePlaces.length}곳</span>
             </p>
             <span className="hidden text-rim sm:inline">|</span>
             <Link href="/guide" className="text-sm font-medium text-accent transition-opacity hover:opacity-70">

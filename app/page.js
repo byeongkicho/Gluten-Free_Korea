@@ -93,12 +93,12 @@ export default function HomePage() {
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
             <span className="lang-en">
               Practical, first-hand guides to eating gluten-free in Korea —
-              cooking at home, sourcing safe ingredients, reading labels, and
-              finding restaurants you can trust.
+              cooking at home, sourcing ingredients, reading labels, and
+              finding restaurants.
             </span>
             <span className="lang-ko">
               한국에서 글루텐프리로 먹고사는 법을 직접 경험으로 정리합니다 —
-              집밥 요리, 안전한 식재료 소싱, 라벨 읽기, 믿을 만한 식당 찾기까지.
+              집밥 요리, 식재료 소싱, 라벨 읽기, 식당 찾기까지.
             </span>
           </p>
           <div className="mt-4 flex flex-wrap items-center gap-3">

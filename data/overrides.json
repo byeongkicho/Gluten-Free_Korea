@@ -18,11 +18,11 @@
     "visits": "Not visited — we confirmed the gluten-free course on the menu in September 2026, and have not eaten it.",
     "visits_ko": "방문하지 않았습니다. 2026년 9월에 메뉴의 글루텐프리 코스를 확인했고, 먹어 보지는 않았습니다.",
     "details": [
-      "The menu carries a gluten-free course. A set course is easier to make safe than an à la carte order, because the kitchen plans the whole sequence.",
+      "The menu carries a gluten-free course. A set course is easier to keep gluten-free than an à la carte order, because the kitchen plans the whole sequence.",
       "Still a high-effort option: Korean set meals hide wheat in soy sauce, jeon batter and banchan, so confirm item by item with staff."
     ],
     "details_ko": [
-      "메뉴에 글루텐프리 코스가 있습니다. 주방이 전체 순서를 미리 짜기 때문에 단품 주문보다 코스가 안전하게 맞추기 쉽습니다.",
+      "메뉴에 글루텐프리 코스가 있습니다. 주방이 전체 순서를 미리 짜기 때문에 단품 주문보다 코스가 글루텐프리로 맞추기 쉽습니다.",
       "그래도 손이 많이 가는 곳입니다. 한식 코스는 간장·전 반죽·반찬에 밀이 숨어 있으니 직원과 하나씩 확인하세요."
     ]
   },
@@ -261,8 +261,8 @@
     "coverImage": "03.webp",
     "location": "Gyeonggi, Pyeongtaek (Godeok)",
     "addressEn": "41 Godeok-yeoyeom 4-ro, Pyeongtaek, Gyeonggi-do",
-    "note": "Cake cafe in Pyeongtaek (Godeok). We have not visited. On Instagram the shop has described its cakes as \"all products gluten-free\" (전 제품 글루텐프리 — most recently on 2 October 2025), and it also posts oatmeal desserts (most recently in December 2025). Ask whether the oats are certified gluten-free and how cross-contact is handled before you order.",
-    "note_ko": "경기 평택 고덕의 케이크 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램은 케이크를 「전 제품 글루텐프리」라고 소개해 왔고(가장 최근 2025년 10월 2일), 오트밀 디저트도 올립니다(가장 최근 2025년 12월). 귀리가 글루텐프리 인증 제품인지, 교차오염은 어떻게 관리하는지 주문 전에 직원에게 확인하세요.",
+    "note": "Cake cafe in Pyeongtaek (Godeok). We have not visited. On Instagram the shop has described its range as \"all products gluten-free\" (전 제품 글루텐프리); the latest post we found saying so is dated 2 October 2025. Its posts from 2022–2023 list oat flour among the flours it blends, and a December 2025 post announces an oatmeal pudding. Ask whether the oats are certified gluten-free and how cross-contact is handled before you order.",
+    "note_ko": "경기 평택 고덕의 케이크 카페. 저희는 아직 가 보지 않았습니다. 가게 인스타그램은 「전 제품 글루텐프리」라고 소개해 왔습니다(저희가 찾은 가장 최근 게시물은 2025년 10월 2일). 2022~2023년 게시물에는 배합하는 가루에 귀리가루가 들어 있다고 적혀 있고, 2025년 12월 게시물에는 오트밀 푸딩이 나옵니다. 귀리가 글루텐프리 인증 제품인지, 교차오염은 어떻게 관리하는지 주문 전에 직원에게 확인하세요.",
     "tags": [
       "Cafe"
     ]

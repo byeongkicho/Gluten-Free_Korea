@@ -8,9 +8,9 @@ const AREAS = {
     nameEn: "Seoul",
     nameKo: "서울",
     descEn:
-      "Discover gluten-free restaurants, cafes, and bakeries in Seoul. From dedicated GF spots in Yongsan to hidden gems in Mapo — find safe places to eat.",
+      "Gluten-free restaurants, cafes, and bakeries in Seoul, from Yongsan to Mapo — each with what we checked and when.",
     descKo:
-      "서울의 글루텐프리 레스토랑, 카페, 베이커리를 찾아보세요. 용산의 전문점부터 마포의 숨은 맛집까지.",
+      "서울의 글루텐프리 레스토랑, 카페, 베이커리. 용산부터 마포까지, 매장마다 무엇을 언제 확인했는지 함께 적었습니다.",
   },
   gyeonggi: {
     nameEn: "Gyeonggi",

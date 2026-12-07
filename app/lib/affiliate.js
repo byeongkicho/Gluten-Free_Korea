@@ -23,8 +23,8 @@ export const COUPANG_PRODUCTS = [
     program: "coupang",
     title: { en: "[Ad] Gluten-Free Soy Sauce / Tamari", ko: "[광고] 글루텐프리 간장 (타마리)" },
     note: {
-      en: "Tamari-style soy sauce brewed without wheat — safe for most GF diets",
-      ko: "밀 없이 양조된 타마리 간장 — 대부분의 글루텐프리 식단에 적합",
+      en: "Tamari-style soy sauce brewed without wheat — read the label before you buy",
+      ko: "밀 없이 양조된 타마리 간장 — 구매 전 라벨을 확인하세요",
     },
   },
   {

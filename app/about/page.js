@@ -1,6 +1,6 @@
 export const metadata = {
   title: "About",
-  description: "About No Gluten Korea — helping celiac and gluten-sensitive people find safe dining options across Korea.",
+  description: "About No Gluten Korea — dated, first-hand notes on eating gluten-free in Korea, for celiac and gluten-sensitive people.",
   alternates: { canonical: "/about" },
 };
 
@@ -27,7 +27,7 @@ export default function AboutPage() {
           <p>
             Learning to cook gluten-free Korean food from scratch took a long time.
             Finding ingredients we could actually use took longer. Finding restaurants
-            and cafes where she could safely order — that&apos;s an ongoing project,
+            and cafes where she could order — that&apos;s an ongoing project,
             and it&apos;s basically what this site is.
           </p>
 
@@ -39,8 +39,9 @@ export default function AboutPage() {
 
           <p>
             <strong className="text-fg">No Gluten Korea</strong> is a community-driven guide
-            to gluten-free dining in Korea. We help people with celiac disease,
-            gluten sensitivity, and wheat allergies find safe places to eat.
+            to gluten-free dining in Korea. We write down what we checked at each
+            place, and when, so people with celiac disease, gluten sensitivity, and
+            wheat allergies can decide for themselves.
           </p>
 
           <p>
@@ -50,14 +51,15 @@ export default function AboutPage() {
           </p>
 
           <p>
-            We personally visit and verify each restaurant, cafe, and bakery listed on
-            this site. Every listing includes safety notes, gluten-free menu details,
-            and practical tips to help you dine with confidence.
+            We have not been to every place listed here. Each page says how we know
+            what it says — a visit and the month, a question we asked in the shop, or
+            the shop&apos;s own posts with dates — alongside menu details and practical
+            tips. Always confirm again when you go.
           </p>
 
           <h2 className="text-lg font-semibold text-fg pt-2">What We Offer</h2>
           <ul className="list-disc pl-6 space-y-1">
-            <li>Verified gluten-free restaurant listings across Korea</li>
+            <li>Gluten-free restaurant, cafe and bakery listings across Korea, each with how we know</li>
             <li>Safety notes and menu guidance for each place</li>
             <li>A comprehensive gluten-free safety guide for Korea</li>
             <li>Korean phrases to communicate your dietary needs</li>
@@ -104,8 +106,8 @@ export default function AboutPage() {
           <p>
             <strong className="text-fg">No Gluten Korea</strong>는
             한국의 글루텐프리 외식 정보를 모은 커뮤니티 기반 가이드입니다.
-            셀리악병, 글루텐 민감증, 밀 알레르기가 있는 분들이
-            안전하게 외식할 수 있도록 돕습니다.
+            매장마다 무엇을 언제 확인했는지 적어, 셀리악병·글루텐 민감증·밀 알레르기가
+            있는 분들이 스스로 판단할 수 있게 돕습니다.
           </p>
 
           <p>
@@ -115,14 +117,14 @@ export default function AboutPage() {
           </p>
 
           <p>
-            이 사이트에 등록된 모든 레스토랑, 카페, 베이커리는
-            직접 방문하여 확인한 곳입니다. 각 매장에 안전 안내,
-            글루텐프리 메뉴 정보, 실용적인 팁을 제공합니다.
+            등록된 모든 매장을 가 본 것은 아닙니다. 매장 페이지마다 그 내용을 어떻게
+            알게 됐는지(방문한 달, 매장에서 물어본 것, 가게 게시물과 날짜)를 적고,
+            메뉴 정보와 실용적인 팁을 함께 싣습니다. 방문할 때 꼭 다시 확인하세요.
           </p>
 
           <h2 className="text-lg font-semibold text-fg pt-2">제공 서비스</h2>
           <ul className="list-disc pl-6 space-y-1">
-            <li>검증된 글루텐프리 매장 리스트 (전국)</li>
+            <li>글루텐프리 매장 리스트(전국) — 매장마다 근거 표기</li>
             <li>매장별 안전 안내 및 메뉴 가이드</li>
             <li>한국 글루텐프리 생활 종합 가이드</li>
             <li>외식 시 유용한 한국어 표현</li>

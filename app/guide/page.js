@@ -121,8 +121,8 @@ export default function GuidePage() {
               <span className="lang-ko">튀김류 — 같은 기름을 공유하는 경우가 많음</span>
             </li>
             <li>
-              <span className="lang-en">Tteok (rice cakes) — usually safe, but confirm</span>
-              <span className="lang-ko">떡 — 보통 안전하지만 반드시 확인</span>
+              <span className="lang-en">Tteok (rice cakes) — usually rice-based, but confirm</span>
+              <span className="lang-ko">떡 — 보통 쌀로 만들지만 반드시 확인</span>
             </li>
             <li>
               <span className="lang-en">Ramyeon broth — typically contains wheat</span>
@@ -298,8 +298,8 @@ export default function GuidePage() {
           {/* Convenience store safe picks */}
           <div className="mt-5">
             <p className="text-xs font-semibold uppercase tracking-wider text-faint">
-              <span className="lang-en">Convenience store — generally safer picks</span>
-              <span className="lang-ko">편의점 — 비교적 안전한 선택지</span>
+              <span className="lang-en">Convenience store — usually made without wheat (still read the label)</span>
+              <span className="lang-ko">편의점 — 보통 밀이 들어가지 않는 것(라벨은 확인)</span>
             </p>
             <ul className="mt-2.5 space-y-2 text-sm leading-relaxed text-muted">
               <li>
@@ -308,11 +308,11 @@ export default function GuidePage() {
               </li>
               <li>
                 <span className="lang-en"><strong className="text-fg">Eggs, bananas, nuts, plain yogurt</strong> — naturally GF</span>
-                <span className="lang-ko"><strong className="text-fg">삶은 계란, 바나나, 견과류, 플레인 요거트</strong> — 자연식품으로 안전</span>
+                <span className="lang-ko"><strong className="text-fg">삶은 계란, 바나나, 견과류, 플레인 요거트</strong> — 원래 글루텐이 없는 식품</span>
               </li>
               <li>
-                <span className="lang-en"><strong className="text-fg">Rice cakes (떡)</strong> — usually safe, but always check the label</span>
-                <span className="lang-ko"><strong className="text-fg">떡</strong> — 보통 안전하지만 라벨 확인 필수</span>
+                <span className="lang-en"><strong className="text-fg">Rice cakes (떡)</strong> — usually rice-based, but always check the label</span>
+                <span className="lang-ko"><strong className="text-fg">떡</strong> — 보통 쌀로 만들지만 라벨 확인 필수</span>
               </li>
               <li>
                 <span className="lang-en"><strong className="text-fg">Corn chips (옥수수칩)</strong> — check label, some are GF</span>
