@@ -22,6 +22,20 @@ const ALLOWED_KEYS = new Set([
 
 const VALID_STATUS = new Set(["published", "upcoming"]);
 
+// Last content change of posts edited before `updated:` was in use. It lives here
+// because judge records hash the whole .md file, so adding a frontmatter line
+// alone would void every score. From the next edit on, set `updated:` in the
+// post itself (that edit is re-judged anyway); it wins over this table.
+const UPDATED_BACKFILL = {
+  "celiac-travel-korea-guide": "2026-12-23",
+  "gluten-free-butter-tteok": "2026-12-23",
+  "gluten-free-restaurants-seoul": "2026-12-23",
+  "hidden-gluten-korean-food": "2026-09-27",
+  "korean-convenience-store-gf-snacks": "2026-09-07",
+  "korean-gluten-free-phrases": "2026-09-28",
+  "reading-korean-food-labels": "2026-09-28",
+};
+
 function assertPostSchema(post, filename) {
   for (const key of Object.keys(post)) {
     if (!ALLOWED_KEYS.has(key)) {
@@ -57,6 +71,8 @@ export function getAllPosts() {
         content,
         slug: data.slug || f.replace(/\.md$/, ""),
       };
+      const updated = post.updated || UPDATED_BACKFILL[post.slug];
+      if (updated) post.updated = new Date(updated);
       assertPostSchema(post, f);
       return post;
     })

@@ -37,6 +37,12 @@ export const metadata = {
   },
 };
 
+const AREAS = [
+  { slug: "seoul", en: "Seoul", ko: "서울" },
+  { slug: "gyeonggi", en: "Gyeonggi", ko: "경기" },
+  { slug: "cheonan", en: "Cheonan", ko: "천안" },
+];
+
 export default function PlacesPage() {
   const safePlaces = listablePlaces(places).filter((p) => p?.slug);
   const hasPlaces = safePlaces.length > 0;
@@ -93,6 +99,20 @@ export default function PlacesPage() {
               <span className="lang-ko">안전 가이드 보기 →</span>
             </Link>
           </div>
+          <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted">
+            <span className="lang-en">By area:</span>
+            <span className="lang-ko">지역별:</span>
+            {AREAS.map((area) => (
+              <Link
+                key={area.slug}
+                href={`/area/${area.slug}`}
+                className="font-medium text-accent transition-opacity hover:opacity-70"
+              >
+                <span className="lang-en">{area.en}</span>
+                <span className="lang-ko">{area.ko}</span>
+              </Link>
+            ))}
+          </p>
         </section>
 
         {!hasPlaces ? (

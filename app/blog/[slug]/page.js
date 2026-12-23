@@ -143,6 +143,7 @@ export default async function BlogPostPage({ params }) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated || post.date,
     author: { "@type": "Person", name: post.author || "Ki" },
     publisher: {
       "@type": "Organization",
@@ -196,6 +197,7 @@ export default async function BlogPostPage({ params }) {
 
       <p className="mt-3 text-xs text-faint">
         {fmtDate(post.date)}
+        {post.updated ? <> · Updated {fmtDate(post.updated)}</> : null}
         {post.author ? <> · by {post.author}</> : null}
         {!isPublished && (
           <span className="ml-3 rounded-full border border-amber-rim bg-amber-bg px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-fg">
