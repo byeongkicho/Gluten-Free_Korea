@@ -1,3 +1,10 @@
 {
-  "_doc": "Operator-approved publication of a post whose recorded judge gate is FAIL. Read by scripts/check-harness.mjs judgments. An entry counts only while content_sha256 equals both the judged hash and the current file hash — editing the post voids it. Never write scores here; the judgment record stays FAIL and the finding stays open."
+  "_doc": "Operator-approved publication of a post whose recorded judge gate is FAIL. Read by scripts/check-harness.mjs judgments. An entry counts only while content_sha256 equals both the judged hash and the current file hash — editing the post voids it. Never write scores here; the judgment record stays FAIL and the finding stays open.",
+  "gluten-free-restaurants-seoul": {
+    "content_sha256": "7c08214a5e210e10f488674ad9a0a0b122d937c0052236a0f5e0200e1d82aee0",
+    "approved_by": "operator (Ki)",
+    "approved_at": "2026-12-23",
+    "reason": "Published over a FAIL on accuracy-safety by operator decision. The version it replaces still calls 237 Pizza GFCO-certified and Tier 1 'dedicated gluten-free'; this edit withdraws both, since we could not find 237 Pizza in the GFCO directory and what we have is the shops' own word. The post was judged six times on 2026-12-22/23 as it was edited, and each run raised different majors. The operator chose to fix the last known one, judge once more, and publish whatever the result.",
+    "open_finding": "claim_verifiability (major): 6Day Chicken's rice-flour batter is stated without a source; the evidence on file is the window sign. source_recency (major): the four 'told us it is gluten-free' answers carry no date."
+  }
 }

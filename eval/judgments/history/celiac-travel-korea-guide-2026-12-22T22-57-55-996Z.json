@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "a474d64cb5a2d3f8816e2564ea62d6869dbe8f78eef67775cfb82148c071ce0e",
+  "judged_at": "2026-12-22T23:02:12.981Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.354 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 17,
+      "max_points": 20,
+      "score": 8.5,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 2,
+          "max": 3,
+          "note": "첫 200단어 안에서 답을 주긴 하지만, 그 답은 NCGS 기준이고 셀리악 기준 답은 「우리보다 엄격하게」로 유보한 뒤 바로 다음 절로 넘긴다 — 키워드 의도에 대한 우회.",
+          "evidence_quote": "My wife has non-celiac gluten sensitivity (not celiac). Celiac travelers: apply stricter standards than we do."
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "제목 35자 + 렌더 시 접미사 20자 = 55자(<60), 디스크립션 149자(<155), 키워드 「Celiac Travel in Korea」 제목에 포함, 두 필드 간 문구 중복 없음.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "「Tier 1 — Told Us They Are Gluten-Free」·「About My Wife — and Why This Isn't a Strict Celiac Guide」처럼 주장을 담은 제목이 다수라, 제목만 훑어도 논지(셀리악 먼저 → 한계 고백 → 숨은 글루텐 → 3단 등급 → 문구 → 라벨 → 편의점)가 잡힌다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "서울 식당·모닐이네 장소 페이지·문구 가이드·라벨 가이드·편의점 과자 등 6개 이상이 독자가 더 알고 싶어지는 바로 그 지점에 놓였다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 1,
+          "max": 2,
+          "note": "Q3 답이 「In this guide, three」로 시작해 리치 결과로 단독 노출되면 맥락이 끊기고, Q2의 samgyeopsal 주문은 FAQ 블록 밖 본문에서 뒷받침되지 않는다.",
+          "evidence_quote": "In this guide, three: monil2 house in Yeonnam, Seoul (six visits, June 2025 to October 2026)"
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "6회 방문(2025-06~2026-10)·2026-02-14 방문일·Quattro Funghi/churros 같은 실제 주문·참쌀설병 분홍 대 초록 포장의 상반된 라벨·「10% 밀」이라 답한 빵집 주인·GFCO 주장 철회까지, 관찰 사실과 틀렸던 것이 모두 구체적이다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 1,
+          "max": 2,
+          "note": "제품명·법령 조문·비율은 검증 가능할 만큼 정확하지만, 정작 독자가 외워야 할 라벨 어휘(밀·소맥·보리·맥아·엿기름·호밀·원재료명)와 모든 회화 문구에 로마자 표기가 없어 부분적으로만 충족한다.",
+          "evidence_quote": "Romanised Korean is hard to pronounce, and staff often don't recognise it when a traveller tries — so we stopped trying."
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "시행규칙 별표 2(2024-12-30 개정·2026-01-01 시행)·오리온 제품 페이지(2026-08 재확인)·모닐이네 2026-07-17 인스타·블로거 2026-09-03·seiming 2023-10 등 1차 출처를 날짜와 함께 걸었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "「We can't tell you how it works for celiac disease」·「That is one meal」·「field notes, not a database」처럼 방법이 입증 못 하는 범위를 반복해 명시하고, 제휴 링크가 없으며 12월 정정 이력까지 공개한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "My wife has non-celiac gluten sensitivity (not celiac). Celiac travelers: apply stricter standards than we do.",
+          "why": "키워드가 「celiac travel korea」인데 첫 200단어의 실질 답은 NCGS 기준이고, 셀리악 기준 답은 독자에게 「더 엄격하게 하라」고 넘긴 뒤 다음 절로 미룬다. 검색자가 찾는 답이 한 박자 늦게 온다.",
+          "fix": "TL;DR 첫 불릿에 셀리악용 한 줄 결론(예: 「전용 주방 인증은 한국에 사실상 없다 — 매장 확인 + 라벨 전체 읽기가 유일한 방법」)을 넣어, 유보가 아니라 답으로 시작하게 한다."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "In this guide, three: monil2 house in Yeonnam, Seoul (six visits, June 2025 to October 2026)",
+          "why": "FAQ 리치 결과는 글과 분리되어 노출된다. 「In this guide」는 자기 참조라 단독으로 읽히면 어느 글인지 알 수 없고, 답의 신뢰 근거(매장에서 들었다는 점)보다 글 내부 구조가 앞에 온다.",
+          "fix": "「Three shops told us in person that their food is gluten-free:」처럼 자기 참조 없이 시작하도록 고친다."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "Plain salt-grilled samgyeopsal is the simplest order to check",
+          "why": "FAQ 블록 밖 본문에는 samgyeopsal이라는 구체적 주문이 한 번도 나오지 않는다. 본문은 「unseasoned meat」·「Grilled meat, plain rice」 수준에 머물러, 구조화 데이터가 본문보다 더 구체적인 것을 주장하는 모양이 된다.",
+          "fix": "Tier 3 절이나 BBQ 문단에 소금구이 삼겹살을 실제 주문 예시로 한 줄 넣어 FAQ와 본문을 맞춘다."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "Romanised Korean is hard to pronounce, and staff often don't recognise it when a traveller tries — so we stopped trying.",
+          "why": "현장 제시용으로는 타당한 판단이지만, 검색·기억 측면에서는 손해다. 독자는 「bori」·「maega」로 검색하거나 기억하는데 글에는 보리·맥아만 있어, 라벨 어휘가 검색 표면에서 사라지고 음식 명사(Eomuk·Tteokbokki)와 표기 기준도 어긋난다.",
+          "fix": "회화 문구는 복사 버튼 그대로 두되, 라벨 스캔 목록에 한해 「밀 (mil) — wheat」처럼 괄호 로마자를 병기한다. 발음 안내가 아니라 검색·기억용이라고 한 줄 덧붙이면 기존 방침과도 충돌하지 않는다."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "the shop's Instagram posts from 2022–2023 list oat flour in its blend, and it has posted oatmeal desserts since",
+          "why": "다른 주장은 모두 링크와 날짜가 붙었는데 이 대목만 날짜 범위만 있고 링크가 없다. 리벌스에 귀리를 물으라는 권고의 유일한 근거이므로 독자가 확인할 수 없다. GFCO 디렉터리 미등재 건도 같다.",
+          "fix": "해당 인스타 게시물 URL과 조회 일시를 각주로 달고, GFCO 건은 디렉터리 URL과 2026-08 조회 일시를 병기한다."
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "## The One Phrase That Actually Works",
+          "why": "다른 제목들이 내용을 말하는 데 비해 이 제목만 핵심(알레르기 프레이밍)을 감춘다. 제목만 훑는 독자가 이 절의 결론을 가져가지 못하고, 글 전체에서 가장 실용적인 대목이 호기심 유발 문구에 가려진다.",
+          "fix": "「Say It as an Allergy, Not a Preference」처럼 결론을 담은 제목으로 바꾼다."
+        },
+        {
+          "criterion": "trust",
+          "severity": "minor",
+          "quote": "Soy sauce, gochujang, doenjang, and ramyeon are wheat.",
+          "why": "사실 축 문제(다른 심사자 영역)로 기록만 한다 — 본문은 된장을 「traditionally just soybeans, salt, and water」로 쓰는데 TL;DR은 밀이라고 단정해 서로 어긋난다.",
+          "fix": "TL;DR을 「doenjang often」 또는 「commercial doenjang sometimes」로 완화해 본문과 일치시킨다."
+        },
+        {
+          "criterion": "trust",
+          "severity": "minor",
+          "quote": "eating well here has been our joint project for the past year",
+          "why": "사실 축 문제로 기록만 한다 — 본문 방문 기록이 2025-06부터 2026-10까지이고 갱신이 2026-12이므로 「지난 1년」은 실제 기간과 맞지 않는다.",
+          "fix": "「for the past year」를 「since mid-2025」 같은 실제 기간 표현으로 바꾼다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 33670,
+        "cache_read_input_tokens": 158250,
+        "output_tokens": 9777,
+        "output_tokens_details": {
+          "thinking_tokens": 6093
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32238,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 301,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 32238,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 32238
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 96800,
+            "output_tokens": 12144,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 9476,
+            "cache_read_input_tokens": 95244,
+            "cache_creation_input_tokens": 1432,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1432,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 17,
+      "max_points": 20,
+      "score": 8.5,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 2,
+          "max": 4,
+          "note": "안전 판단을 가르지는 않지만 출처도 관찰 표시도 없는 주장이 여러 건 있다(237 사장 셀리악 여부, 리벌스 인스타 내용 무링크, 고래사, 타마리 취급처).",
+          "evidence_quote": "The owner has celiac disease himself"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "제품명·날짜·방문 횟수는 FAQ와 본문이 일관되나, TL;DR의 된장 서술이 본문 서술과 어긋나는 경미한 불일치가 있다.",
+          "evidence_quote": "Soy sauce, gochujang, doenjang, and ramyeon are wheat."
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "현장 메모·매장 구두 답변·타 블로그 인용을 각각 구분해 적고, 그 방법이 증명하지 못하는 범위(인증 아님·패킷 재확인)까지 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 보증이 없고, 공유 그릴·공유 주방·공유 시설 문구를 명시하며, NCGS 기준과 셀리악 기준을 반복해 분리했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "출처 날짜가 붙어 있고 경과 시간이 중요한 곳(프랜차이즈 통화, 2023년 블로그, 법령·제조사 링크 확인 시점)에 노후화가 명시돼 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 알레르기 표시가 밀만 포함한다는 핵심 사실이 정확하고, 밀떡·소맥분·맥아·엿기름 등 용어와 시행규칙 별표2 근거도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2 직결 링크, 제조사 제품 페이지, 인용 블로그, 한국어 질문 스크립트, 손에 든 패킷 확인 지시까지 독자가 스스로 검증할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "major",
+          "quote": "The owner has celiac disease himself",
+          "why": "매장 신뢰도를 높이는 서술인데 출처도 「우리가 들었다」 표시도 없다. 같은 글에서 모닐2하우스 인스타는 날짜와 링크를 붙였으므로 기준이 일관되지 않다.",
+          "fix": "「매장에서 들었다(방문 ○○)」 처럼 관찰로 표시하거나, 사장이 공개한 게시물·인터뷰를 링크한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "the shop's Instagram posts from 2022–2023 list oat flour in its blend",
+          "why": "셀리악 독자가 귀리 질문을 하도록 유도하는 근거인데 해당 게시물 링크가 없다. 모닐2하우스 게시물에는 링크를 달았으므로 독자가 동일하게 대조할 수 없다.",
+          "fix": "해당 2022–2023 게시물 URL과 조회 일시를 각주로 붙인다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "Soy sauce, gochujang, doenjang, and ramyeon are wheat.",
+          "why": "본문은 된장을 「traditionally just soybeans, salt, and water」 로 쓰고 상업 제품만 밀이 들어갈 수 있다고 한정한다. 요약과 본문이 어긋나 내부 일관성이 깨진다.",
+          "fix": "TL;DR 을 「된장은 상업 제품에 밀이 들어갈 수 있다」 로 고쳐 본문과 맞춘다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Ask which cakes are gluten-free that day",
+          "why": "말미 갱신 노트는 각 항목이 「무엇을 들었는지 또는 무엇을 먹었는지」 를 적는다고 했으나, benir 항목에는 들은 내용도 먹은 품목도 없이 방문 월만 있다.",
+          "fix": "benir 에서 실제로 먹은 품목이나 매장에서 들은 답을 한 줄 넣고, 없으면 근거 없음을 명시한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 33801,
+        "cache_read_input_tokens": 158168,
+        "output_tokens": 6474,
+        "output_tokens_details": {
+          "thinking_tokens": 4731
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32238,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 51,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 32238,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 32238
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 96509,
+            "output_tokens": 15608,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 6423,
+            "cache_read_input_tokens": 95203,
+            "cache_creation_input_tokens": 1563,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1563,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 8.5/9.5, accuracy-safety 8.5/9.5"
+  }
+}

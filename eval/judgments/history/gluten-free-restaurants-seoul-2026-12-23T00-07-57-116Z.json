@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-restaurants-seoul",
+  "source_ref": "working-tree",
+  "content_sha256": "7c08214a5e210e10f488674ad9a0a0b122d937c0052236a0f5e0200e1d82aee0",
+  "judged_at": "2026-12-23T00:13:31.798Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.354 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "첫 문장에서 7곳의 상호를 모두 나열하고, 200단어 안에서 '무엇을 근거로 글루텐프리라 말하는가'라는 검색 의도의 핵심까지 답한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "접미사 포함 제목 54자, 설명 137자로 상한 안이고 키워드 3요소가 제목에 모두 들어가며 제목·설명 간 문구 중복이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "소제목이 라벨이 아니라 주장을 담고 있어(티어 구분·폐업·동선·주문법) 제목만 훑어도 글의 논지가 선다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "매장 11곳 상세 페이지와 라벨 읽기·한국어 문구·총괄 가이드 링크가 모두 문맥상 필요한 자리에 붙어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 3개의 모든 주장(6회 방문·2026년 7월 인스타·2025년 11월 간판·2025년 여름 본사 통화·미방문 2곳)이 본문에 대응 근거를 갖고, 각 답이 단독으로도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "방문 월, 주문한 메뉴, 테이블 수, 2층·엘리베이터 없음, 물어보지 못한 질문 3가지, HTTP 500 재확인 날짜까지 1차 관찰이 구체적이고 실패·철회 사례도 드러낸다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "상호·메뉴명·한국어 표기(보리차·맥아·튀김옷·글루텐프리 파스타면 변경)와 시행규칙 별표2·총리령 제2004호까지 독자가 직접 확인 가능한 수준으로 특정했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "인스타그램 게시물 4건, 법제처 별표2, 네이버 블로그, 매장 웹사이트 모두 링크와 게시·시행 날짜가 함께 제시된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "'Honest limits' 절에서 주방 감사를 못 한다는 방법의 한계를 명시하고 GFCO 주장 철회까지 공개했으며, 제휴·상업 링크가 없다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Five we ate at and two we have only read about.",
+          "why": "메타 설명에 gluten-free·Seoul·restaurants 중 어떤 토큰도 없어, SERP 스니펫에서 키워드 볼드 처리가 걸리지 않고 질의 관련성 신호를 잃는다. 길이·중복 조건은 충족하므로 감점 대상은 아니다.",
+          "fix": "첫 문장을 '7 gluten-free restaurants in Seoul: five we ate at, two we have only read about.'처럼 키워드를 앞에 둔 형태로 바꾸되 155자 상한은 유지한다."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "Visited, month not recorded.",
+          "why": "7곳 중 쌀통닭만 방문 시점 근거가 비어 있어, 다른 항목의 '월 단위 날짜' 기준과 대비되며 해당 항목의 1차 경험 신호가 가장 얇다. 정직한 표기라 감점하지 않았다.",
+          "fix": "레포 사진 EXIF나 결제 기록에서 방문 월을 특정해 채우고, 찾지 못하면 '본사 통화(2025년 여름)가 유일한 날짜 근거'라고 한 줄로 범위를 좁혀 적는다."
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "237 Pizza is closed — and this is what it cost us",
+          "why": "폐업한 별개 매장의 내용이 H4로 모닐이네(H3) 하위에 들어가 있어, 헤딩 트리만 보면 237 Pizza가 모닐이네의 하위 항목처럼 읽힌다. 문구 자체는 서술적이라 점수는 유지했다.",
+          "fix": "이 절을 H3로 올려 'Tier 1' H2 직속 형제로 두거나, 'What we lost when 237 Pizza closed'처럼 티어 설명 절로 분리한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 32078,
+        "cache_read_input_tokens": 153603,
+        "output_tokens": 6684,
+        "output_tokens_details": {
+          "thinking_tokens": 4866
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 27591,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2744,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 27591,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 27591
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 91876,
+            "output_tokens": 9403,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 3940,
+            "cache_read_input_tokens": 90597,
+            "cache_creation_input_tokens": 4487,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 4487,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 16,
+      "max_points": 20,
+      "score": 8,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 2,
+          "max": 4,
+          "note": "출처·방문 근거가 달리지 않은 저자 단정이 여러 건 있으나(쌀가루 반죽·\"보통 저글루텐\"·프랜차이즈 지점 관행), 모두 독자를 더 조심하는 쪽으로 밀어 안전 판단을 뒤집지는 않는다.",
+          "evidence_quote": "Korean fried chicken is usually a wheat-batter minefield — but two Seoul shops build the whole concept around rice."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "가게 수·방문 횟수(6회)·티어 집계(5/6, 4곳)·\"1년 넘음\"·요일(2026-09-08=화)까지 모두 맞지만, 근거 표기 방식을 선언한 문장이 쌀통닭 항목과 어긋나는 사소한 내부 불일치가 있다.",
+          "evidence_quote": "Each entry opens with where its claim comes from — a visit of ours, with the month, or an unvisited listing — so you can weigh it yourself."
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "티어 정의가 근거의 종류로 짜여 있고, 각 항목이 출처(방문월·가게 말·메뉴판·간판)로 열리며, \"물어보지 않은 것\" 목록과 GFCO 주장 철회까지 방법의 한계를 명시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대적 안전 보장이 없고, 공용 튀김기·토스터·전·국자까지 교차오염을 항목마다 짚으며, 아내의 NCGS와 셀리악을 명시적으로 분리해 셀리악 위험을 낮춰 말하지 않는다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 1,
+          "max": 2,
+          "note": "1년 지난 6Day 간판·쌀통닭 통화와 3월 메뉴판은 경과를 명시했으나, 이 글의 가장 강한 근거인 티어 1 \"가게가 글루텐프리라고 말했다\"에는 들은 시점이 어디에도 없다.",
+          "evidence_quote": "Four places have told us that: Monil2 House and [Angbearbake](/place/ang-bear-bake) in Yeonnam, [Cafe Rebirth](/place/cafe-rebirths) in Pyeongtaek, and 237 Pizza, which is closed."
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "표시 의무 근거를 고시가 아닌 시행규칙 별표 2로 정확히 짚고 밀만 의무·보리와 호밀은 비의무임을 밝히며, 범위를 포장식품으로 한정한 점과 보리차·맥아·간장 용어 처리가 모두 옳다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표 직결 링크·가게 인스타 게시물·237pizza.com 상태 확인 날짜·보리/맥아 지목 질문·\"주문 전 메뉴 표기가 남아 있는지 확인\"까지 독자가 직접 검증할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "major",
+          "quote": "Korean fried chicken is usually a wheat-batter minefield — but two Seoul shops build the whole concept around rice.",
+          "why": "6Day Chicken에 대해 제시된 근거는 창문의 글루텐프리 간판뿐인데, 반죽이 쌀가루라는 조성 자체는 출처 없이 단정된다. 같은 절의 \"Rice-flour batter is the draw\" 도 같은 문제다. 뒤이어 \"간판만으로는 결론이 아니다\"라고 완화하지만, 반죽 조성은 민감한 독자가 바로 쓰는 사실이다.",
+          "fix": "6Day 쪽은 \"간판이 쌀가루를 내세운다\" 처럼 확인된 근거(간판·가게 게시물)에 묶어 쓰거나, 쌀가루 반죽을 확인한 시점·출처를 붙인다. 확인한 적이 없다면 \"반죽이 무엇인지 우리는 묻지 못했다\" 를 '물어보지 않은 것'으로 넘긴다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "In Korea \"gluten-free\" usually means \"low-gluten\" until a person you can talk to proves otherwise, and this list is grouped by **what each gluten-free claim rests on**, not by how good the food is.",
+          "why": "한국 전반에 대한 일반화인데 출처도 없고 저자 관찰이라는 표시도 없다. 방향이 보수적이라 안전 판단을 해치지는 않지만, 같은 글이 다른 곳에서는 근거를 엄격히 다는 것과 대비된다.",
+          "fix": "\"우리가 돌아다니며 본 바로는\" 같은 1인칭 관찰 표기를 붙이거나, 포장식품의 무글루텐 임의표시 기준(20mg/kg)과 외식에는 기준이 없다는 사실을 근거로 바꿔 쓴다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "Each entry opens with where its claim comes from — a visit of ours, with the month, or an unvisited listing — so you can weigh it yourself.",
+          "why": "쌀통닭 항목은 \"Visited, month not recorded.\" 로 열려 이 선언의 두 범주 어디에도 들어가지 않는다. 앞 단락에서 \"다섯 번째는 월을 모른다\" 고 미리 밝혔기에 데이터가 틀린 것은 아니고 선언 문장이 느슨한 수준이다.",
+          "fix": "선언에 세 번째 범주를 넣는다: \"방문(월 표기, 한 곳은 월 미기록) 또는 미방문 자료\"."
+        },
+        {
+          "criterion": "source_recency",
+          "severity": "major",
+          "quote": "Four places have told us that: Monil2 House and [Angbearbake](/place/ang-bear-bake) in Yeonnam, [Cafe Rebirth](/place/cafe-rebirths) in Pyeongtaek, and 237 Pizza, which is closed.",
+          "why": "티어 1은 이 글에서 가장 강한 주장인데, \"가게가 그렇게 말했다\" 의 시점이 네 곳 모두 없다. 모닐이네는 2026-07 인스타가 일부 보완하지만 구두 답변 자체의 날짜는 없고, 앙베어·리벌스는 연도조차 없다. 직원·메뉴가 바뀐다고 본문이 직접 경고하는 만큼 경과 시간이 중요한 자리다.",
+          "fix": "각 \"told us\" 에 들은 연월을 붙이고(예: \"2026년 10월 방문 때 들었다\"), 1년이 넘은 것은 6Day·쌀통닭처럼 \"1년이 넘었으니 다시 물어라\" 한 줄을 같이 단다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 29057,
+        "cache_read_input_tokens": 153521,
+        "output_tokens": 13466,
+        "output_tokens_details": {
+          "thinking_tokens": 10716
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 27591,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 50,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 27591,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 27591
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 91861,
+            "output_tokens": 15486,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 13416,
+            "cache_read_input_tokens": 90556,
+            "cache_creation_input_tokens": 1466,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1466,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 8/9.5"
+  }
+}

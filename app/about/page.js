@@ -32,9 +32,8 @@ export default function AboutPage() {
           </p>
 
           <p>
-            Every place listed here is one we&apos;ve been to ourselves. I write about
-            what we ate, what we asked the staff, and what they confirmed. When
-            I&apos;m not sure, I say so.
+            I write about what we ate, what we asked the staff, and what they
+            confirmed. When I&apos;m not sure, I say so.
           </p>
 
           <p>

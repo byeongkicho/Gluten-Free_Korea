@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-restaurants-seoul",
+  "source_ref": "working-tree",
+  "content_sha256": "1382bd7defbc40e98fd7ce3bd9ab96a5c89ded8dae6f441bf2cf80272724f2f1",
+  "judged_at": "2026-12-23T00:06:12.068Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.354 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening sentence names all seven places and the second paragraph states the organising principle, so the keyword's intent is satisfied well inside the first 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 54 chars with the rendered suffix, description is 137 chars, keyword is present in the title, and there is no repeated phrasing across the pair.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than label it — the evidence tiers, the closure, the geography and the limits are all legible from a skim alone.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Thirteen internal links, each placed where a reader would want it (place pages at first mention, the label guide beside the labelling law, the phrases guide inside the ordering steps).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All three FAQ answers are established in the body — including the 'six times' count, which matches the six listed visit months — and each stands alone as a rich result.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated visits, named dishes, table counts, a second-floor-no-elevator detail, and candid failures (the withdrawn GFCO claim, the three questions not asked).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms are given with romanisation and gloss throughout, and the legal citation carries its decree number and in-force date, so a reader can check it.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Every external claim is linked to a primary source with its publication date, including the enforcement rule and a re-verified HTTP 500 dated 23 December 2026.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "An explicit 'Honest limits' section states what the method cannot establish, a prior claim is publicly withdrawn, and there are no commercial or affiliate links to disclose.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Five we ate at and two we have only read about. Each entry says which, what the shop told us or posted, and what to ask before you order.",
+          "why": "The description meets every rubric condition, but it contains neither 'Seoul' nor 'gluten-free'. Google bolds query terms in the SERP snippet, so this description gets no visual relevance match for the target query and leans entirely on the title to earn the click.",
+          "fix": "Work the location and category in without padding the length, e.g. 'Seven gluten-free spots in Seoul: five we ate at, two we have only read about. What each shop told us, and what to ask before you order.' (~140 chars)."
+        },
+        {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "[Monil2 House](/place/monil2-house) is a bakery and cafe rather than a sit-down restaurant, but with 237 Pizza closed it is the anchor of this list.",
+          "why": "The title promises 'Restaurants' while the single Tier 1 anchor is a bakery and cafe. The body is admirably upfront about this, but searchers arriving on 'gluten free restaurants seoul' may read the gap as a bait-and-switch, which can depress dwell time even though the content is honest.",
+          "fix": "Add a half-sentence to the intro framing why a bakery leads — e.g. note that it serves paninis and pizza at lunch, which the Monil2 House entry already establishes — so the expectation is reset before the reader reaches Tier 1."
+        },
+        {
+          "criterion": "internal_links",
+          "severity": "minor",
+          "quote": "Angbearbake, a dessert cafe that told us its whole menu is gluten-free, is in the same neighborhood.",
+          "why": "Angbearbake and Cafe Rebirth are introduced in the tiering section and Angbearbake reappears in the neighbourhood cluster, but neither is on the list of seven. The repeated mentions of off-list venues slightly dilute the page's topical focus for the target query.",
+          "fix": "Keep the Angbearbake link (it is genuinely useful for a Yeonnam day), but consider consolidating the Cafe Rebirth aside into the label-reading guide it already links to, so the tiering section stays about the seven."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 27652,
+        "cache_read_input_tokens": 153561,
+        "output_tokens": 7102,
+        "output_tokens_details": {
+          "thinking_tokens": 4831
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 27549,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 69,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 27549,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 27549
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 7033,
+            "cache_read_input_tokens": 90555,
+            "cache_creation_input_tokens": 103,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 103,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 15,
+      "max_points": 20,
+      "score": 7.5,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 2,
+          "max": 4,
+          "note": "대부분의 주장은 「매장에서 들었다」·「가게 인스타 게시물」·「메뉴 표기」로 귀속돼 있으나, 한국 전반에 대한 일반화와 운영 관행 서술 여러 건이 출처도 저자 관찰 표시도 없다.",
+          "evidence_quote": "In Korea \"gluten-free\" usually means \"low-gluten\" until a person you can talk to proves otherwise"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "매장 수·방문 횟수·「five of the six」 등 수치는 서로 들어맞지만, GFCO 철회 시점이 본문(8월 확인 후 이미 삭제)과 꼬리말 12월 갱신 설명 사이에서 어긋난다.",
+          "evidence_quote": "We couldn't find it in the GFCO directory in August 2026, so we no longer say that."
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "항목마다 근거 출처(방문·월, 미방문·게시물/메뉴)를 먼저 밝히고 「가게의 말이지 인증서가 아니다」·「주방을 감사할 수 없다」로 방법의 한계를 명시했으며, 제품명 키워드 매칭을 성분 분석으로 부풀린 대목이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대적 안전 보증이 없고, 공유 튀김기·조리면·전용 팬 질문이 해당 항목마다 붙으며, NCGS와 셀리악을 명시적으로 분리해 셀리악에 더 엄격한 기준을 요구한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 1,
+          "max": 2,
+          "note": "1년 넘은 방문·통화 두 건은 경과를 명시했으나, 9개월 된 메뉴 사본과 날짜 없는 방문은 경과가 표시되지 않았다.",
+          "evidence_quote": "**Visited January and March 2026. The gluten-free items below are from the shop's own menu (our copy is from March 2026).**"
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 1,
+          "max": 2,
+          "note": "「밀만 의무, 보리·호밀은 비의무」라는 핵심 사실과 한국어 용어는 정확하지만, 인용한 시행규칙 별표 2의 표시 의무를 포장식품이 아닌 매장 조리식품에 그대로 적용해 범위가 부정확하다.",
+          "evidence_quote": "so a shop can be genuinely wheat-free and still use barley, malt or 보리차 (barley tea, often the free water on the table) without being required to declare it"
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표 직결 링크, 가게 게시물 링크, 매장별로 물어볼 질문 목록, 한국어 문구 가이드, 제보 경로까지 독자가 스스로 확인할 구체적 경로가 제시된다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "korean_accuracy",
+          "severity": "major",
+          "quote": "so a shop can be genuinely wheat-free and still use barley, malt or 보리차 (barley tea, often the free water on the table) without being required to declare it",
+          "why": "인용한 「식품등의 표시·광고에 관한 법률 시행규칙 별표 2」의 알레르기 유발물질 표시 의무는 포장식품 표시에 걸리는 규정이다. 식당에서 조리해 내는 음식에 그대로 적용되는 것처럼 서술하면, 독자가 「법적으로 표시 대상인데 보리만 빠졌다」는 잘못된 전제로 매장 표기를 읽게 된다. 결론(보리는 안 알려줘도 된다)은 보수적이라 섭취로 직결되지는 않으나, 한국 표시법에 대한 범위 서술이 틀렸다.",
+          "fix": "「이 목록은 포장식품 표시에 적용되는 것이고, 식당 조리식품에는 애초에 성분 고지 의무 자체가 거의 없다 — 그래서 더더욱 직접 물어야 한다」로 한 문장 바꾸면 사실도 맞고 경고도 더 강해진다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "We couldn't find it in the GFCO directory in August 2026, so we no longer say that.",
+          "why": "본문은 2026년 8월 확인 직후 GFCO 표현을 이미 뺀 것으로 읽히는데, 꼬리말의 12월 갱신 메모는 「We also withdrew the GFCO claim about 237 Pizza」라며 철회를 12월 작업으로 적는다. 같은 철회가 두 시점에 걸쳐 서술돼 내부 시간선이 어긋난다.",
+          "fix": "둘 중 하나로 통일한다 — 8월에 확인하고 12월 개정에서 문구를 내렸다면 「8월에 확인, 12월에 문구 삭제」처럼 두 날짜를 한 문장에 함께 적는다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Some are delivery-only, so check before you travel.",
+          "why": "프랜차이즈 지점 운영 형태, 「In Korea \"gluten-free\" usually means \"low-gluten\"」, 「franchise branches set their own kitchen practice」 같은 일반화가 출처도 저자 관찰 표시도 없이 단정형으로 들어가 있다. 안전 판단을 바꾸지는 않지만 글의 다른 부분이 지키는 귀속 원칙에서 벗어난다.",
+          "fix": "각 문장 앞에 「우리가 확인한 범위에서는」 또는 「본사 통화에서 들은 바로는」처럼 근거를 한 마디 붙이거나, 근거가 없으면 문장을 뺀다."
+        },
+        {
+          "criterion": "source_recency",
+          "severity": "minor",
+          "quote": "**Visited, month not recorded.**",
+          "why": "쌀통닭 항목은 방문 시점이 아예 없고, 그레인 서울의 메뉴 사본은 9개월 전 것인데 경과가 표시되지 않는다. 한국 제조·외식은 공지 없이 배합과 메뉴를 바꾸므로, 다른 항목에 붙은 「more than a year old, so ask again」 수준의 경과 표시가 여기에도 필요하다.",
+          "fix": "날짜가 없는 항목은 「시점 미기록 — 이 근거는 경과를 알 수 없으니 전부 다시 물을 것」로 명시하고, 그레인에는 「메뉴 사본은 9개월 전 것」처럼 경과 개월 수를 적는다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "7 Gluten-Free Restaurants in Seoul",
+          "why": "본문 첫 줄이 「일곱 중 한 곳만 글루텐프리라고 들었다」로 즉시 정정하지만, 제목과 「Tier 2 — Fried chicken, done with rice flour」 같은 소제목만 훑는 독자에게는 일곱 곳이 모두 글루텐프리 식당으로 읽힐 수 있다. 본문에서는 셀리악 위험을 한 번도 낮춰 말하지 않으므로 감점 사유까지는 아니다.",
+          "fix": "소제목을 「Fried chicken that starts from rice flour — still ask about the oil」처럼 조건을 담은 형태로 바꾸고, 제목이 바꾸기 어렵다면 description 첫 문장에 「one is gluten-free by the shop's own word; six are item-by-item」을 넣는다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 29820,
+        "cache_read_input_tokens": 153479,
+        "output_tokens": 10154,
+        "output_tokens_details": {
+          "thinking_tokens": 7311
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 27549,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 51,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 27549,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 27549
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 91820,
+            "output_tokens": 17473,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 10103,
+            "cache_read_input_tokens": 90514,
+            "cache_creation_input_tokens": 2271,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 2271,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 7.5/9.5"
+  }
+}

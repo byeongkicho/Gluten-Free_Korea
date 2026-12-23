@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "f30f3b766f13a47bbfc0e382f426e5ed71a3b5664bdbea0a340651cdb84e7f55",
+  "judged_at": "2026-12-22T23:16:44.486Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.354 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The TL;DR answers the celiac-traveler intent within the first ~190 words — tier-1 shops, the allergy phrase, label words, and the explicit celiac caveat — and the celiac-specific rule list follows immediately.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Rendered title is 55 chars with the suffix and the description is ~136 chars, both with the keyword, but the description opens by repeating the title verbatim.",
+          "evidence_quote": "Celiac travel in Korea: where we ate gluten-free around Seoul"
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than label it — 'Tier 1 — Told Us They Are Gluten-Free' and 'The One Phrase That Works: Say Wheat Allergy' give a skimmer the thesis.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six distinct in-body internal links (phrases guide, label guide, snacks post, Seoul restaurants, monil2 place page, About), each placed where the reader would actually want the next step.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 1,
+          "max": 2,
+          "note": "Four of five FAQs are fully supported and self-contained, but Q1 groups doenjang with soy sauce and gochujang as a gluten vector while the body hedges it to 'sometimes', and Q3 leans on 'Of the places in this guide' to stand alone.",
+          "evidence_quote": "No. It looks rice-based, but soy sauce, gochujang, doenjang, and wheat-based noodles are in most dishes."
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated, counted, located first-hand detail throughout — six visits June 2025–October 2026, 14 February 2026, a summer 2025 franchise phone call, and failures like the 10%-wheat bakery and the silently renamed loaf.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 1,
+          "max": 2,
+          "note": "Product names and figures are checkably precise, but the label and phrase vocabulary — the terms a reader most needs to carry — is given in Hangul with an English gloss and no romanisation.",
+          "evidence_quote": "**보리** — barley"
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources are linked with publication dates: the 시행규칙 별표 2 link with 총리령 제2004호 and its amendment/enforcement dates, monil2's 17 July 2026 Instagram post, and Cafe Rebirth's February 2023 and December 2025 posts.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The piece repeatedly states what its method cannot establish ('That is the shop's word, not a certificate', 'still a staff answer, not a kitchen audit', 'field notes, not a database') and carries a correction log; no affiliate links appear.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Celiac travel in Korea: where we ate gluten-free around Seoul",
+          "why": "The description opens with the title's exact first four words, so the SERP snippet spends its most valuable characters repeating what the blue link already says.",
+          "fix": "Rewrite the description to start with the payoff instead of the title phrase, e.g. 'Where we ate gluten-free around Seoul as a celiac-adjacent couple, the Korean allergy phrase that actually gets the kitchen checked, and what a \"gluten-free\" sign really means here.' trimmed to 155 chars."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "major",
+          "quote": "**보리** — barley",
+          "why": "The rubric's expertise bar asks for Korean terms with romanisation. The food section romanises (eomuk, tteokbokki, ssamjang, samgyeopsal), but the two sections a traveler actually uses in the field — label words and the allergy scripts — give 밀, 보리, 맥아, 엿기름, 호밀, 집간장, 원재료명 and the full phrases in Hangul only. A reader who cannot read Hangul yet cannot hold the term in memory, say it to a companion, or search for it.",
+          "fix": "Add a parenthetical romanisation alongside the gloss for the label list and the key phrases (e.g. '**보리** (bori) — barley', '**맥아** (maega) / **엿기름** (yeotgireum)'), keeping the existing copy-button-first guidance so the house 'show, don't pronounce' rule is preserved for speaking while the terms stay searchable."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "No. It looks rice-based, but soy sauce, gochujang, doenjang, and wheat-based noodles are in most dishes.",
+          "why": "If this is surfaced as a rich result it reads as a flat claim that doenjang is a gluten source, which is firmer than the body ('traditionally just soybeans, salt, and water — but commercial tubs sometimes list wheat') and the TL;DR ('store-bought doenjang sometimes does'). Google requires markup to match visible content.",
+          "fix": "Align the FAQ answer to the body's hedge in both frontmatter and the visible FAQ block: '…soy sauce, gochujang and wheat-based noodles are in most dishes, and commercial doenjang sometimes contains wheat too.'"
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "Two practical notes:",
+          "why": "Three bolded notes follow ('Show it, don't say it', 'Reconfirm once', 'If you're celiac, add barley and rye'), so a reader skimming the signposts miscounts and may stop one item early — and the third is the celiac-specific one this keyword's audience most needs.",
+          "fix": "Change to 'Three practical notes:' — or promote the barley/rye note to its own short subsection so the celiac addendum is not buried as an overflow item."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 33576,
+        "cache_read_input_tokens": 158478,
+        "output_tokens": 8321,
+        "output_tokens_details": {
+          "thinking_tokens": 6186
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32466,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 50,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 32466,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 32466
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 96777,
+            "output_tokens": 7958,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 8271,
+            "cache_read_input_tokens": 95472,
+            "cache_creation_input_tokens": 1110,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1110,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 16,
+      "max_points": 20,
+      "score": 8,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "대부분의 주장이 출처가 달리거나 「field notes, not a database」처럼 저자 관찰로 명시되지만, 타마리 판매처 등 일부 구매 유도 정보는 출처 없이 단정된다.",
+          "evidence_quote": "Imported Japanese tamari is the easiest substitute to find in Seoul (Lotte Mart, larger Emart, Kim's Club)"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "제품명·날짜·방문 횟수는 서로 일관되나, 라벨 읽기 기간이 「a year」인데 본문의 활동 기간(mid-2025~2026-12)은 약 18개월로 가벼운 불일치가 있다.",
+          "evidence_quote": "the pattern from a year of reading 원재료명 lists and asking kitchens"
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "「매장에서 들은 말이지 인증이 아니다」, 「감사할 수 없다」, 2023년 블로그 출처는 lead로만 쓰라는 고지까지 방법과 한계를 분명히 밝힌다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 2,
+          "max": 4,
+          "note": "절대 안전 보장은 없고 셀리악/NCGS 구분도 명확하지만, 케이크 카페 benir 항목에 교차오염 언급이 전혀 없어 교차오염 고지가 필요한 곳에서 빠진 lapse가 1건 있다.",
+          "evidence_quote": "Ask which cakes are gluten-free that day, and watch out for items that use commercial snack toppings"
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "2023년 블로그는 「three years old」, 전화 취재는 「More than a year has passed」, 법령·제조사 링크는 2026-08 확인으로 경과 시간을 명시하고 재배합 경고도 넣었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "밀만 의무 표시 대상이라는 핵심 사실을 두 번 정확히 적었고, 시행규칙 별표2 근거·밀떡/쌀떡·소맥·맥아·엿기름 설명도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "스캔할 한국어 단어 목록, 법령 별표2 직결 링크, 제조사 제품 페이지, 복사 가능한 한국어 문구 등 독자가 직접 확인할 경로를 구체적으로 제공한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "major",
+          "quote": "Ask which cakes are gluten-free that day, and watch out for items that use commercial snack toppings",
+          "why": "밀 케이크도 함께 만드는 것으로 보이는 카페인데 공유 오븐·작업대에 대한 언급이 항목 안에 없다. Grain Seoul·Cafe Pepper 에는 공유 설비 경고가 붙어 있어 일관성도 깨진다. 전역 규칙 4가 멀리 있어 blocking 은 아니다.",
+          "fix": "benir 와 Dark & Light 항목에도 한 줄씩 추가: 밀 제품과 같은 주방·오븐·도구를 쓰는지 당일에 물어볼 것, 셀리악은 확인 전까지 공유 설비로 가정할 것."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "Plain rice and unmarinated grilled meat are the easiest things to check",
+          "why": "한국 식당에서 기본으로 나오는 밥이 보리밥·잡곡밥인 경우가 흔한데 본문 어디에도 보리밥·잡곡밥 경고가 없다. 보리 주의는 다른 절에 있어 거리가 멀다.",
+          "fix": "「plain rice」 언급에 「흰쌀밥인지 확인 — 보리밥·잡곡밥이 기본인 집이 있다(「보리밥 아니죠?」)」를 붙인다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Imported Japanese tamari is the easiest substitute to find in Seoul (Lotte Mart, larger Emart, Kim's Club)",
+          "why": "FAQ 답변은 본문의 「field notes」 고지 밖에 단독으로 노출되는데, 판매처 목록이 출처도 확인 일자도 없이 사실처럼 제시된다. 안전 판단 자체를 가르지는 않는다.",
+          "fix": "「우리가 ○○년 ○월에 직접 산 곳」처럼 관찰로 표시하거나 확인 일자를 붙인다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "the pattern from a year of reading 원재료명 lists and asking kitchens",
+          "why": "같은 글이 활동 시작을 mid-2025 로, 최종 갱신을 2026-12 로 적어 약 18개월이 된다. 내부 수치가 서로 맞지 않는다.",
+          "fix": "「a year」를 「2025년 중반 이후」 또는 「약 18개월」로 고쳐 다른 날짜와 맞춘다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 33795,
+        "cache_read_input_tokens": 158396,
+        "output_tokens": 8612,
+        "output_tokens_details": {
+          "thinking_tokens": 6585
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32466,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 52,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 32466,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 32466
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 96738,
+            "output_tokens": 18883,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 8560,
+            "cache_read_input_tokens": 95431,
+            "cache_creation_input_tokens": 1329,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1329,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 9/9.5, accuracy-safety 8/9.5"
+  }
+}

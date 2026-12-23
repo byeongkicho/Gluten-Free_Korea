@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "88414d8a21f3969cfb8417c25422f408d87080cf01db1438669238fe21ba24aa",
+  "judged_at": "2026-12-23T00:15:56.629Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.354 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "첫 200단어의 TL;DR이 '셀리악 한국 여행'의 핵심 의도(가능한가·어디서 먹나·무슨 문구를 쓰나·편의점은)를 모두 즉답하고, 바로 다음 섹션이 셀리악 전용 5원칙이다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "길이와 키워드는 통과하나, description이 title의 'Celiac travel in Korea:'를 콜론까지 그대로 반복해 중복 문구 조건을 깬다.",
+          "evidence_quote": "Celiac travel in Korea: where we ate gluten-free around Seoul"
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "헤딩만 훑어도 티어 분류·문구 전략·라벨 읽기로 이어지는 논지가 잡히고, 'Told Us They Are Gluten-Free' 같은 제목이 주장을 담고 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "phrases·labels·snacks·restaurants·place 페이지 링크가 각각 그 대목이 필요한 자리에서 자연스럽게 걸려 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "5개 Q/A 모두 본문에 근거가 있고(모닐2 6회·리벌스 2/26·10% 밀가루·타마리 구입처), 리치 결과로 떼어 놔도 단독으로 읽힌다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "방문 횟수·날짜(2026-02-14, 2025-06~2026-10), 본사 통화, 90:10 밀가루 답변, GFCO 표기 철회, 폐업 확인 등 관측된 사실과 실패까지 적혀 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "제품명(Poca Chip·참쌀설병·고래사)과 한글 용어 대부분이 영문 표기와 함께 제시되고 시행규칙 별표·조문 번호까지 특정된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2(총리령 제2004호, 2024-12-30 개정), 인스타 게시일(2026-07-17·2023-02), 블로거 글(2026-09-03)처럼 1차 출처가 날짜와 함께 링크돼 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "NCGS 기준이라 셀리악에는 답할 수 없다는 한계를 반복해 명시하고, 제휴 링크가 없으며 과거 오기(GFCO·dedicated)를 말미에 정정 공개한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Celiac travel in Korea: where we ate gluten-free around Seoul",
+          "why": "description 첫머리가 title 'Celiac Travel in Korea:'를 콜론까지 그대로 복제해, SERP에서 제목과 설명이 같은 문구로 두 줄을 소비한다. 설명이 벌 수 있는 추가 질의·추가 정보량이 그만큼 줄어든다.",
+          "fix": "description을 키워드 반복 없이 다시 쓴다. 예: \"Where we ate gluten-free around Seoul, the Korean allergy phrase that actually works, and what a \\\"gluten-free\\\" sign really means.\" — 키워드는 title이 이미 쥐고 있으므로 설명은 차별 정보에 쓴다."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "- **밀** — wheat",
+          "why": "라벨 섹션의 핵심 낱말(밀·소맥·보리·맥아·호밀·귀리)과 핵심 문구에 로마자 표기가 없다. 본문 다른 곳은 'Eomuk (어묵, fish cake)'처럼 병기하므로 규칙이 일관되지 않고, 한글을 못 읽는 여행자가 그 낱말을 입으로 확인하거나 검색해 대조하기 어렵다.",
+          "fix": "라벨 목록에만 괄호 병기를 더한다(예: **밀** (mil) — wheat, **보리** (bori) — barley, **맥아** (maega) — malt). 발음 유도가 아니라 '검증 가능한 식별자'로서의 병기임을 한 줄로 밝히면 복사 버튼 정책과도 충돌하지 않는다."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "wheat-based noodles are in most dishes",
+          "why": "본문은 라면·칼국수류가 밀이라고만 말할 뿐 '대부분의 요리에 밀 국수가 들어간다'는 범위까지는 세우지 않는다. 리치 결과로 단독 노출될 때 본문이 뒷받침하지 않는 범위를 주장하는 형태가 된다(사실성 판정은 다른 축의 몫).",
+          "fix": "FAQ 1번을 본문이 세운 범위로 좁힌다. 예: \"soy sauce and gochujang are in most dishes, and noodle dishes such as ramyeon and kalguksu are wheat.\" frontmatter와 본문 FAQ 양쪽을 같이 고쳐 마크업·가시 텍스트 일치를 유지한다."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "We couldn't find it in the GFCO directory in August 2026, so we no longer say that.",
+          "why": "정정의 근거가 되는 GFCO 디렉터리와 237pizza.com은 날짜만 적히고 링크가 없다. 같은 글의 법령·인스타 링크는 모두 걸려 있어 기준이 들쭉날쭉하고, 독자가 철회 근거를 직접 확인할 수 없다.",
+          "fix": "GFCO 디렉터리 검색 URL과 237pizza.com을 조회 일시와 함께 링크한다. 접속 불가 사이트는 링크 대신 '2026-12-23 조회 시 서버 오류' 같은 조회 기록을 각주로 남긴다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 34377,
+        "cache_read_input_tokens": 159134,
+        "output_tokens": 5056,
+        "output_tokens_details": {
+          "thinking_tokens": 2703
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 33122,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 50,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 33122,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 33122
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 97433,
+            "output_tokens": 11778,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 5006,
+            "cache_read_input_tokens": 96128,
+            "cache_creation_input_tokens": 1255,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1255,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "대부분의 주장이 링크·매장 전언·직접 관찰로 표식되어 있으나, 안전 판단에 영향을 주지 않는 일반화 1건이 출처·표식 없이 단정형으로 적혀 있다.",
+          "evidence_quote": "Most Korean restaurant staff don't know \"gluten-free\" (글루텐프리) — the word exists, but not the concept."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "티어 수(3+5)·방문 횟수와 기간·발행일 요일·경과 연수 계산이 모두 들어맞고, 인용한 인스타 shortcode 순서도 주장 날짜와 모순이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "매장 전언·NCGS 기준·라벨 판독·본사 전화·타인 블로그·제조사 페이지 각각의 한계를 \"shop's word, not a certificate\", \"still a staff answer, not a kitchen audit\", \"field notes, not a database\", \"treat those as leads\"로 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 보증이 없고 그릴·튀김기·토스터·오븐·공용 주방·공용 설비 문구까지 교차오염을 다루며, NCGS와 셀리악을 혼용하지 않고 셀리악 기준이 더 엄격함을 반복해 못 박는다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "블로그 2023-10(3년 경과 명시)·본사 통화 2025 여름(1년 이상 경과 명시)·Orion 2026-08 재확인·법령 시행일까지 날짜가 붙고, 재제조(리포뮬레이션) 경고도 명시되어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "밀·소맥·보리·맥아·엿기름·호밀·귀리·밀떡·식혜 등 용어와 지역 표기가 정확하고, 의무표시가 글루텐 곡물 중 밀만 해당한다는 핵심 사실이 세 군데 모두 올바르게 한정되어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2 직결 링크, 제조사 제품 페이지, 스캔할 한글 낱말 목록, 실제로 물을 한국어 문장, \"packet you're holding\"·\"confirm at your location\" 등 독자가 스스로 확인할 경로가 구체적이다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Most Korean restaurant staff don't know \"gluten-free\" (글루텐프리) — the word exists, but not the concept.",
+          "why": "한국 식당 종업원 전반에 대한 사실 단정인데 출처도 없고 \"우리 경험으로는\"이라는 표식도 붙지 않았다. 바로 뒤 문장의 \"In our experience\"는 다음 문장만 덮는다. 안전 판단을 바꾸지는 않지만(오히려 더 안전한 알레르기 화법으로 유도) 기준 4점의 「모든 사실 주장은 출처 또는 관찰 표식」 요건에는 미달한다.",
+          "fix": "\"In our experience, most Korean restaurant staff ...\"처럼 관찰 표식을 문장 자체에 붙이거나, 몇 곳에서 겪은 일인지 범위를 한 구절로 적는다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "Show this as well: *\"보리, 호밀도 안 돼요.\"*",
+          "why": "같은 글의 라벨 절과 Tier 1 안내는 셀리악이 배제해야 할 곡물로 보리·맥아(엿기름)·호밀·귀리를 들지만, 정작 식당에서 내밀 셀리악용 한국어 문장에는 보리와 호밀만 들어 있다. 바로 다음 줄에서 보리차를 경고하면서도 맥아(식혜 등)와 귀리는 구두 요청에서 빠져, 글 안에서 신호가 엇갈린다.",
+          "fix": "문장을 \"보리, 맥아(엿기름), 호밀, 귀리도 안 돼요.\"로 맞춰 라벨 절의 5개 곡물 목록과 일치시킨다."
+        },
+        {
+          "criterion": "korean_accuracy",
+          "severity": "minor",
+          "quote": "Soy sauce, gochujang and ramyeon usually contain wheat, and store-bought doenjang sometimes does.",
+          "why": "대량 유통 된장(해찬들·청정원 계열 등)은 소맥분·밀을 원재료로 적는 제품이 상당수라 \"sometimes\"가 빈도를 낮춰 말할 소지가 있다. 뒤따르는 지시(원재료명 확인)는 어느 쪽이든 동일하므로 독자 행동이 달라지지는 않지만, 숨은 글루텐원의 빈도 서술은 셀리악 독자의 경계 수준을 좌우한다. 다만 판정자가 1차 출처로 확인한 사항이 아니므로 감점하지 않았다.",
+          "fix": "주요 시판 된장 3~4종의 원재료명을 직접 확인한 뒤 \"sometimes\"를 \"often\" 등으로 조정하거나, 확인한 제품명과 확인 시점을 괄호로 붙인다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 43927,
+        "cache_read_input_tokens": 159052,
+        "output_tokens": 19387,
+        "output_tokens_details": {
+          "thinking_tokens": 16897
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 33122,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 9310,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 33122,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 33122
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 97392,
+            "output_tokens": 22108,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 10077,
+            "cache_read_input_tokens": 96087,
+            "cache_creation_input_tokens": 10805,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 10805,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}
