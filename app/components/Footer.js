@@ -99,7 +99,7 @@ export default function Footer() {
           <span className="lang-en">© 2026 No Gluten Korea</span>
           <span className="lang-ko">© 2026 글루텐프리 코리아</span>
         </p>
-        <p className="mt-2 text-[11px] text-muted/40">
+        <p className="mt-2 text-[11px] text-faint">
           <span className="lang-en">
             Some links are affiliate links (Coupang Partners). We may earn a small commission at no extra cost to you.
           </span>

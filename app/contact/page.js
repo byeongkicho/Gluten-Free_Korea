@@ -31,7 +31,7 @@ const reasons = [
 export default function ContactPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="font-fraunces text-3xl font-bold text-fg">Contact</h1>
+      <h1 className="font-display text-3xl font-bold text-fg">Contact</h1>
       <p className="mt-3 text-sm leading-relaxed text-fg/80">
         This site is run by two people who eat gluten-free in Korea, not a company with a
         support desk. Everything comes to one inbox and we read all of it.
@@ -41,7 +41,7 @@ export default function ContactPage() {
         <p className="text-xs font-semibold uppercase tracking-wider text-muted">Email</p>
         <a
           href="mailto:contact@noglutenkorea.com"
-          className="mt-1 block font-fraunces text-xl font-bold text-accent underline underline-offset-4"
+          className="mt-1 block font-display text-xl font-bold text-accent underline underline-offset-4"
         >
           contact@noglutenkorea.com
         </a>

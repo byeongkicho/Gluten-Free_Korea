@@ -36,7 +36,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       aria-label="Toggle dark mode"
       title={mounted ? (dark ? "Switch to light mode" : "Switch to dark mode") : "Toggle dark mode"}
-      className="text-muted transition-colors hover:text-fg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      className="min-h-11 min-w-11 text-muted transition-colors hover:text-fg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       {mounted && dark ? "☀︎" : "☾"}
     </button>

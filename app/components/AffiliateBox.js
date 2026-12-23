@@ -77,7 +77,7 @@ export default function AffiliateBox({
       </ul>
 
       {footnote ? (
-        <p className="mt-4 text-[11px] leading-relaxed text-muted/70">
+        <p className="mt-4 text-[11px] leading-relaxed text-faint">
           <span className="lang-en">{footnote.en}</span>
           <span className="lang-ko">{footnote.ko}</span>
         </p>

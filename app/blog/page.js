@@ -17,21 +17,13 @@ function fmtDate(d) {
   });
 }
 
-function fmtShortDate(d) {
-  if (!d) return "";
-  return new Date(d).toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-  });
-}
-
 export default function BlogIndexPage() {
   const published = getPublishedPosts();
   const upcoming = getUpcomingPosts();
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="font-fraunces text-3xl font-bold text-fg">
+      <h1 className="font-display text-3xl font-bold text-fg">
         <span className="lang-en">Blog</span>
         <span className="lang-ko">블로그</span>
       </h1>
@@ -75,9 +67,6 @@ export default function BlogIndexPage() {
             {upcoming.map((post) => (
               <li key={post.slug} className="text-muted">
                 {post.title}
-                <span className="ml-2 text-xs text-faint">
-                  — {fmtShortDate(post.date)}
-                </span>
               </li>
             ))}
           </ul>

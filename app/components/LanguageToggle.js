@@ -42,7 +42,7 @@ export default function LanguageToggle() {
       type="button"
       onClick={toggleLanguage}
       aria-label="Toggle language"
-      className="text-sm text-muted transition-colors hover:text-fg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+      className="min-h-11 min-w-11 whitespace-nowrap text-sm text-muted transition-colors hover:text-fg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
     >
       {lang === "en" ? "한글" : "EN"}
     </button>

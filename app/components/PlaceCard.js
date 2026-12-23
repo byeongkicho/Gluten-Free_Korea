@@ -61,18 +61,7 @@ export default function PlaceCard({ place, priority = false }) {
   ) : null;
 
   return (
-    <Link
-      href={`/place/${slug}`}
-      className="group flex flex-col overflow-hidden rounded-xl border border-rim bg-surface transition-all duration-200 hover:-translate-y-1 hover:border-rim-strong hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-      aria-label={`${place.nameEn || place.name || slug} — view details`}
-      onClick={() =>
-        trackEvent("view_place_detail", {
-          place_slug: slug,
-          place_name: place.nameEn || place.name || slug,
-          place_type: place.type || "unknown",
-        })
-      }
-    >
+    <div className="group relative flex flex-col overflow-hidden rounded-xl border border-rim bg-surface transition-all duration-200 hover:-translate-y-1 hover:border-rim-strong hover:shadow-lg">
       {/* Visual header */}
       {hasImage ? (
         <div className="relative aspect-[16/9] overflow-hidden">
@@ -97,6 +86,19 @@ export default function PlaceCard({ place, priority = false }) {
           {verifiedBadge}
         </div>
       )}
+      {/* 카드 전체를 덮는 링크. 지도·복사 버튼을 <a> 안에 넣으면 HTML 규칙 위반으로 hydration 이 깨진다 */}
+      <Link
+        href={`/place/${slug}`}
+        className="absolute inset-0 z-10 rounded-xl focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent"
+        aria-label={`${place.nameEn || place.name || slug} — view details`}
+        onClick={() =>
+          trackEvent("view_place_detail", {
+            place_slug: slug,
+            place_name: place.nameEn || place.name || slug,
+            place_type: place.type || "unknown",
+          })
+        }
+      />
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         {/* Type + distance row */}
         <div className="flex items-center justify-between gap-2">
@@ -214,6 +216,6 @@ export default function PlaceCard({ place, priority = false }) {
           </div>
         </div>
       </div>
-    </Link>
+    </div>
   );
 }

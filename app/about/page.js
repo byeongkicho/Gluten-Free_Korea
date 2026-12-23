@@ -7,7 +7,7 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="font-fraunces text-3xl font-bold text-fg">
+      <h1 className="font-display text-3xl font-bold text-fg">
         <span className="lang-en">About No Gluten Korea</span>
         <span className="lang-ko">No Gluten Korea 소개</span>
       </h1>

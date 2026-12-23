@@ -191,7 +191,7 @@ export default async function BlogPostPage({ params }) {
         </Link>
       </p>
 
-      <h1 className="mt-3 font-fraunces text-3xl font-bold text-fg leading-tight sm:text-4xl">
+      <h1 className="mt-3 font-display text-3xl font-bold text-fg leading-tight sm:text-4xl">
         {post.title}
       </h1>
 
