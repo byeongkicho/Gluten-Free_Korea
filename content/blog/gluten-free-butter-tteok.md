@@ -10,11 +10,11 @@ pillar: false
 status: published
 faq:
   - q: "Is tteok (Korean rice cake) gluten-free?"
-    a: "Usually, but 'tteok' is not a category you can clear. Tteok made from rice is gluten-free — glutinous rice flour (찹쌀가루) contains no gluten, and 'glutinous' describes stickiness, not the protein. But 밀떡, made with wheat flour, is standard in much tteokbokki, so the bag has to be checked for 밀 or 소맥분. The other risk is what's added around the tteok — in tteokbokki, a gochujang sauce (usually wheat) and fish cake (typically bound with wheat starch). Butter tteok is rice flour and tapioca starch, which is why it qualifies."
+    a: "Often, but 'tteok' is not a category you can clear. Tteok made only from rice has no gluten ingredient — glutinous rice flour (찹쌀가루) contains no gluten, and 'glutinous' describes stickiness, not the protein. But 밀떡, made with wheat flour, is standard in much tteokbokki, so check the bag for 밀 (wheat) and 소맥분 (wheat flour), and for 보리 (barley), 맥아 (malt), 엿기름 (malted barley) and 호밀 (rye). The other risk is what's added around the tteok — in tteokbokki, a gochujang sauce (usually wheat) and fish cake (often made with wheat flour or wheat starch). Butter tteok's recipe is rice flour and tapioca starch, with no gluten ingredient. A piece from a cafe that also bakes with wheat can still pick up gluten there, so if you have celiac disease, ask about the kitchen as well as the recipe."
   - q: "Is glutinous rice flour gluten-free?"
-    a: "Yes. Glutinous rice flour (찹쌀가루, chapssal-garu) is milled from sticky short-grain rice and contains no gluten, despite the confusing name — the Gluten Intolerance Group states plainly that glutinous rice is gluten-free and that 'glutinous' here means sticky. The one caveat is milling: rice flour can be processed in facilities that also handle wheat, so celiac readers should check the bag for a shared-facility line."
+    a: "Yes. Glutinous rice flour (찹쌀가루, chapssal-garu) is milled from sticky short-grain rice and contains no gluten, despite the confusing name — the Gluten Intolerance Group states plainly that glutinous rice is gluten-free and that 'glutinous' here means sticky. The one caveat is milling: rice flour can be processed in facilities that also handle wheat, so celiac readers should check the bag for a shared-facility line, and not read a missing line as proof."
   - q: "Is butter tteok gluten-free?"
-    a: "Its core ingredients — glutinous rice flour, tapioca starch, butter, and condensed milk — contain no gluten. That is not the same as any shop's butter tteok being safe for celiac disease: recipes vary, cafes that sell it usually also handle wheat pastries on shared equipment, and rice flours can be milled in facilities that process wheat. If you're celiac, ask about the recipe and the kitchen, or make it at home from flours you've checked — that's the only version where you control every input."
+    a: "Its core ingredients — glutinous rice flour, tapioca starch, butter, and condensed milk — contain no gluten. That is not the same as any shop's butter tteok being safe for celiac disease: recipes vary, every cafe we've bought it from also baked wheat pastries, and rice flours can be milled in facilities that process wheat. If you're celiac, ask about the recipe and the kitchen, or make it at home from flours you've checked — that's the only version where you control every input."
 ---
 
 Korea's food trends turn over fast — one month it's a Dubai-chocolate everything, the next it's a dessert nobody had heard of. So when I started seeing **butter tteok (버터떡)** pop up everywhere, my first reaction wasn't "I want that." It was the reflex every gluten-free person in Korea develops eventually: *tteok is rice… so maybe there's no gluten in this?*
@@ -25,13 +25,13 @@ Not in the recipe, at least. But the rule that gets you there is narrower than "
 
 This trips up almost everyone, so it's worth saying plainly: **glutinous rice flour (찹쌀가루, *chapssal-garu*) contains no gluten.** You don't have to take our word for it — the [Gluten Intolerance Group](https://gluten.org/faq/is-it-safe-to-include-glutinous-rice-in-a-gluten-free-diet-what-exactly-is-it/) answers this one directly: glutinous rice "is gluten-free despite its name," and "glutinous" in this context means sticky (GIG FAQ page, last updated February 2021; retrieved August 2026).
 
-The name is a false friend. "Glutinous" here describes *texture* — how sticky and chewy the rice gets when cooked — not gluten the protein. It comes from short-grain sticky rice, and there's no wheat, barley, or rye anywhere near it. It's actually one of the most useful gluten-free flours you can keep in a Korean kitchen.
+The name is a false friend. "Glutinous" here describes *texture* — how sticky and chewy the rice gets when cooked — not gluten the protein. It comes from short-grain sticky rice, and the grain itself has no wheat, barley, or rye in it. How the flour is milled is a separate question, covered below. It's actually one of the most useful gluten-free flours you can keep in a Korean kitchen.
 
 ## But not all tteok is rice: 밀떡
 
 Here's the thing the earlier version of this post got wrong, and it's worth being blunt about since a reader could act on it. **떡 is not a category you can clear.** Tteokbokki tteok comes two ways: 쌀떡 (rice) and **밀떡, made with wheat flour** — a mainstream supermarket product, standard at many street stalls, and the subject of a running 쌀떡파 vs 밀떡파 argument that tells you how normal it is.
 
-So "tteok is rice, therefore tteok is gluten-free" is the wrong rule. The right one is the same as everywhere else in Korea: read the bag, and look for 밀 or 소맥분 in the 원재료명. Roughly where the common ones sit:
+So "tteok is rice, therefore tteok is gluten-free" is the wrong rule. The right one is the same as everywhere else in Korea: read the 원재료명 (ingredient list) on the bag, and look for 밀 (wheat) or 소맥분 (wheat flour). Look for 보리 (barley), 맥아 (malt), 엿기름 (malted barley) and 호밀 (rye) as well: Korea's allergen line covers wheat but not those, so they only show up in the ingredient list itself. Roughly where the common ones sit:
 
 | Tteok | Usually made from | Verdict |
 |---|---|---|
@@ -39,9 +39,9 @@ So "tteok is rice, therefore tteok is gluten-free" is the wrong rule. The right 
 | 떡국 떡 (soup slices) | rice | read the bag, then it's the broth and sauce you watch |
 | 백설기 (steamed rice cake) | rice | usually simple; check for added fillings |
 | 인절미 (pounded rice cake) | glutinous rice, soybean powder | check the coating, not the cake |
-| 버터떡 (butter tteok) | rice flour + tapioca starch | mixed, not pre-formed — you see every input |
+| 버터떡 (butter tteok) | rice flour + tapioca starch | mixed, not pre-formed — at home, you see every input |
 
-"Usually" is doing real work in that column: it's a starting point for which package to scrutinise, not a clearance. Butter tteok escapes this particular trap because it isn't made from a bag of pre-formed tteok at all — it's mixed from rice flour and starch, and you can see every input. The wheat-tteok problem belongs to tteokbokki — where it stacks on top of two other layers, since the sauce is gochujang (usually wheat) and the fish cake mixed in is typically bound with wheat starch. That whole pile is covered in our [hidden-gluten guide](/blog/hidden-gluten-korean-food). Butter tteok, by contrast, has no sauce and no third-party assembly: it's flour, starch, butter and milk.
+"Usually" is doing real work in that column: it's a starting point for which package to scrutinise, not a clearance. Butter tteok escapes this particular trap because it isn't made from a bag of pre-formed tteok at all — it's mixed from rice flour and starch, so when you make it yourself you can see every input. The wheat-tteok problem belongs to tteokbokki — where it stacks on top of two other layers, since the sauce is gochujang (usually wheat) and the fish cake mixed in is often made with wheat flour or wheat starch. That whole pile is covered in our [hidden-gluten guide](/blog/hidden-gluten-korean-food). Butter tteok, by contrast, has no sauce and no third-party assembly: it's flour, starch, butter and milk.
 
 Butter tteok is built on exactly that. Recipes vary in the details — published Korean versions add egg, sugar and milk, and shops keep their own ratios — but the base they share is:
 
@@ -79,9 +79,7 @@ So I did. I ordered **glutinous rice flour and tapioca starch**, picked up a **m
 
 I'm not going to hand you exact gram-by-gram ratios, because I worked mostly by feel and I'd rather not invent precision I didn't measure. The honest version is: glutinous rice flour and tapioca starch are the base, butter and condensed milk carry the flavor, and you adjust toward the chew you want. If you've made butter mochi before, you already have the instinct for it.
 
-<!-- IMG: 01.webp — homemade butter tteok, first batch, top-down on a plate. Caption: "Our first home batch — not bad at all." -->
-
-**If you'd rather buy than bake**, [Monil2 House](/place/monil2-house) in Yeonnam runs as a dedicated gluten-free bakery-and-cafe — the lowest-risk way we know to buy this kind of treat. (Celiac readers: "dedicated" is the operator's claim, and suppliers change — it still deserves your usual questions.)
+**If you'd rather buy than bake**, [Monil2 House](/place/monil2-house) in Yeonnam is a bakery and cafe where we asked in the shop and were told it is gluten-free (six visits, June 2025 to October 2026). It's where we'd look first for a gluten-free dessert. If you have celiac disease, please confirm again before you eat.
 
 ## Sourcing the two flours
 
@@ -89,7 +87,7 @@ I'm not going to hand you exact gram-by-gram ratios, because I worked mostly by 
 
 What you can reliably find is the two flours sold separately. Both are stocked as standard baking ingredients: **찹쌀가루** and **타피오카 전분** are the two search terms, and they turn up in the baking aisle of the larger supermarkets, in the baking-supply shops (만월상회 and similar), and on Coupang and the usual online malls — 1kg bags of tapioca starch are the common format, and some sellers list the pair together. Prices move, so we're not quoting one.
 
-The two do different jobs and aren't interchangeable: the glutinous rice flour is the body, and the tapioca starch is the stretch — the springy pull that is the entire reason people queue for this thing. And the same caveat applies to both bags: if you're celiac, check for a shared-facility (같은 제조시설) line before treating either as safe.
+The two do different jobs and aren't interchangeable: the glutinous rice flour is the body, and the tapioca starch is the stretch — the springy pull that is the entire reason people queue for this thing. And the same caveat applies to both bags: if you're celiac, skip a bag that prints a shared-facility (같은 제조시설) line, and don't treat a bag without one as cleared — ask the maker whether wheat is handled on the same equipment.
 
 ## The bigger point
 
@@ -111,3 +109,5 @@ If you're hunting for gluten-free dessert in Korea, butter tteok is worth trying
 *Updated August 2026: sourced the glutinous-rice claim to the Gluten Intolerance Group, added 밀떡 — the wheat tteok this piece originally left out — and withdrew a claim about a No Brand pre-mix we could no longer verify, and corrected the source of the shared-facility caution rule (시행규칙 별표 2, not the MFDS labelling standard first cited here).*
 
 *Updated September 2026: dated the regulation (amendment in force) and the Gluten Intolerance Group page, aligned the first FAQ with what the body actually establishes, and narrowed an opening line that overclaimed — the recipe has no gluten ingredient, which is not the same as any shop's batch being gluten-free.*
+
+*Updated December 2026: added a kitchen caution to the first FAQ, added the words for barley, malt and rye to the label check, corrected how fish cake is described, and replaced "dedicated" for Monil2 House with what we were told in the shop.*

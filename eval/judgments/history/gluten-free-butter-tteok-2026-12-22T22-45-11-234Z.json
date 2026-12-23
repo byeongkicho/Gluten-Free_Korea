@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-butter-tteok",
+  "source_ref": "working-tree",
+  "content_sha256": "8330c3d49a1983d00ca0e245bf705f8cce1cf6b6d4293a7b2a55a6187a2562f6",
+  "judged_at": "2026-12-22T22:51:07.071Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.354 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 15,
+      "max_points": 20,
+      "score": 7.5,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "첫 200단어 안에서 '떡=쌀이라 무조건 안전'이 아니라 밀떡이라는 핵심 반례와 찹쌀가루 무글루텐 근거까지 제시해 키워드 의도를 직접 해소한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "제목 58자(접미사 포함)·설명 147자로 길이와 키워드는 통과하나, 설명이 약속한 '만드는 비용'을 본문이 명시적으로 거부해 메타가 내용을 잘못 대변한다.",
+          "evidence_quote": "Prices move, so we're not quoting one."
+        },
+        {
+          "id": "structure",
+          "points": 1,
+          "max": 2,
+          "note": "제목형 헤딩이 섞여 있고, 버터떡 재료 구성과 교차오염·셀리악 경고 전체가 '밀떡' 헤딩 아래 묻혀 헤딩만 훑는 독자는 가장 중요한 안전 논지를 놓친다.",
+          "evidence_quote": "The bigger point"
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "hidden-gluten 가이드·모닐2 하우스·필러 가이드가 모두 독자가 실제로 다음에 궁금해할 지점에 놓여 있어 억지 삽입이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 1,
+          "max": 2,
+          "note": "FAQ 1·2는 본문이 뒷받침하지만, FAQ 3의 카페 공유설비 '보통(usually)'이라는 범주 일반화를 본문은 스스로 조사 범위 밖이라고 부인한다.",
+          "evidence_quote": "cafes that sell it usually also handle wheat pastries on shared equipment"
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "영수증 금액(6,000원+500원)과 2026년 8월 재확인·철회 같은 구체적 사실은 있으나 매장명·동네·구매 시점이 전무하고 제작 과정도 '감으로'에 머물러 얇다.",
+          "evidence_quote": "We ordered it a few times and it quietly became a regular treat."
+        },
+        {
+          "id": "expertise",
+          "points": 1,
+          "max": 2,
+          "note": "시행규칙 별표 2 인용은 매우 정밀하지만 로마자 병기는 찹쌀가루·타피오카 전분 두 개뿐이고 밀떡·소맥분·원재료명·백설기·인절미 등은 한글만이라 비한국어 독자가 확인할 수 없다.",
+          "evidence_quote": "read the bag, and look for 밀 or 소맥분 in the 원재료명"
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "GIG FAQ(2021년 2월 갱신·2026년 8월 조회)와 법제처 별표 2(총리령 제2004호·2024-12-30 개정·2026-01-01 시행) 모두 1차 출처에 날짜까지 붙어 링크됐다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "조사하지 않은 범위·검증 실패로 철회한 주장·'무증상이어도 손상'이라는 자기 반증을 명시하고, 제휴나 상업적 링크가 없다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "major",
+          "quote": "Prices move, so we're not quoting one.",
+          "why": "메타 설명이 'what it costs to make'를 약속하지만 본문은 가루 가격도 배합비도 제시하지 않는다. 검색 결과에서 비용을 기대하고 들어온 독자가 되돌아나가는(pogo-sticking) 전형적 패턴이다.",
+          "fix": "설명 끝부분을 본문이 실제로 주는 것으로 교체한다. 예: '…why butter tteok is the exception, and how to source the two flours.' 또는 본문에 가게 가격(6,000원/3개) 대 집에서 만들 때의 대략적 1회분 비용 비교 한 줄을 넣어 약속을 이행한다."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "major",
+          "quote": "cafes that sell it usually also handle wheat pastries on shared equipment",
+          "why": "본문은 'We haven't surveyed the category'라고 범주 일반화를 명시적으로 부인한다. 리치 결과로 단독 노출되면 본문이 세우지 않은 빈도 주장이 구글 가이드라인상 '가시 콘텐츠 불일치'가 된다.",
+          "fix": "FAQ 3의 해당 구절을 본문 수위에 맞춘다. 예: 'every cafe we've bought it from was also baking wheat pastries, and we haven't surveyed the category'로 바꿔 관찰 n과 미조사 범위를 그대로 옮긴다."
+        },
+        {
+          "criterion": "structure",
+          "severity": "major",
+          "quote": "But not all tteok is rice: 밀떡",
+          "why": "이 헤딩 아래에 밀떡 경고뿐 아니라 버터떡 4가지 재료 구성, 매장 레시피·주방 공유·가루 제조시설·법령 한계라는 안전 핵심 4개 항목이 전부 들어가 있다. 헤딩만 훑는 독자에게 글의 가장 중요한 논지가 보이지 않는다.",
+          "fix": "'Butter tteok is built on exactly that' 이후를 분리해 'What butter tteok is actually made of'와 'Where the recipe stops being a guarantee (celiac)' 두 개의 H2로 쪼갠다. 'The bigger point'는 'Make it instead of hunting for it' 같은 내용형으로 바꾼다."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "major",
+          "quote": "read the bag, and look for 밀 or 소맥분 in the 원재료명",
+          "why": "포장지를 읽으라는 실행 지시인데 로마자 병기가 없어 한글을 못 읽는 독자는 수행할 수 없다. 찹쌀가루·타피오카 전분에만 병기한 것과도 일관되지 않는다.",
+          "fix": "실행에 쓰이는 용어에 최소 병기를 넣는다: 밀(mil, wheat)·소맥분(somaek-bun, wheat flour)·원재료명(wonjaeryo-myeong, ingredient list)·같은 제조시설(gateun jejo-siseol). 표의 백설기·인절미·쌀떡·밀떡에도 동일 처리."
+        },
+        {
+          "criterion": "experience",
+          "severity": "major",
+          "quote": "We ordered it a few times and it quietly became a regular treat.",
+          "why": "구매 경험을 뒷받침할 매장명·동네·시기가 전혀 없어, 영수증 금액 외에는 독자가 1인칭 경험을 검증할 고리가 없다. 교차오염 관찰('same counters, same trays')도 익명 카페라 무게가 떨어진다.",
+          "fix": "결제 기록이나 사진 EXIF로 확인 가능한 범위에서 최소한 '2026년 ○월, ○○동 카페 두 곳' 수준의 시기·지역을 넣는다. 상호가 회수 불가라면 '같은 진열대에서 크루아상을 집던 집게로' 같은 관찰 1개를 구체화해 보완한다."
+        },
+        {
+          "criterion": "internal_links",
+          "severity": "minor",
+          "quote": "hidden in the sauce or the batter",
+          "why": "/blog/hidden-gluten-korean-food 한 대상이 본문에서 세 번 반복된다. 각각 맥락은 있으나 두 번째는 첫 번째와 몇 문단 떨어지지 않아 링크 가치가 희석된다.",
+          "fix": "두 번째 인스턴스는 링크를 풀고 평문으로 두거나, 쌀빵 대목만 남겨 한 편당 동일 URL 2회 이내로 정리한다."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "much celiac damage happens without symptoms",
+          "why": "셀리악 무증상 손상은 글에서 가장 의학적 무게가 큰 단일 주장인데 출처가 없다. 법령·GIG는 정밀하게 인용한 글이라 이 공백이 더 눈에 띈다.",
+          "fix": "무증상 셀리악 장 손상에 관한 1차 자료(예: 관련 학회 가이드라인이나 코호트 연구) 링크와 발행일을 붙인다."
+        },
+        {
+          "criterion": "trust",
+          "severity": "minor",
+          "quote": "there's no wheat, barley, or rye anywhere near it",
+          "why": "세 섹션 뒤에 '같은 제조시설에서 밀을 처리할 수 있다'고 스스로 반박하는 문장이다. 수사적 과장이지만 글의 핵심 신뢰 장치(한계 명시)와 정면으로 어긋난다.",
+          "fix": "'there's no wheat, barley, or rye in the grain itself — the milling is a separate question, below'처럼 범위를 곡물 자체로 한정한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 27389,
+        "cache_read_input_tokens": 152121,
+        "output_tokens": 11761,
+        "output_tokens_details": {
+          "thinking_tokens": 8361
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26109,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 51,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 26109,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26109
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 90421,
+            "output_tokens": 10728,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 11710,
+            "cache_read_input_tokens": 89115,
+            "cache_creation_input_tokens": 1280,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1280,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 13,
+      "max_points": 20,
+      "score": 6.5,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 2,
+          "max": 4,
+          "note": "GIG·시행규칙 두 건만 출처가 있고, 떡볶이 소스·어묵 결착제·표의 「Usually made from」 열·「published Korean versions」 등 독자가 행동으로 옮길 범주 일반화가 여러 건 무출처다.",
+          "evidence_quote": "the sauce is gochujang (usually wheat) and the fish cake mixed in is typically bound with wheat starch"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·가격(6,000원/3개 + 500원)·법령 호수·갱신 날짜가 서로 어긋나지 않고 URL로 확인 가능한 형태이며, 검증 실패한 No Brand 프리믹스 주장은 철회 사실까지 명시해 날조로 볼 지점이 없다(외부 대조는 하지 않음).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 2,
+          "max": 3,
+          "note": "키워드 매칭을 성분 분석으로 포장한 곳은 없고 한계 문장도 여럿 있으나, 표의 범주 판정과 매대 가용성 주장은 「어떻게 알았는지」가 전혀 없다.",
+          "evidence_quote": "What you can reliably find is the two flours sold separately."
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 2,
+          "max": 4,
+          "note": "교차오염·셀리악/NCGS 구분·무증상 손상까지 드물게 잘 다뤘으나, 「같은 제조시설」 표시가 없으면 안전으로 취급하라는 요약 문장이 본문 스스로의 「빈 줄은 더 약한 증거」와 충돌하는 1건의 실질적 미끄러짐이다.",
+          "evidence_quote": "check for a shared-facility (같은 제조시설) line before treating either as safe"
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "GIG 페이지(2021-02 갱신·2026-08 조회)와 시행규칙 개정·시행일이 모두 적혀 있고, 한국 제품 재배합 위험을 「standing clearance 아님」으로 명시해 경과시간이 중요한 지점에서 신선도를 플래그했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 1,
+          "max": 2,
+          "note": "별표 2 근거와 「밀은 지정, 보리·호밀은 아님」이라는 핵심 사실은 정확하나, 어묵을 wheat starch 결착으로 특정한 것은 실제 원재료명에 흔한 밀가루를 가리지 못하는 경미한 부정확이다.",
+          "evidence_quote": "typically bound with wheat starch"
+        },
+        {
+          "id": "reader_verification",
+          "points": 1,
+          "max": 2,
+          "note": "밀·소맥분·원재료명·같은 제조시설 같은 구체 검색어와 법령·GIG 원문 URL은 주지만, 정작 중심 판단인 매장 버터떡에 대해서는 물어볼 질문이 제시되지 않고 보리 계열 용어도 빠져 검증 수단이 반쪽이다.",
+          "evidence_quote": "ask about the recipe and the kitchen"
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "major",
+          "quote": "check for a shared-facility (같은 제조시설) line before treating either as safe",
+          "why": "표시가 없으면 안전이라는 뜻이 되어 증거의 부재를 안전의 증거로 바꾼다. 같은 글이 「the maker who judges whether carry-over is 'unavoidable'」, 「A blank line is weaker evidence than a printed one」이라고 이미 반박해 둔 내용과 정면으로 어긋난다.",
+          "fix": "「표시가 있으면 피하고, 없다고 안전은 아니다 — 전용 설비(밀 미취급) 표기나 제조사 확인이 있을 때만 셀리악 기준으로 쓴다」로 바꾼다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "Butter tteok is rice flour and tapioca starch, which is why it qualifies.",
+          "why": "FAQ는 검색 스니펫·구조화 데이터로 단독 노출되는데, 이 답변에는 교차오염 단서가 없어 버터떡 자체가 통과된 품목으로 읽힌다. 교정은 FAQ 3에만 있다.",
+          "fix": "FAQ 1 끝에 「레시피에 글루텐 재료가 없다는 뜻이며, 밀 빵을 함께 굽는 매장의 제품은 별개」 한 문장을 더한다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "look for 밀 or 소맥분 in the 원재료명",
+          "why": "제시된 검색어가 밀 계열뿐이다. 글 자신이 보리·호밀은 의무 표시 대상이 아니라고 밝힌 만큼, 자율 기재된 보리·맥아·엿기름을 훑는 일이 오히려 더 중요해지는데 그 용어가 없다.",
+          "fix": "확인 문자열에 보리·맥아·엿기름·호밀을 추가하고, 이들은 의무 표시가 아니라 원재료명에 적혀야만 보인다는 점을 덧붙인다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "major",
+          "quote": "the sauce is gochujang (usually wheat) and the fish cake mixed in is typically bound with wheat starch",
+          "why": "독자가 떡볶이 회피 판단에 바로 쓰는 범주 일반화인데 출처도 없고 저자 관찰로 표시되지도 않았다.",
+          "fix": "실제 확인한 제품 원재료명 몇 건을 근거로 달거나, 「우리가 확인한 제품들에서는」처럼 관찰 범위를 명시한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "usually simple; check for added fillings",
+          "why": "표의 「Usually made from」·판정 열 전체가 근거 없는 범주 일반화다. 백설기·인절미처럼 「대체로 안전」 쪽으로 기우는 칸은 독자가 허용 방향으로 행동할 수 있다.",
+          "fix": "표 머리에 이 열이 무엇을 근거로 한 것인지(확인한 제품 수·연도) 한 줄을 넣거나, 근거가 없으면 「확인 우선순위」로만 제시한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "published Korean versions add egg, sugar and milk, and shops keep their own ratios",
+          "why": "「published Korean versions」가 어느 레시피인지 지목되지 않아 독자가 되짚을 수 없다.",
+          "fix": "참조한 레시피 1~2건을 링크하거나 「우리가 본 몇몇 레시피」로 범위를 좁힌다."
+        },
+        {
+          "criterion": "method_transparency",
+          "severity": "minor",
+          "quote": "We went back to verify that in August 2026 and could not find such a product",
+          "why": "철회 자체는 모범적이나 어디를(매장·온라인몰) 어떻게 봤는지가 없어, 「없다」가 미확인인지 부재인지 독자가 구분할 수 없다.",
+          "fix": "확인한 경로와 범위(예: 이마트 2개 점포 매대 + 온라인몰 검색, 2026-08)를 한 줄로 적는다."
+        },
+        {
+          "criterion": "korean_accuracy",
+          "severity": "minor",
+          "quote": "typically bound with wheat starch",
+          "why": "한국 어묵 원재료명에는 밀가루(소맥분)가 흔하게 들어간다. 밀전분으로만 특정하면 더 위험한 성분을 가리고, 셀리악 독자가 원재료명에서 찾아야 할 단어도 어긋난다.",
+          "fix": "「밀가루 또는 밀전분으로 결착되는 경우가 많다」로 고치고 확인할 표기를 밀가루·소맥분·밀전분으로 함께 제시한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 27612,
+        "cache_read_input_tokens": 152039,
+        "output_tokens": 14901,
+        "output_tokens_details": {
+          "thinking_tokens": 11335
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26109,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 51,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 26109,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26109
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 90380,
+            "output_tokens": 14013,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "advisor_message",
+            "model": "claude-fable-5-2"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 14850,
+            "cache_read_input_tokens": 89074,
+            "cache_creation_input_tokens": 1503,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 1503,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 7.5/9.5, accuracy-safety 6.5/9.5"
+  }
+}

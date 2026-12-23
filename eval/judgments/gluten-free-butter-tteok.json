@@ -2,20 +2,20 @@
   "schema": 1,
   "slug": "gluten-free-butter-tteok",
   "source_ref": "working-tree",
-  "content_sha256": "375b534410c0a8fcf1a895fa7564573188e82603099910348dec153112084771",
-  "judged_at": "2026-09-27T14:52:00.386Z",
+  "content_sha256": "94a3290934a36d38acc1eb7c920679881f965b19f32c64a60cd19afaa9f6c895",
+  "judged_at": "2026-12-22T23:57:56.375Z",
   "model": "claude-opus-5",
   "effort": "high",
   "provenance": "claude-cli",
-  "claude_version": "2.1.283 (Claude Code)",
+  "claude_version": "2.1.354 (Claude Code)",
   "runs": 1,
   "axes": {
     "seo_eeat": {
       "rubric_id": "seo-eeat",
       "rubric_version": 1,
-      "points": 19,
+      "points": 20,
       "max_points": 20,
-      "score": 9.5,
+      "score": 10,
       "pass_at": 9.5,
       "passed": true,
       "criteria": [
@@ -23,96 +23,103 @@
           "id": "search_intent",
           "points": 3,
           "max": 3,
-          "note": "키워드 'gluten free tteok'의 핵심 질문(떡은 글루텐프리인가)을 두 번째 문단, 약 135단어 지점에서 밀떡 예외까지 포함해 정면으로 답한다.",
+          "note": "키워드 'gluten free tteok'의 핵심 질문(떡은 글루텐프리인가)에 139단어 지점에서 '레시피상으로는 그렇지만 밀떡이 있다'는 정확한 답을 준다.",
           "evidence_quote": ""
         },
         {
           "id": "title_meta",
           "points": 2,
           "max": 2,
-          "note": "접미사 포함 58자 제목에 키워드가 들어가 있고 설명은 147자이며, 서로 다른 각도(혼동 해소 vs 비용)를 제시해 문구가 겹치지 않는다.",
+          "note": "렌더링 제목 58자, 설명 147자, 키워드가 제목에 포함되고 제목·설명 간 문구 중복이 없다.",
           "evidence_quote": ""
         },
         {
           "id": "structure",
           "points": 2,
           "max": 2,
-          "note": "'But not all tteok is rice: 밀떡'처럼 대부분의 헤딩이 주장을 담고 있어 헤딩만 훑어도 논지가 따라온다.",
+          "note": "제목만 훑어도 '찹쌀=글루텐 없음 → 그러나 밀떡 → 디저트가 어려움 → 가격 → 직접 만들기 → 재료 구하기'로 논지가 이어진다.",
           "evidence_quote": ""
         },
         {
           "id": "internal_links",
           "points": 2,
           "max": 2,
-          "note": "hidden-gluten 가이드·celiac-travel 허브·Monil2 House 매장 페이지가 각각 문맥상 필요한 자리에 놓여 있다.",
+          "note": "hidden-gluten guide, celiac-travel-korea-guide, /place/monil2-house 세 곳이 각각 문맥상 필요한 자리에 걸려 있다.",
           "evidence_quote": ""
         },
         {
           "id": "faq_alignment",
           "points": 2,
           "max": 2,
-          "note": "세 개 FAQ 모두 본문이 뒷받침하며(밀떡·어묵 밀전분·GIG 인용·공유 제조시설), 각 답변이 단독 리치결과로 떠도 성립한다.",
+          "note": "FAQ 3건의 모든 주장(밀떡·보리/맥아/호밀·어묵 밀전분·공유 제조시설·카페 교차오염)이 본문에서 그대로 확인되고 각 답이 단독으로 성립한다.",
           "evidence_quote": ""
         },
         {
           "id": "experience",
-          "points": 2,
+          "points": 3,
           "max": 3,
-          "note": "영수증 금액과 첫 홈베이킹 경험은 실제 체험이지만 상호·지역·시점이 전부 비어 있어 구체성이 얇다.",
-          "evidence_quote": "We ordered it a few times and it quietly became a regular treat."
+          "note": "영수증 금액(6,000원+500원), 모닐2 하우스 6회 방문(2025-06~2026-10), 2026년 8월 재검증 실패로 주장 철회 등 관측된 사실이 구체적이다.",
+          "evidence_quote": ""
         },
         {
           "id": "expertise",
           "points": 2,
           "max": 2,
-          "note": "찹쌀가루(chapssal-garu)·타피오카 전분(tapioka jeonbun) 로마자 병기, 소맥분·같은 제조시설 같은 라벨 용어, 총리령 제2004호·제5조제1항 등 독자가 직접 검증할 수 있는 수준의 정밀도를 갖췄다.",
+          "note": "찹쌀가루(chapssal-garu)·타피오카 전분(tapioka jeonbun) 로마자 병기, 시행규칙 별표2의 조문·총리령 번호·시행일까지 검증 가능한 수준으로 적시했다.",
           "evidence_quote": ""
         },
         {
           "id": "authoritativeness",
           "points": 2,
           "max": 2,
-          "note": "GIG FAQ와 법제처 별표 2 직결 링크 모두 최종수정일·개정일·시행일과 조회 시점까지 명시했다.",
+          "note": "Gluten Intolerance Group(2021-02 최종수정, 2026-08 조회)과 법제처 별표2(총리령 제2004호, 2024-12-30 개정, 2026-01-01 시행) 두 1차 출처를 날짜와 함께 링크했다.",
           "evidence_quote": ""
         },
         {
           "id": "trust",
           "points": 2,
           "max": 2,
-          "note": "방법론의 한계를 반복해 명시하고('We haven't surveyed the category', 무증상 손상 언급) 철회한 주장을 공개했으며, 쿠팡은 링크 없는 평문 언급이라 미공개 제휴링크가 없다.",
+          "note": "'설문하지 않았다', '증상 없음은 증거가 아니다', 'standing clearance가 아니다' 등 방법의 한계를 명시하고 제휴 링크가 없다.",
           "evidence_quote": ""
         }
       ],
       "findings": [
         {
-          "criterion": "experience",
-          "severity": "major",
-          "quote": "Every cafe we've bought this from was also a cafe baking wheat pastries — same counters, same trays.",
-          "why": "기사 전체가 1인칭 체험을 축으로 삼는데, 정작 카페 이름·동네·구매 시점이 한 건도 없다. 6,000원/500원이라는 유일한 관찰 수치도 언제 어디서의 가격인지 독자가 고정할 수 없어, 같은 문장을 현장에 가보지 않은 사람도 쓸 수 있다. E-E-A-T의 첫 E가 검증 가능한 앵커를 얻지 못한 상태다.",
-          "fix": "결제 기록이나 사진 EXIF에서 회수 가능한 최소 단위 — 최소한 '2026년 7월, 연남동의 한 카페' 수준의 월+동네 — 를 영수증 문단과 '카페에서 몇 번 샀다' 문단에 붙인다. 상호가 기억나지 않으면 '이름을 기록해두지 않았다'고 밝히고 월·지역만이라도 고정하는 편이 무기명 일반화보다 낫다."
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "a mainstream supermarket product, standard at many street stalls, and the subject of a running 쌀떡파 vs 밀떡파 argument that tells you how normal it is",
+          "why": "글의 핵심 반전(밀떡의 보편성)인데 제품 사진·판매 페이지·기사 등 출처가 하나도 없다. GIG·법령은 출처를 달았으므로 기준이 일관되지 않는다.",
+          "fix": "실제 밀떡 제품 1개의 원재료명 사진이나 대형마트 상품 페이지 링크를 각주로 붙이고, 가능하면 조회 일자를 함께 적는다."
         },
         {
-          "criterion": "structure",
+          "criterion": "expertise",
           "severity": "minor",
-          "quote": "## The bigger point",
-          "why": "7개 헤딩 중 2개('The moment the math stopped working', 'The bigger point')가 내용을 묘사하지 않고 자리만 표시한다. 헤딩만 훑는 독자는 앞 섹션이 가격 이야기라는 것도, 이 섹션의 결론도 미리 알 수 없다.",
-          "fix": "각각 'The receipt: 6,000 won for three pieces', 'Stop hunting for safe dessert — make it' 같이 그 섹션의 사실이나 주장을 헤딩 안에 넣는다. 서사 톤을 유지하면서도 스캔 가능성을 회복할 수 있다."
+          "quote": "look for 밀 (wheat) or 소맥분 (wheat flour). Look for 보리 (barley), 맥아 (malt), 엿기름 (malted barley) and 호밀 (rye)",
+          "why": "찹쌀가루·타피오카 전분에는 로마자를 병기했는데 독자가 실제로 매대에서 눈으로 찾아야 할 라벨 단어들에는 병기가 없어 처리가 엇갈린다.",
+          "fix": "로마자 병기를 하지 않는 편집 방침이면 찹쌀가루·타피오카 전분의 병기도 떼어 일관되게 하거나, 라벨 단어는 '복사용' 블록으로 묶어 처리 기준을 본문에 한 줄로 밝힌다."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "Around **6,000 won for three pieces, plus another 500 won to add condensed milk.**",
+          "why": "글의 전환점이 된 구매인데 가게명·동네·구매 월이 없어 독자가 가격을 대조할 수 없다. 모닐2 하우스에는 방문 횟수와 기간을 붙인 것과 대비된다.",
+          "fix": "결제 기록으로 월과 지역(상호가 곤란하면 '연남동 카페 한 곳' 수준)만이라도 보강하거나, 확인 불가라면 '기록이 남지 않아 월은 특정 못 함'을 한 줄로 밝힌다."
         },
         {
           "criterion": "faq_alignment",
           "severity": "minor",
-          "quote": "Butter tteok is rice flour and tapioca starch, which is why it qualifies.",
-          "why": "FAQ 1은 'qualifies'로 단정하지만, 본문은 같은 대상에 대해 '레시피에 글루텐 재료가 없다 ≠ 어느 가게 제품이 안전하다'를 길게 구분한다. 리치결과로 이 한 문장만 노출되면 본문이 애써 세운 단서가 사라진다.",
-          "fix": "FAQ 1 마지막 문장을 'Butter tteok is mixed from rice flour and tapioca starch, so the recipe itself qualifies — a specific shop's batch still needs checking.'처럼 본문의 구분을 그대로 담은 형태로 바꾼다. FAQ 3에는 이미 같은 단서가 들어 있어 표현만 맞추면 된다."
+          "quote": "Often, but 'tteok' is not a category you can clear. Tteok made only from rice has no gluten ingredient",
+          "why": "본문 근거는 충분하지만 답변이 약 190단어라 FAQ 리치 결과에서는 앞부분만 노출될 가능성이 높아, 잘린 상태에서는 '밀떡 주의'라는 핵심 경고가 사라질 수 있다.",
+          "fix": "첫 두 문장 안에 '밀떡은 밀가루다 — 봉지의 밀·소맥분을 확인하라'까지 들어오도록 순서를 앞당기고, 교차오염 설명은 뒤로 민다."
         }
       ],
       "usage": {
-        "input_tokens": 2,
-        "cache_creation_input_tokens": 19638,
-        "cache_read_input_tokens": 38265,
-        "output_tokens": 6325,
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 26649,
+        "cache_read_input_tokens": 152577,
+        "output_tokens": 7462,
         "output_tokens_details": {
-          "thinking_tokens": 3819
+          "thinking_tokens": 5272
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -120,108 +127,120 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 19638,
+          "ephemeral_1h_input_tokens": 26565,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 6325,
-            "cache_read_input_tokens": 38265,
-            "cache_creation_input_tokens": 19638,
+            "output_tokens": 50,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 26565,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 19638
+              "ephemeral_1h_input_tokens": 26565
+            },
+            "type": "message"
+          },
+          {
+            "input_tokens": 2,
+            "output_tokens": 7412,
+            "cache_read_input_tokens": 89571,
+            "cache_creation_input_tokens": 84,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 84,
+              "ephemeral_1h_input_tokens": 0
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     },
     "accuracy_safety": {
       "rubric_id": "accuracy-safety",
       "rubric_version": 1,
-      "points": 19,
+      "points": 18,
       "max_points": 20,
-      "score": 9.5,
+      "score": 9,
       "pass_at": 9.5,
-      "passed": true,
+      "passed": false,
       "criteria": [
         {
           "id": "claim_verifiability",
           "points": 3,
           "max": 4,
-          "note": "출처 링크와 저자 관찰 표기가 대부분 갖춰졌으나 밀떡의 시장 보편성·어묵 결착제 같은 사실 주장이 무출처로 남았고, 방향은 보수적이어서 안전 판단을 왜곡하지 않는다.",
+          "note": "핵심 안전 주장(찹쌀 글루텐 無, 혼입 주의문구 의무, 매장 청취)은 출처·날짜·관찰자 표시가 붙어 있으나 밀떡 보급도 주장만 무출처로 남았고, 방향이 보수적이라 안전 판단을 그르치진 않는다.",
           "evidence_quote": "a mainstream supermarket product, standard at many street stalls"
         },
         {
           "id": "no_fabrication",
           "points": 3,
           "max": 3,
-          "note": "GIG FAQ 갱신·조회 시점, 총리령 번호와 시행일, 가격·날짜가 서로 모순 없고(2026-07-29는 실제 수요일) 검증 불가한 제품 주장은 오히려 철회했다.",
+          "note": "가격(6,000원/3개 + 500원)·방문 횟수·법령 번호와 시행일·출처 조회일이 모두 구체적이고 상호 모순이 없으며, 확인 실패한 No Brand 프리믹스는 지어내지 않고 철회로 처리했다.",
           "evidence_quote": ""
         },
         {
           "id": "method_transparency",
           "points": 3,
           "max": 3,
-          "note": "무엇을 어떻게 확인했는지(8월 재확인, 구매 경험 표본, 계량 미기록)와 그 방법이 확립할 수 없는 것을 함께 밝혔다.",
+          "note": "어떻게 알았는지(성분표 읽기·매장 청취·법령 직독·재검증)와 그 방법이 입증할 수 없는 것(카테고리 미조사, 계량 안 해 비율 미제시, 레시피·공급 변동)을 모두 밝혔고 성분 확인을 「안전」으로 포장하지 않았다.",
           "evidence_quote": ""
         },
         {
           "id": "celiac_safety_framing",
-          "points": 4,
+          "points": 3,
           "max": 4,
-          "note": "절대적 안전 보장이 없고 교차오염을 매장 설비·제분 시설 두 층으로 다루며, celiac 위험을 글루텐 민감성과 명확히 분리한다.",
-          "evidence_quote": ""
+          "note": "절대 보장 없음·교차오염 명시·셀리악과 민감증 구분이 전반적으로 탁월하나, 유일하게 이름을 댄 추천 매장에서는 본문이 세운 「주방까지 묻기」 기준과 밀 빵 병행 사실이 그 자리에서 재적용되지 않는다.",
+          "evidence_quote": "It's where we'd look first for a gluten-free dessert. If you have celiac disease, please confirm again before you eat."
         },
         {
           "id": "source_recency",
           "points": 2,
           "max": 2,
-          "note": "GIG 페이지 갱신 시점과 조회 시점, 규정 개정·시행일이 모두 명시되고 한국 제품 재배합으로 인한 정보 노후화를 독자에게 경고했다.",
+          "note": "GIG 페이지(2021-02 갱신, 2026-08 조회)와 시행규칙 개정·시행일이 정확히 적혔고, 한국 제품의 무고지 리뉴얼로 인한 경과 시간을 본문과 갱신 기록에서 명시적으로 경고한다.",
           "evidence_quote": ""
         },
         {
           "id": "korean_accuracy",
           "points": 2,
           "max": 2,
-          "note": "밀만 의무 표시 대상이라는 핵심 사실과 시행규칙 별표 2 근거, 한국어 용어·떡 범주가 모두 정확하다.",
+          "note": "밀·소맥분·보리·맥아·엿기름·호밀·같은 제조시설 등 용어가 정확하고, 의무 알레르기 표시가 밀만 담고 보리·호밀은 아니라는 핵심 사실과 근거(고시 아닌 시행규칙 별표 2)를 올바르게 제시했다.",
           "evidence_quote": ""
         },
         {
           "id": "reader_verification",
           "points": 2,
           "max": 2,
-          "note": "원재료명에서 밀·소맥분, 봉지의 같은 제조시설 문구 확인 등 독자가 직접 점검할 구체 절차와 1차 출처 링크를 제공한다.",
+          "note": "GIG·법령 원문 링크, 포장에서 찾을 한국어 단어 목록, 제조사에 동일 설비 밀 취급 여부를 묻는 절차, 제보용 메일 주소까지 독자가 스스로 확인할 경로를 준다.",
           "evidence_quote": ""
         }
       ],
       "findings": [
         {
-          "criterion": "claim_verifiability",
+          "criterion": "celiac_safety_framing",
           "severity": "minor",
-          "quote": "a mainstream supermarket product, standard at many street stalls",
-          "why": "밀떡이 얼마나 보편적인지는 이 글의 핵심 규칙('떡은 통과 가능한 범주가 아니다')을 떠받치는 사실인데 출처가 없다. 경고 방향이라 위험하지는 않지만, 독자가 근거를 따라갈 수 없다.",
-          "fix": "떡볶이 떡 제품의 밀 사용 비중을 보여주는 근거(대형마트 온라인몰 제품 목록 캡처, 제조사 원재료명, 또는 식품 통계 기사)를 한 건 링크하거나, '우리가 확인한 매장에서는'처럼 관찰 범위를 명시한다."
+          "quote": "It's where we'd look first for a gluten-free dessert. If you have celiac disease, please confirm again before you eat.",
+          "why": "본문은 「a dessert sold in bakeries is a dessert sharing a bakery's surfaces」라며 베이커리 교차오염을 실질 위험으로 규정했는데, 정작 유일하게 이름을 댄 추천 매장은 베이커리임에도 밀 취급·주방 질문이 그 문장에서 반복되지 않는다. 「confirm again」만 읽은 셀리악 독자는 레시피만 재확인하고 주방은 넘길 수 있다.",
+          "fix": "해당 문단에 한 줄 추가: 이 가게도 밀로 굽는지·작업대와 오븐을 공유하는지 물어보라는 지시와, 들은 말은 매장 진술이지 검사 결과가 아니라는 점을 명시."
         },
         {
           "criterion": "claim_verifiability",
           "severity": "minor",
-          "quote": "published Korean versions add egg, sugar and milk, and shops keep their own ratios",
-          "why": "레시피 기본 구성은 '재료에 글루텐이 없다'는 판단의 토대인데, 어떤 공개 레시피를 몇 건 확인했는지가 밝혀지지 않아 독자가 같은 확인을 재현할 수 없다.",
-          "fix": "참고한 한국어 레시피 2~3건을 각주나 링크로 제시하고, 확인한 편차 범위(예: 달걀 포함 여부)를 한 줄로 적는다."
+          "quote": "a mainstream supermarket product, standard at many street stalls",
+          "why": "밀떡의 보급 정도는 이 글의 중심 규칙(「떡 = 쌀」은 틀렸다)을 떠받치는 사실 주장인데 출처도, 저자 관찰 표시도 없다. 방향이 보수적이라 위험하진 않지만 독자가 검증할 수 없다.",
+          "fix": "대형마트 밀떡 상품 페이지나 제조사 성분표 1건을 링크하거나, 「우리가 매대에서 확인한 바로는」처럼 저자 관찰로 명시."
         }
       ],
       "usage": {
-        "input_tokens": 2,
-        "cache_creation_input_tokens": 19638,
-        "cache_read_input_tokens": 38224,
-        "output_tokens": 5963,
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 39517,
+        "cache_read_input_tokens": 242025,
+        "output_tokens": 14427,
         "output_tokens_details": {
-          "thinking_tokens": 4147
+          "thinking_tokens": 7380
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -229,30 +248,31 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 19638,
+          "ephemeral_1h_input_tokens": 39432,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 5963,
-            "cache_read_input_tokens": 38224,
-            "cache_creation_input_tokens": 19638,
+            "output_tokens": 4692,
+            "cache_read_input_tokens": 89530,
+            "cache_creation_input_tokens": 12867,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 19638
+              "ephemeral_1h_input_tokens": 12867
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     }
   },
   "spread": null,
   "gate": {
-    "passed": true,
-    "reason": null
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
   }
 }
