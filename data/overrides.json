@@ -196,16 +196,49 @@
     ]
   },
   "1142091847": {
-    "nameEn": "Sunny Bread",
-    "location": "Seoul, Yongsan-gu",
-    "note": "Listing under review — see the notice above. Gluten-free handling was never confirmed for this cafe.",
-    "note_ko": "확인 중인 매장입니다 — 위 안내를 참고하세요. 이 카페의 글루텐프리 취급 여부는 확인된 적이 없습니다.",
-    "status": "unverified",
-    "statusNote": "Removed from the directory on 2026-08-21 pending verification. Three things are unconfirmed: (1) location — our entry points at a Yongsan-gu listing, while the matching Instagram account (@sunnyhousekr) posts a Mapo-gu address (341-17 Sangsu-dong / 8 Wausan-ro 1-gil); (2) whether these are the same business, a branch, or a former location; (3) gluten-free handling — the account's 30 most recent posts mention gluten-free nowhere. Will be restored if a visit or call confirms it.",
-    "statusNote_ko": "2026-08-21 확인 전까지 목록에서 제외했습니다. 미확인 사항 3가지: (1) 위치 — 우리 항목은 용산구 매장을 가리키지만, 같은 상호로 보이는 인스타그램 계정(@sunnyhousekr)은 마포구 상수동 341-17(와우산로1길 8) 주소를 게시하고 있습니다. (2) 두 곳이 같은 매장인지, 지점인지, 이전 전 매장인지 불명. (3) 글루텐프리 취급 여부 — 해당 계정 최근 게시물 30건에 글루텐프리 언급이 전혀 없습니다. 방문·전화로 확인되면 복원합니다.",
+    "nameEn": "Sunny House",
+    "slug": "sunny-bread",
+    "address": "서울 마포구 월드컵로12길 53",
+    "addressEn": "53 World Cup-ro 12-gil, Mapo-gu, Seoul",
+    "location": "Seoul, Mapo-gu (near Mangwon Station)",
+    "lat": 37.55605,
+    "lng": 126.91403,
+    "note": "Bakery cafe near Mangwon Station, previously listed here as Sunny Bread. We asked in the shop in December 2026 and were told the whole menu is gluten-free. The owner has said that some ingredients carry a \"may contain wheat\" label, so ask before you order if you have celiac disease. The cafe moved here from Sangsu in October 2026, and older guides may show the old address. Tue-Sun 11:00-19:00, closed Mondays.",
+    "note_ko": "망원역 근처의 베이커리 카페. 이 사이트에는 예전에 Sunny Bread로 올라 있었다. 2026년 12월 매장에서 물었을 때 전 메뉴가 글루텐프리라고 들었다. 다만 사장님이 「밀이 들어 있을 수 있음」 표시가 붙은 재료도 쓴다고 밝힌 적이 있으니, 셀리악병이 있다면 주문 전에 물어보는 편이 좋다. 2026년 10월에 상수에서 옮겨 와서 옛 글에는 이전 주소가 남아 있을 수 있다. 화~일 11:00~19:00, 월요일 휴무.",
     "tags": [
       "Cafe",
       "Bakery"
+    ],
+    "askedInShop": "visit of 5 December 2026",
+    "askedInShop_ko": "2026년 12월 5일 방문",
+    "visits": "Two visits: October 2025 at the old Sangsu shop, and December 2026 at the current address.",
+    "visits_ko": "두 번 방문: 2025년 10월(상수 옛 매장), 2026년 12월(지금 매장).",
+    "details": [
+      "In a November 2025 Instagram video, the owner explained why the cafe uses some ingredients labelled \"may contain wheat\": in their experience, factories in Korea often print that warning even when there is no real cross-contact.",
+      "In the same video, the owner said they check new ingredients with the manufacturer, and ask for paperwork or a lab test when the answer is not clear. We have not seen those results.",
+      "If you avoid \"may contain\" products, ask which items use them.",
+      "Oat milk is one of the milk options on the drinks menu (December 2026)."
+    ],
+    "details_ko": [
+      "사장님은 2025년 11월 인스타그램 영상에서 「밀이 들어 있을 수 있음」 표시가 붙은 재료를 쓰는 이유를 설명했습니다. 한국 공장은 실제로 섞일 일이 없어도 그 문구를 넣는 경우가 많다는 것입니다.",
+      "같은 영상에서 새 재료는 제조사에 먼저 확인하고, 분명하지 않으면 서류를 받거나 검사를 맡긴다고 했습니다. 그 결과를 우리가 직접 보지는 못했습니다.",
+      "그런 표시가 있는 제품을 피하신다면 어떤 메뉴에 쓰는지 물어보세요.",
+      "음료 메뉴의 우유 선택지에 귀리 우유가 있습니다(2026년 12월)."
+    ],
+    "sources": [
+      "Naver Place 1142091847",
+      "Operator visit 2026-12-05: told in the shop that the whole menu is gluten-free",
+      "Shop Instagram: menu post says everything is gluten-free — https://www.instagram.com/p/DJFvhzYzNsG/ (2025-04-30)",
+      "Shop Instagram video: why the cafe uses \"may contain\" ingredients — https://www.instagram.com/reel/DQ0yvEbkaV1/ (2025-11-09)",
+      "Shop Instagram: move to 53 World Cup-ro 12-gil, open from Oct 1 — https://www.instagram.com/p/DdoLpBrk9tC/ (2026-09-23)",
+      "Shop Instagram: hours and address — https://www.instagram.com/reel/DhQBZE6T5PG/ (2026-12-22)"
+    ],
+    "images": [
+      "places/sunny-bread/breakfast-sandwich-2026-12",
+      "places/sunny-bread/cookies-and-drinks-menu-2026-12",
+      "places/sunny-bread/hot-chocolate-2026-12",
+      "places/sunny-bread/waffle-2025-10",
+      "places/sunny-bread/sandwich-2025-10"
     ]
   },
   "1218176536": {
@@ -276,6 +309,15 @@
     ],
     "tags": [
       "Cafe"
+    ],
+    "images": [
+      "places/cafe-rebirths/03",
+      "places/cafe-rebirths/mango-cake-2026-05",
+      "places/cafe-rebirths/black-sesame-peanut-cake-2026-05",
+      "places/cafe-rebirths/walnut-chocolate-cookie-2026-05",
+      "places/cafe-rebirths/01",
+      "places/cafe-rebirths/02",
+      "places/cafe-rebirths/shop-notice-2026-05"
     ]
   },
   "1372911437": {
@@ -504,6 +546,14 @@
       "Owner confirmation (2026-09-08) + Instagram @angbear.bake bio",
       "Shop Instagram: sells only gluten-free desserts — https://www.instagram.com/p/DV7tZdYEi6-/ (2026-03-16)"
     ],
-    "instagram": "https://instagram.com/angbear.bake"
+    "instagram": "https://instagram.com/angbear.bake",
+    "images": [
+      "places/ang-bear-bake/egg-scone-2026-07",
+      "places/ang-bear-bake/mango-roll-cake-2026-06",
+      "places/ang-bear-bake/egg-scone-sign-2026-07",
+      "places/ang-bear-bake/mango-roll-cake-2026-11",
+      "places/ang-bear-bake/all-gluten-free-sign-2025-07",
+      "places/ang-bear-bake/01"
+    ]
   }
 }

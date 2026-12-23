@@ -43,6 +43,7 @@ function getTypeLabel(type) {
 
 function getDistanceKm(from, to) {
   if (!from || !to) return null;
+  if (to.lat == null || to.lng == null) return null;
 
   const lat1 = Number(from.lat);
   const lng1 = Number(from.lng);
