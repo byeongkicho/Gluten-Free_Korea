@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-bakeries-cafes-seoul",
+  "source_ref": "working-tree",
+  "content_sha256": "b151f26337049218e075c359c12272c79e5118b4682e486e3dd08b7e652cdc88",
+  "judged_at": "2026-12-24T02:12:23.569Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.357 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening paragraph names all nine shops, their districts and the evidence tier for each, so the 'gluten free bakery seoul' query is answered before the reader scrolls.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 57 characters with the appended brand, description 149, keyword present in both, and the description adds the method and the oats angle instead of restating the title.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than labelling it — the three tiers ('told us they are gluten-free' / 'by their own posts, with something to ask' / 'from kitchens that also use wheat') give a skimmer the entire epistemology of the guide.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Nine /place/ links sit on first mention of each shop and six /blog/ links land where the reader actually needs them (butter tteok beside the butter tteok item, phrases guide beside the counter table).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four frontmatter answers trace to body passages — the shop list, the 10% wheat 쌀빵 anecdote, the 별표 2 reading of 무글루텐 versus 저글루텐, and the NCGS limitation — and each stands alone.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Visit months and counts, a specific October 2026 order, a notice photographed on 9 May 2026, a review count read on a named date, and a relocation caught mid-guide — all observed, with the gaps named rather than papered over.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms appear in Hangul with glosses and romanised place/food names, and the figures (20 mg/kg, 142 m, 1.1 km, 540 m, hours, phone number, post counts per account) are all checkable.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources dominate and are dated precisely — the allergen annex is cited with 총리령 제2004호, its 30 December 2024 amendment and 1 January 2026 effect date, and every Instagram claim carries its post date and link.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The method section states outright that a keyword search 'is not an ingredient check, and finding nothing proves nothing', the NCGS limitation is disclosed, unasked questions are flagged, and there are no commercial links anywhere.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "Korean Wikipedia's definition",
+          "why": "Every other load-bearing claim in the piece is pinned to a primary source with a date (the 별표 2 link carries 총리령 제2004호 and its amendment date; every Instagram citation is dated), so leaning on Wikipedia for the 미숫가루 grain list is the one soft link in an otherwise hard chain — and it is the source for the barley claim that drives the 'ask before you buy it' advice.",
+          "fix": "Replace or supplement with a primary definition (식약처 식품공전 grain-powder classification, or 국립국어원 표준국어대사전) and give its publication/amendment date, as the 별표 2 citation already does."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "applicant rules",
+          "why": "The two KGFC citations are the basis for the repeated 'that is each shop's word, not a certificate' framing, but neither link is dated, so a reader cannot tell whether the applicant criteria quoted still stand.",
+          "fix": "Add the date the KGFC pages were retrieved (e.g. 'retrieved 5 December 2026') or the pages' own last-revised dates, matching the treatment given to the law and Instagram sources."
+        },
+        {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "Four Seoul-area shops told us in person they're gluten-free.",
+          "why": "Cafe Rebirth (Pyeongtaek, 'about an hour south of Seoul') and X-AKE (Suwon) are not Seoul-area in the sense a 'gluten free bakery seoul' searcher means; the body is honest about this ('seven in Seoul and two south of it') but the description is not, which risks a mismatch between the SERP promise and the page.",
+          "fix": "Mirror the body's honesty in the description, e.g. 'Four shops in and near Seoul told us in person they're gluten-free' — or 'Seven Seoul bakeries plus two nearby'."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "That is each shop's word, not a certificate: Korea's third-party gluten-free mark, KGFC, takes applications from companies with a manufacturing process, and none of the nine shops in this guide mentions it in the posts we searched.",
+          "why": "The answer is fully supported by the body and stands alone, but at this length the FAQPage answer will be truncated in a rich result, and the caveat clause is the part most likely to be cut — leaving the bare shop names reading as a safety endorsement.",
+          "fix": "Front-load the caveat: open the answer with 'Four shops told us so themselves — no Seoul bakery in this guide holds a gluten-free certificate', then name them."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25624,
+        "cache_read_input_tokens": 63006,
+        "output_tokens": 5975,
+        "output_tokens_details": {
+          "thinking_tokens": 4077
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25624,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5975,
+            "cache_read_input_tokens": 63006,
+            "cache_creation_input_tokens": 25624,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25624
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 주장이 인스타 게시물·법령·매장 바이오로 출처가 붙거나 「our map pins」·「우리가 들었다」로 저자 관찰임이 명시돼 있으나, 두 매장 간 거리와 평택 소요 시간은 근거 표시 없이 제시됐다(안전 판단에는 영향 없음).",
+          "evidence_quote": "142 m apart (straight line) in Yeonnam"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "게시물 shortcode·날짜·게시물 수·매장 수(7+2=9, 방문 7/미방문 2)가 전부 상호 일관되지만, Angbearbake 항목은 「매장에서 들은」 시점이 9월인데 방문 월 목록에 9월이 없어 소소한 불일치가 남는다.",
+          "evidence_quote": "Told in the shop (noted September 2026). Visited June, July and November 2026."
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "별도 절에서 수집일·수집 범위(계정별 게시물 수와 소급 시점)·검색어를 밝히고, 이것이 성분 확인이 아니라 매장이 쓴 글에 대한 키워드 검색이며 사진·스토리·댓글 내 문구는 미포함이라 「없음」이 증거가 아님을 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "모든 「글루텐프리」를 매장 진술로 한정하고, 아내의 NCGS 경험이 셀리악 수준 안전을 입증할 수 없음을 본문·FAQ에서 반복하며, 오븐·트레이·제분소·토스터·튀김기 교차오염과 보리·맥아·귀리 질문을 항목마다 붙였다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "수집일(12/4~5, 12/23)·게시물 날짜·법령 개정일과 시행일이 모두 명시되고, 이전된 주소와 3월자 메뉴 사본처럼 시차가 생기는 대목은 경과를 밝혀 두었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "무글루텐의 4곡물·20mg/kg 임의표시, 저글루텐 정의 부재, 의무 알레르기 표시가 밀은 포함하되 보리·호밀은 제외라는 핵심 사실이 정확하고, 쌀빵·미숫가루·통밀·맥아 등 용어 풀이와 카운터 질문 문장도 어법상 정확하다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "별표 2·KGFC 신청요건 직결 링크, 날짜가 붙은 개별 게시물 링크, 전 계정 링크와 「직접 인스타를 열어보라」는 안내, 그리고 보여줄 수 있는 한국어 질문표까지 독자가 스스로 확인할 경로를 제공한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "142 m apart (straight line) in Yeonnam",
+          "why": "같은 글에서 다른 거리는 「by our map pins」로 산출 근거를 밝혔는데, 이 수치만 근거 표시가 없어 독자가 어떤 기준의 142m인지 확인할 수 없다. 안전 판단에는 영향이 없다.",
+          "fix": "다른 거리 표기와 동일하게 「약 140 m by our map pins (straight line)」처럼 산출 근거를 붙이거나, 「도보 2분 거리」 같은 정성 표현으로 바꾼다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "Told in the shop (noted September 2026). Visited June, July and November 2026.",
+          "why": "매장에서 직접 들었다는 시점이 2026년 9월인데 나열된 방문 월에는 9월이 없어, 미기재 방문이 있거나 기록일과 방문일이 섞인 것으로 읽힌다. 다른 항목들이 「들은 날 = 방문일」 형식을 지키고 있어 더 눈에 띈다.",
+          "fix": "9월이 방문이면 방문 월 목록에 추가하고, 메모를 적은 날짜라면 「기록 정리 9월 2026 · 들은 것은 7월 방문 때」처럼 어느 방문에서 들었는지 적는다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25624,
+        "cache_read_input_tokens": 62965,
+        "output_tokens": 9458,
+        "output_tokens_details": {
+          "thinking_tokens": 7674
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25624,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 9458,
+            "cache_read_input_tokens": 62965,
+            "cache_creation_input_tokens": 25624,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25624
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
+  }
+}
