@@ -4,7 +4,7 @@
 → `docs/PROJECT.md` (SSOT for architecture, routes, data pipeline)
 → `docs/DECISIONS.md` (append-only, never edit old entries)
 → `docs/HARNESS.md` (3-agent 루프, handoff, subagent 규칙)
-→ `docs/HANDOFF.md` (현재 진행 상태 — 세션 시작 시 필수 확인)
+→ `docs/HANDOFF.md` (진행 상태 — 세션 시작 시 필수 확인 · 제목부터 훑고 맨 위 ▶ 절·「현재 상태」·「📌 열린 항목」 + 할 일과 닿는 ▶ 절을 읽는다)
 
 ## Stack
 - Next.js 15 App Router + React 19 + Tailwind CSS 4
@@ -27,7 +27,7 @@ NoGlutenKorea/ → LLM Wiki (별도 git repo, 자체 CLAUDE.md 하네스). 블�
 - Build: `npm run build`
 - Validate: `npm run validate:places`
 - Full pipeline: `npm run publish:local && npm run pages:build`
-- Deploy: `npx wrangler pages deploy .vercel/output/static --project-name noglutenkorea`
+- Deploy(Ki 이름 승인 뒤에만): `npx wrangler pages deploy .vercel/output/static --project-name noglutenkorea`
 - **커밋 전 필수:** `npm run build && npm run validate:places`
 
 ## Code Style
@@ -65,7 +65,7 @@ NoGlutenKorea/ → LLM Wiki (별도 git repo, 자체 CLAUDE.md 하네스). 블�
 ## 세션 프로토콜
 - 시작: `docs/HANDOFF.md` 읽기 → 미완료 작업 확인
 - 종료: `docs/HANDOFF.md` 업데이트 (필수)
-- 컨텍스트 70%+ → HANDOFF.md 갱신 후 새 세션 권장
+- 컨텍스트 70%+ → HANDOFF.md 갱신 후 자동 압축에 맡긴다(새 세션 권장 ✗)
 
 ## Error Recovery
 - 빌드 실패: 에러 메시지 읽고 해당 파일만 수정. 전체 리라이트 금지.
