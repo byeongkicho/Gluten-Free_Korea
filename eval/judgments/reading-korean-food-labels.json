@@ -2,12 +2,12 @@
   "schema": 1,
   "slug": "reading-korean-food-labels",
   "source_ref": "working-tree",
-  "content_sha256": "2ec5b422617ef363dc422fe8776233096a44361095f22e68d7554cb3e4235cf3",
-  "judged_at": "2026-09-28T04:32:12.798Z",
+  "content_sha256": "de0990bdfe45ae34cac7cb942e53f2b7340f459acbf8bc4a6a40b2a09eadf77d",
+  "judged_at": "2026-12-25T03:48:08.382Z",
   "model": "claude-opus-5",
   "effort": "high",
   "provenance": "claude-cli",
-  "claude_version": "2.1.283 (Claude Code)",
+  "claude_version": "2.1.358 (Claude Code)",
   "runs": 1,
   "axes": {
     "seo_eeat": {
@@ -23,63 +23,63 @@
           "id": "search_intent",
           "points": 3,
           "max": 3,
-          "note": "첫 문단에서 '뒤집어 밀(wheat) 한 단어를 훑는다'는 키워드 의도의 핵심 답을 즉시 제시하고, 200자 내에 4단계 루틴을 예고한다.",
+          "note": "The lede answers the keyword intent in its first sentence — flip the package and scan for 밀 — and frames the 4-step routine well inside 200 words.",
           "evidence_quote": ""
         },
         {
           "id": "title_meta",
           "points": 2,
           "max": 2,
-          "note": "제목 38자(+' | Gluten-Free Korea' 20자 = 58자)로 60자 이내, 설명 153자로 155자 이내, 키워드 요소가 양쪽에 있으나 문구는 서로 다르게 구성됨.",
+          "note": "Title is 36 chars (56 with the appended site name), description is 153 chars, keyword terms present in both, and the phrasing does not repeat.",
           "evidence_quote": ""
         },
         {
           "id": "structure",
           "points": 2,
           "max": 2,
-          "note": "헤딩이 라벨이 아니라 내용을 서술하며(예: 'Step 3 — Scan the full ingredient list for the gluten words'), 헤딩만 훑어도 4단계 논지와 예외 처리가 전달된다.",
+          "note": "Headings carry the argument — the four numbered steps each name their action, and 'When the label can't answer' / 'What actually passes' advance the logic rather than label sections.",
           "evidence_quote": ""
         },
         {
           "id": "internal_links",
           "points": 2,
           "max": 2,
-          "note": "hidden-gluten·snack guide·celiac-travel·butter-tteok 등 4개 이상의 내부 링크가 모두 해당 맥락(밀 전분 함정, 간장, 시작점)에서 자연스럽게 배치됨.",
+          "note": "Six internal links across four targets, each placed where the reader would actually want the next page (the 저글루텐 trap, flavour-by-flavour snack detail, condiments).",
           "evidence_quote": ""
         },
         {
           "id": "faq_alignment",
           "points": 2,
           "max": 2,
-          "note": "5개 Q/A 모두 본문이 뒷받침하며(19개 알레르기 표시 대상 표, 20mg/kg 정의, 쌀 마케팅, 소맥·엿기름·맥아), 본문이 세우지 않은 주장을 단정하는 답이 없다.",
+          "note": "All five FAQ answers are established in the body — the 19-item allergen table, the 20mg/kg 무 글루텐 ceiling, KGFC, the 소맥/밀 전분/보리 traps — and each stands alone as a rich result.",
           "evidence_quote": ""
         },
         {
           "id": "experience",
           "points": 2,
           "max": 3,
-          "note": "자체 오류 정정과 편의점 기준선 등 구체성은 있으나, 날짜·매장·수량이 붙은 개별 관찰 사건이 없어 '자주 걸렸다'는 일반화에 머문다.",
-          "evidence_quote": "Rice breads and rice snacks are where we've been caught most often by 밀가루 or 밀 전분 in the ingredients."
+          "note": "First-hand framing and one real admitted error, but no dated visits, named stores, or counts — the shopping evidence stays generic.",
+          "evidence_quote": "Everything about what sits on convenience-store shelves is our own shopping in Seoul — first-hand, but not a survey, and not lab-tested."
         },
         {
           "id": "expertise",
           "points": 2,
           "max": 2,
-          "note": "제품명(포카칩 오리지널/어니언, 샘표 양조간장 501)과 한글 용어에 영어 해설, 20mg/kg·총리령 제2004호·고시 제2025-60호까지 검증 가능한 수준으로 정확히 기재.",
+          "note": "Ordinance numbers, 고시 제2025-60호, 20mg/kg, and flavour-level product specifics (포카칩 오리지널 vs 어니언) are precise enough for a reader to verify independently.",
           "evidence_quote": ""
         },
         {
           "id": "authoritativeness",
           "points": 2,
           "max": 2,
-          "note": "시행규칙 별표 2와 MFDS 고시를 직결 링크 + 개정일·시행일·고시 호수와 함께 제시하고, 소비자원 조사(2020년 12월)·제조사 페이지도 열람 시점을 붙여 인용.",
+          "note": "Primary instruments are linked directly (별표 2, MFDS 고시, KGFC application pages, FDA, Korea Consumer Agency survey) with amendment or retrieval dates attached.",
           "evidence_quote": ""
         },
         {
           "id": "trust",
           "points": 2,
           "max": 2,
-          "note": "방법론이 증명할 수 없는 것을 명시하고('not a survey, and not lab-tested', 4단계는 trace gluten 부재를 증명하지 않음), 제휴 링크가 전혀 없어 공개 누락 대상도 없다.",
+          "note": "States plainly what the method cannot establish, flags unverified items, logs three corrections, and carries no affiliate links.",
           "evidence_quote": ""
         }
       ],
@@ -87,32 +87,39 @@
         {
           "criterion": "experience",
           "severity": "major",
-          "quote": "Everything about what sits on convenience-store shelves is our own shopping in Seoul — first-hand, but not a survey, and not lab-tested.",
-          "why": "1차 경험이 '서울에서 장을 봤다' 수준으로만 고정돼 있어, 경험 항목이 요구하는 날짜·장소·수량·실패 사례가 검증 가능한 형태로 남지 않는다. 정직한 한계 진술이라 신뢰 점수는 살리지만, 경험 신호로는 누구나 쓸 수 있는 문장과 구분되지 않는다.",
-          "fix": "확인 가능한 기록(결제 내역·사진 EXIF·메일)에서 최소 1~2건을 복원해 '2026년 3월, 마포 CU에서 산 OO 쌀과자 뒷면에 밀 전분이 있었다'처럼 월·동네·제품이 붙은 사건으로 교체하거나, 복원 불가하면 '포카칩 오리지널/어니언 한 봉지 비교'처럼 이미 검증된 사례에 실제 확인 날짜를 붙여 관찰로 승격할 것."
+          "quote": "Rice breads and rice snacks are where we've been caught most often by 밀가루 or 밀 전분 in the ingredients.",
+          "why": "The strongest experience claim in the piece has no anchor — no product that caught you, no month, no store. Readers and raters both read 'caught most often' as a pattern someone counted; without one instance named it reads as generic advice any writer could produce.",
+          "fix": "Pin one or two of these to retrievable detail: the specific rice snack whose back listed 밀 전분, where it was bought, and roughly when. If the memory genuinely isn't recoverable, convert the claim into a verifiable artifact instead — e.g. the product page or label photo for one rice-branded item that declares wheat — rather than an uncounted 'most often'."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "dropped the romanisations in favour of the Korean itself",
+          "why": "Terms like 알레르기 유발물질, 혼입 가능, and 소비자상담실 are glossed in English but never romanised, so a reader who cannot read Hangul can match the shapes on a package yet cannot say the word to a store clerk or search for it in Latin script.",
+          "fix": "Keep Hangul primary, but add romanisation for the handful of terms a reader has to speak or type rather than merely recognise — the help-line name and the copy-paste question in particular. Recognition-only words in the scan tables can stay as they are."
         },
         {
           "criterion": "faq_alignment",
           "severity": "minor",
-          "quote": "A clean list establishes one thing: no declared wheat, barley, or rye. It does not establish the absence of trace gluten.",
-          "why": "FAQ 1번 답변이 200단어를 넘어 리치 결과에 실릴 경우 중간에서 잘린다. 내용은 본문과 일치하지만, 잘린 지점에 따라 '깨끗한 목록이면 안전' 쪽 문장만 노출될 위험이 있다.",
-          "fix": "1번 답변을 2~3문장(원재료명 읽기 → 밀만 의무 표시, 보리·호밀은 직접 탐색 → 깨끗한 목록의 한계)으로 압축하고, 공유설비·소비자상담실·자가선언 라벨 논의는 본문과 다른 FAQ 항목으로 분산할 것."
+          "quote": "Flip the package and read the ingredient list (원재료명).",
+          "why": "This answer runs well past the length Google will render in a FAQ rich result, so the parts that matter most for celiac readers — the shared-facility caveat and the 소비자상담실 fallback — are the parts most likely to be truncated away.",
+          "fix": "Front-load the operative instruction and the one-line limit, then trim the regulatory reasoning to a clause. Target roughly 300 characters so the full answer survives rendering; the body already carries the long version."
         },
         {
-          "criterion": "title_meta",
+          "criterion": "structure",
           "severity": "minor",
-          "quote": "Korean Food Labels: Find Gluten (2026)",
-          "why": "렌더 시 'Korean Food Labels: Find Gluten (2026) | Gluten-Free Korea'가 되어 'Gluten'이 두 번 노출되고, 키워드 'korean food label gluten'이 연속 구문으로는 잡히지 않는다. 길이·설명 요건은 충족하므로 감점 사유는 아니다.",
-          "fix": "'Reading Korean Food Labels for Gluten (2026)'처럼 키워드 어순을 살리면 사이트명 중복 인상도 줄고 58자 예산 안에 그대로 들어간다."
+          "quote": "## Why Korean labels are their own skill",
+          "why": "This section carries the 무 글루텐 definition, the 저글루텐 gap, KGFC, the allergen-list source, and the methods note — five distinct claims under one heading, and a skimmer who stops at the heading will not find the certification mark they came looking for.",
+          "fix": "Split the certification material (무 글루텐 threshold, KGFC mark, 저글루텐) into its own H2 so the mark is reachable from the heading skim, and leave the methods paragraph as a separately headed note."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 23208,
-        "cache_read_input_tokens": 38265,
-        "output_tokens": 6857,
+        "cache_creation_input_tokens": 89511,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5710,
         "output_tokens_details": {
-          "thinking_tokens": 4479
+          "thinking_tokens": 3927
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -120,24 +127,25 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 23208,
+          "ephemeral_1h_input_tokens": 89511,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 6857,
-            "cache_read_input_tokens": 38265,
-            "cache_creation_input_tokens": 23208,
+            "output_tokens": 5710,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 89511,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 23208
+              "ephemeral_1h_input_tokens": 89511
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     },
     "accuracy_safety": {
@@ -153,49 +161,49 @@
           "id": "claim_verifiability",
           "points": 3,
           "max": 4,
-          "note": "출처 제시와 1인칭 관찰 표시가 전반적으로 철저하지만, Codex 20mg/kg 국제 기준과의 일치 주장이 출처도 관찰 표시도 없이 사실로 서술됨 — 안전 판단에는 영향 없음.",
-          "evidence_quote": "That threshold matches the international one, so a compliant 무 글루텐 label is a meaningful claim."
+          "note": "규제·제품 주장은 모두 직링크 또는 자기 관찰로 명시되나, 용어 풀이(맥아의 원료 등) 일부는 출처도 관찰 표기도 없는 사실 주장으로 남아 있다.",
+          "evidence_quote": "barley-derived; turns up in seasonings and drinks"
         },
         {
           "id": "no_fabrication",
           "points": 3,
           "max": 3,
-          "note": "제품명(포카칩 오리지널/어니언, 샘표 양조간장 501), 수치(19종·20mg/kg), 고시·총리령 번호가 모두 링크로 확인 가능하고 FAQ와 본문 사이에 불일치가 없다.",
+          "note": "포카칩 오리지널/어니언, 샘표 양조간장 501, KGFC, 20mg/kg·20ppm, 19/21/22 항목 수 설명이 모두 링크로 확인 가능하고 FAQ와 본문 간 수치·목록이 일치한다.",
           "evidence_quote": ""
         },
         {
           "id": "method_transparency",
           "points": 3,
           "max": 3,
-          "note": "'Where the claims here come from' 단락에서 규제 주장=원문 두 건, 진열대 주장=서울 자가 구매(설문 아님·실험실 검사 아님)로 분리하고, 'Clears the scan'이 안전 등급이 아님을 명시한다.",
+          "note": "\"Where the claims here come from\" 단락이 근거 instrument 와 자기 쇼핑 관찰을 구분하고, 「clears the scan」 의 뜻과 한계(안전 등급 아님·시험 안 함·인증 제품 전체 목록 미확인)를 명시한다.",
           "evidence_quote": ""
         },
         {
           "id": "celiac_safety_framing",
           "points": 4,
           "max": 4,
-          "note": "절대적 안전 보증이 없고, 교차오염(같은 제조시설·혼입 가능·보리는 고지 의무 없음)을 명시하며, 셀리악 위험을 NCGS 대비 축소하지 않는다.",
+          "note": "절대적 안전 보증이 없고, 공유 설비 문구의 두 공백과 포카칩 오리지널의 동일 설비 위험까지 짚으며, 셀리악을 NCGS보다 항상 엄격하게 분리해 다룬다.",
           "evidence_quote": ""
         },
         {
           "id": "source_recency",
           "points": 2,
           "max": 2,
-          "note": "고시 제2025-60호(2025-08-29)·시행일·retrieved 시점이 각각 표기되고 '두 법령은 수시 개정된다', '제조사는 포장 그대로 배합을 바꾼다'는 경과·재확인 경고가 붙어 있다.",
+          "note": "각 출처에 열람 시점(2026년 8·9·12월)과 고시 호수·시행일이 붙고, 법령 개정과 제조사 리포뮬레이션으로 인한 노후화를 본문에서 명시적으로 경고한다.",
           "evidence_quote": ""
         },
         {
           "id": "korean_accuracy",
           "points": 2,
           "max": 2,
-          "note": "의무 표시 대상에 밀만 포함되고 보리·호밀은 제외라는 핵심 사실, 19종 목록과 21·22 계수 차이, 혼입 주의문구의 의무성과 예외, 엿기름=엿기름(맥아된 보리) 교정까지 정확하다.",
+          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 아니라는 핵심 사실이 정확하며, 무 글루텐 20mg/kg 임의표시·저글루텐 무정의·원재료명/함유/혼입 가능 등 용어와 근거 법령(시행규칙 별표 2 대 고시)의 역할 구분도 맞다.",
           "evidence_quote": ""
         },
         {
           "id": "reader_verification",
           "points": 2,
           "max": 2,
-          "note": "별표 2 직결 URL, MFDS 고시, 식품안전나라, 제조사 제품 페이지, 그리고 복사해 쓸 수 있는 한국어 문의 문장과 소비자상담실 경로까지 독자가 직접 확인할 수단을 준다.",
+          "note": "법령·FDA·KGFC·오리온·샘표 직링크, 식품안전나라, 복사 가능한 한국어 문의 문장, 그리고 목록을 독자가 직접 세어 보라는 안내까지 제공한다.",
           "evidence_quote": ""
         }
       ],
@@ -203,39 +211,18 @@
         {
           "criterion": "claim_verifiability",
           "severity": "minor",
-          "quote": "That threshold matches the international one, so a compliant 무 글루텐 label is a meaningful claim.",
-          "why": "국제 기준(Codex STAN 118-1979의 20mg/kg)과 일치한다는 진술이 출처 없이, 또한 저자 관찰 표시 없이 사실로 제시된다. 다른 규제 주장은 모두 링크가 붙어 있어 이 문장만 검증 경로가 비어 있다.",
-          "fix": "Codex STAN 118-1979(또는 EU 828/2014) 링크를 각주로 달아 20mg/kg 수치의 출처를 명시할 것."
-        },
-        {
-          "criterion": "source_recency",
-          "severity": "minor",
-          "quote": "soy-sauce safety survey (December 2020)",
-          "why": "2020년 조사를 양조간장 범주 전반의 현행 근거로 쓰면서 약 6년 경과를 표기하지 않았다. 같은 문장의 샘표 제품 페이지(retrieved August 2026)가 보완하고 있어 안전 결론은 흔들리지 않지만, 경과 시간 표기 원칙에서는 예외가 된다.",
-          "fix": "'(2020년 조사 — 5년 이상 경과, 범주 수준 근거로만 사용)' 식으로 경과 시간을 한 구절 붙일 것."
-        },
-        {
-          "criterion": "no_fabrication",
-          "severity": "minor",
-          "quote": "총리령 제2004호, amended 30 December 2024, in force from 1 January 2026",
-          "why": "개정일과 시행일 사이 약 12개월 간격은 표시 규정에서 가능하나 흔치 않아, 두 날짜 중 하나가 어긋나면 독자가 '현행'으로 읽는 근거가 틀어진다. 링크가 있어 확인 가능하다는 점에서 감점 사유는 아니다.",
-          "fix": "법제처 본문 PDF로 부칙 시행일을 재확인하고, 경과조치가 있으면 그 사실을 한 구절 덧붙일 것."
-        },
-        {
-          "criterion": "celiac_safety_framing",
-          "severity": "minor",
-          "quote": "Call the 소비자상담실 number on the package when the answer has to be certain.",
-          "why": "제조사 상담실 답변도 결국 제조사 자기 진술이어서 '확실성'을 준다고 읽힐 여지가 있다. 본문이 라벨의 한계는 정확히 다루므로 차단 수준은 아니다.",
-          "fix": "'확실성'을 '라벨보다 한 단계 나은 근거 — 여전히 제조사 자기 진술'로 바꾸고, 라인 분리 여부를 명시적으로 묻도록 문구를 유지할 것."
+          "quote": "barley-derived; turns up in seasonings and drinks",
+          "why": "맥아의 원료에 대한 주장은 규제 출처(법령 두 건)에도, 「서울에서 직접 장을 본 관찰」 버킷에도 속하지 않는 무출처 사실 주장이다. 독자가 성분표의 맥아를 보고 회피 판단을 내리는 근거가 되므로 근거 표기가 필요하다(판단 방향이 회피 쪽이라 글루텐 섭취로 이어지지는 않아 minor).",
+          "fix": "맥아·엿기름 같은 용어 풀이에 출처(식품공전 용어 정의 또는 제조사 표기 예시)를 달거나, 엿기름 항목처럼 「확인하지 못했으니 통과가 아닌 확인 대상으로 다루라」 는 식의 자기 관찰·미검증 표기를 붙인다."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 23208,
-        "cache_read_input_tokens": 38224,
-        "output_tokens": 9967,
+        "cache_creation_input_tokens": 89470,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8874,
         "output_tokens_details": {
-          "thinking_tokens": 7377
+          "thinking_tokens": 7175
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -243,24 +230,25 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 23208,
+          "ephemeral_1h_input_tokens": 89470,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 9967,
-            "cache_read_input_tokens": 38224,
-            "cache_creation_input_tokens": 23208,
+            "output_tokens": 8874,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 89470,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 23208
+              "ephemeral_1h_input_tokens": 89470
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     }
   },

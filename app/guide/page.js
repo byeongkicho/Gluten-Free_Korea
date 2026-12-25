@@ -6,7 +6,7 @@ import {
 } from "@/app/lib/affiliate";
 
 const guideTitle = "Gluten-Free Safety Guide for Korea";
-const guideDescription = "Learn essential gluten-free survival tips for Korea: hidden gluten in Korean food, key Korean phrases, and safer grocery product suggestions.";
+const guideDescription = "Learn essential gluten-free survival tips for Korea: hidden gluten in Korean food, key Korean phrases, and how to read a Korean ingredient label.";
 
 export const metadata = {
   title: guideTitle,
@@ -113,8 +113,8 @@ export default function GuidePage() {
           </h2>
           <ul className="mt-4 space-y-3 text-sm leading-relaxed text-muted">
             <li>
-              <span className="lang-en">Soy sauce, gochujang, doenjang — most contain wheat</span>
-              <span className="lang-ko">간장, 고추장, 된장 — 대부분 밀 함유</span>
+              <span className="lang-en">Soy sauce and gochujang often contain wheat; doenjang sometimes does</span>
+              <span className="lang-ko">간장·고추장은 밀이 든 경우가 많고, 된장도 일부 들어 있음</span>
             </li>
             <li>
               <span className="lang-en">Fried foods — shared fryer oil is common</span>
@@ -251,7 +251,7 @@ export default function GuidePage() {
           <div className="mt-4 overflow-hidden rounded-xl border border-rim">
             <Image
               src="/images/guide/label-guide.png"
-              alt="Korean food label allergen guide — look for 밀 (wheat) in the allergen section"
+              alt="How to read a Korean food label: the allergen line must name wheat (밀) but not barley or rye, so read the whole ingredient list too"
               width={800}
               height={520}
               className="w-full"
@@ -274,8 +274,8 @@ export default function GuidePage() {
                 <span className="lang-ko">2. 성분표 마지막에 <strong className="text-fg">알레르기 유발물질</strong> 항목을 찾으세요</span>
               </li>
               <li>
-                <span className="lang-en">3. Search for <strong className="text-fg">밀</strong> (wheat) — if you see it, the product contains gluten</span>
-                <span className="lang-ko">3. <strong className="text-fg">밀</strong> 이라는 글자가 있으면 글루텐 포함입니다</span>
+                <span className="lang-en">3. If the allergen line says <strong className="text-fg">밀</strong> (wheat), stop there. If it does not, read the whole ingredient list for <strong className="text-fg">소맥</strong> (wheat), <strong className="text-fg">보리</strong> (barley), <strong className="text-fg">엿기름·맥아</strong> (malt) and <strong className="text-fg">호밀</strong> (rye) — barley and rye do not have to be on the allergen line</span>
+                <span className="lang-ko">3. 알레르기 표시에 <strong className="text-fg">밀</strong>이 있으면 글루텐이 든 제품입니다. 없으면 원재료명 전체에서 <strong className="text-fg">소맥·보리·엿기름·맥아·호밀</strong>을 찾으세요. 보리와 호밀은 알레르기 표시 의무가 없습니다</span>
               </li>
               <li>
                 <span className="lang-en">4. Watch out for <strong className="text-fg">이 제품은 밀을 사용한 제품과 같은 시설에서 제조</strong> — means cross-contamination risk</span>
@@ -288,7 +288,7 @@ export default function GuidePage() {
           <div className="mt-5 overflow-hidden rounded-xl border border-rim">
             <Image
               src="/images/guide/shopping-guide.png"
-              alt="Convenience store guide — safe vs avoid items for gluten-free"
+              alt="Convenience store guide: items that often show no wheat, barley or rye on the label, and items that usually contain wheat"
               width={800}
               height={480}
               className="w-full"
@@ -307,8 +307,8 @@ export default function GuidePage() {
                 <span className="lang-ko"><strong className="text-fg">삼각김밥 (밥 + 김)</strong> — 단, 속재료에 간장이 들어가는 경우가 많으니 성분 확인</span>
               </li>
               <li>
-                <span className="lang-en"><strong className="text-fg">Eggs, bananas, nuts, plain yogurt</strong> — naturally GF</span>
-                <span className="lang-ko"><strong className="text-fg">삶은 계란, 바나나, 견과류, 플레인 요거트</strong> — 원래 글루텐이 없는 식품</span>
+                <span className="lang-en"><strong className="text-fg">Eggs, bananas, nuts, plain yogurt</strong> — check for flavouring and add-ins</span>
+                <span className="lang-ko"><strong className="text-fg">삶은 계란, 바나나, 견과류, 플레인 요거트</strong> — 맛을 내거나 다른 재료를 섞은 제품은 원재료명 확인</span>
               </li>
               <li>
                 <span className="lang-en"><strong className="text-fg">Rice cakes (떡)</strong> — usually rice-based, but always check the label</span>

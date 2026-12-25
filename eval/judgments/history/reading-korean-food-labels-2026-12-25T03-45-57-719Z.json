@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "reading-korean-food-labels",
+  "source_ref": "working-tree",
+  "content_sha256": "de0990bdfe45ae34cac7cb942e53f2b7340f459acbf8bc4a6a40b2a09eadf77d",
+  "judged_at": "2026-12-25T03:48:08.382Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The lede answers the keyword intent in its first sentence — flip the package and scan for 밀 — and frames the 4-step routine well inside 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 36 chars (56 with the appended site name), description is 153 chars, keyword terms present in both, and the phrasing does not repeat.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument — the four numbered steps each name their action, and 'When the label can't answer' / 'What actually passes' advance the logic rather than label sections.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six internal links across four targets, each placed where the reader would actually want the next page (the 저글루텐 trap, flavour-by-flavour snack detail, condiments).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All five FAQ answers are established in the body — the 19-item allergen table, the 20mg/kg 무 글루텐 ceiling, KGFC, the 소맥/밀 전분/보리 traps — and each stands alone as a rich result.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "First-hand framing and one real admitted error, but no dated visits, named stores, or counts — the shopping evidence stays generic.",
+          "evidence_quote": "Everything about what sits on convenience-store shelves is our own shopping in Seoul — first-hand, but not a survey, and not lab-tested."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Ordinance numbers, 고시 제2025-60호, 20mg/kg, and flavour-level product specifics (포카칩 오리지널 vs 어니언) are precise enough for a reader to verify independently.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary instruments are linked directly (별표 2, MFDS 고시, KGFC application pages, FDA, Korea Consumer Agency survey) with amendment or retrieval dates attached.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "States plainly what the method cannot establish, flags unverified items, logs three corrections, and carries no affiliate links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "major",
+          "quote": "Rice breads and rice snacks are where we've been caught most often by 밀가루 or 밀 전분 in the ingredients.",
+          "why": "The strongest experience claim in the piece has no anchor — no product that caught you, no month, no store. Readers and raters both read 'caught most often' as a pattern someone counted; without one instance named it reads as generic advice any writer could produce.",
+          "fix": "Pin one or two of these to retrievable detail: the specific rice snack whose back listed 밀 전분, where it was bought, and roughly when. If the memory genuinely isn't recoverable, convert the claim into a verifiable artifact instead — e.g. the product page or label photo for one rice-branded item that declares wheat — rather than an uncounted 'most often'."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "dropped the romanisations in favour of the Korean itself",
+          "why": "Terms like 알레르기 유발물질, 혼입 가능, and 소비자상담실 are glossed in English but never romanised, so a reader who cannot read Hangul can match the shapes on a package yet cannot say the word to a store clerk or search for it in Latin script.",
+          "fix": "Keep Hangul primary, but add romanisation for the handful of terms a reader has to speak or type rather than merely recognise — the help-line name and the copy-paste question in particular. Recognition-only words in the scan tables can stay as they are."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "Flip the package and read the ingredient list (원재료명).",
+          "why": "This answer runs well past the length Google will render in a FAQ rich result, so the parts that matter most for celiac readers — the shared-facility caveat and the 소비자상담실 fallback — are the parts most likely to be truncated away.",
+          "fix": "Front-load the operative instruction and the one-line limit, then trim the regulatory reasoning to a clause. Target roughly 300 characters so the full answer survives rendering; the body already carries the long version."
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "## Why Korean labels are their own skill",
+          "why": "This section carries the 무 글루텐 definition, the 저글루텐 gap, KGFC, the allergen-list source, and the methods note — five distinct claims under one heading, and a skimmer who stops at the heading will not find the certification mark they came looking for.",
+          "fix": "Split the certification material (무 글루텐 threshold, KGFC mark, 저글루텐) into its own H2 so the mark is reachable from the heading skim, and leave the methods paragraph as a separately headed note."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 89511,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5710,
+        "output_tokens_details": {
+          "thinking_tokens": 3927
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 89511,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5710,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 89511,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 89511
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "규제·제품 주장은 모두 직링크 또는 자기 관찰로 명시되나, 용어 풀이(맥아의 원료 등) 일부는 출처도 관찰 표기도 없는 사실 주장으로 남아 있다.",
+          "evidence_quote": "barley-derived; turns up in seasonings and drinks"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "포카칩 오리지널/어니언, 샘표 양조간장 501, KGFC, 20mg/kg·20ppm, 19/21/22 항목 수 설명이 모두 링크로 확인 가능하고 FAQ와 본문 간 수치·목록이 일치한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "\"Where the claims here come from\" 단락이 근거 instrument 와 자기 쇼핑 관찰을 구분하고, 「clears the scan」 의 뜻과 한계(안전 등급 아님·시험 안 함·인증 제품 전체 목록 미확인)를 명시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대적 안전 보증이 없고, 공유 설비 문구의 두 공백과 포카칩 오리지널의 동일 설비 위험까지 짚으며, 셀리악을 NCGS보다 항상 엄격하게 분리해 다룬다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "각 출처에 열람 시점(2026년 8·9·12월)과 고시 호수·시행일이 붙고, 법령 개정과 제조사 리포뮬레이션으로 인한 노후화를 본문에서 명시적으로 경고한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 아니라는 핵심 사실이 정확하며, 무 글루텐 20mg/kg 임의표시·저글루텐 무정의·원재료명/함유/혼입 가능 등 용어와 근거 법령(시행규칙 별표 2 대 고시)의 역할 구분도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령·FDA·KGFC·오리온·샘표 직링크, 식품안전나라, 복사 가능한 한국어 문의 문장, 그리고 목록을 독자가 직접 세어 보라는 안내까지 제공한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "barley-derived; turns up in seasonings and drinks",
+          "why": "맥아의 원료에 대한 주장은 규제 출처(법령 두 건)에도, 「서울에서 직접 장을 본 관찰」 버킷에도 속하지 않는 무출처 사실 주장이다. 독자가 성분표의 맥아를 보고 회피 판단을 내리는 근거가 되므로 근거 표기가 필요하다(판단 방향이 회피 쪽이라 글루텐 섭취로 이어지지는 않아 minor).",
+          "fix": "맥아·엿기름 같은 용어 풀이에 출처(식품공전 용어 정의 또는 제조사 표기 예시)를 달거나, 엿기름 항목처럼 「확인하지 못했으니 통과가 아닌 확인 대상으로 다루라」 는 식의 자기 관찰·미검증 표기를 붙인다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 89470,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 8874,
+        "output_tokens_details": {
+          "thinking_tokens": 7175
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 89470,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8874,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 89470,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 89470
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

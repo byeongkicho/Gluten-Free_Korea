@@ -3,6 +3,7 @@ slug: hidden-gluten-korean-food
 title: "Hidden Gluten in Korean Food (2026)"
 description: "Soy sauce, gochujang, fish cake and 밀떡 all carry wheat. A map of the gluten in Korean food, the barley gap in the allergen line, and the swaps that work."
 date: 2026-07-28
+updated: 2026-12-25
 author: Ki
 keyword: "gluten in korean food"
 ogImage: /og-default.png
@@ -20,6 +21,8 @@ faq:
 *Updated August 2026: anchored the soy sauce claim to the manufacturer's own ingredient listing, added the mandatory-allergen gap for barley and rye, removed a percentage figure we could not source, named the wheat-free condiments actually in our kitchen — corrected the source of the mandatory allergen list (시행규칙 별표 2, not the MFDS labelling standard first cited here), and corrected a real error, since an earlier version of this piece cleared 떡 (rice cake) as a category when 밀떡 is made with wheat flour.*
 
 *Updated September 2026: sourced the dangmyeon composition to Ottogi's own product description, and noted that starch blends differ between products.*
+
+*Updated December 2026: corrected an error — we had written that we could not find a Korean third-party gluten-free certifier. There is one, KGFC, and it is now described below. Also took out a few lines that called a food or a kitchen "safe" in general.*
 
 If you take one thing from this post, let it be this: in Korean food, the danger is almost never the dish you're looking at. It's the **condiments inside it.**
 
@@ -55,7 +58,7 @@ So a clean allergen line rules out declared wheat and nothing else. Barley shows
 
 Beyond the condiments, a cluster of everyday foods carry wheat you wouldn't guess:
 
-- **어묵 / 오뎅 (fish cake)** — bound with wheat starch, nearly always. Goraesa (고래사) is the name that comes up most often in Korean gluten-free discussion as making wheat-free versions, but we have not read a specific Goraesa label ourselves — treat that as a lead to check, not a clearance. The default on a stew or a street stall is wheat.
+- **어묵 / 오뎅 (fish cake)** — can be bound with wheat starch, so read the bag for 밀. Goraesa (고래사) is the name that comes up most often in Korean gluten-free discussion as making wheat-free versions, but we have not read a specific Goraesa label ourselves — treat that as a lead to check, not a clearance. In a stew or at a street stall there is no bag to read, so we treat it as wheat.
 - **떡볶이 (tteokbokki)** — three separate checks, not one: the tteok itself (밀떡 is wheat — see the noodles section below), the *sauce* (gochujang), and the *fish cake*. A version at home with a checked bag of 쌀떡 and checked condiments is easy; the street-stall version is not.
 - **카레 루 (curry roux)** — Japanese-style Korean curry blocks are thickened with wheat flour.
 - **소시지 · 핫도그 (sausages, hot dogs)** — wheat is a common filler/binder.
@@ -71,14 +74,14 @@ The two things worth memorizing:
 - **당면 (dangmyeon), the glass noodle in japchae, is a starch noodle — no wheat in the classic version.** Ottogi, the biggest name on the shelf, [describes its 옛날당면 as 100% sweet potato starch](https://www.otoki.com/pr/column-detail?idx=14) — and the same page lists its 옛날녹두당면 as potato and mung-bean starch, which is why "dangmyeon" alone doesn't tell you the recipe (retrieved September 2026). Neither is a wheat ingredient, but blends differ between products, so the 원재료명 is still worth a look. The bigger catch in japchae is the sauce (soy sauce), not the noodle.
 - **떡 (tteok) made from rice is gluten-free — but "rice cake" is not a category you can clear.** Tteokbokki tteok comes in two kinds: 쌀떡 (rice) and **밀떡, made with wheat flour** — a mainstream product, sold in supermarkets and used at street stalls. 쌀떡파 vs 밀떡파 — rice-cake faction versus wheat-cake faction — is a running argument in Korea, which tells you how normal 밀떡 is. So the bag has to be read like any other package: check the 원재료명 for 밀 or 소맥분 before you cook with it.
 
-That pattern — a naturally safe base wrapped in an unsafe sauce — is the whole story of Korean gluten. It's also exactly why cooking at home changes everything: swap in gluten-free versions of a few condiments and huge swaths of the cuisine open back up.
+That pattern — a naturally wheat-free base wrapped in a sauce that isn't — is the whole story of Korean gluten. It's also exactly why cooking at home changes everything: swap in gluten-free versions of a few condiments and huge swaths of the cuisine open back up.
 
 ## The "rice bread" trap
 
 Here's the Korea-specific trap that catches even careful people. **쌀빵** (rice bread) shops have multiplied, and "made with rice" describes what went *into* the dough — it is not a claim about what stayed out. Rice breads we've picked up have listed wheat flour in the 원재료명 right alongside the rice.
 
 - A **"저글루텐 / low-gluten"** label is *not* gluten-free. For celiac and NCGS alike, low-gluten is still gluten.
-- **We went looking for a Korean equivalent of [GFCO](https://gfco.org)** — a third-party body that audits a facility and licenses a seal — and as of August 2026 we have not found one. That's an absence we searched for rather than a proof that none exists; if you know of one, tell us and we'll correct this. What it means in practice: a front-of-package gluten-free claim here tells you what the maker states, not what an outside body checked.
+- **Korea does have a third-party gluten-free mark: [KGFC](https://kgfc.krfa.or.kr/introduction/purpose)** (한국글루텐프리인증). Until December 2026 this post said we had looked and not found one. A manufacturer applies for it, and the ceiling is 20mg of gluten per kg (retrieved December 2026). We have not found a full public list of certified products, so look for the mark on the package itself. Without it, a front-of-package gluten-free claim tells you what the maker states, not what an outside body checked.
 - I once ordered a loaf advertised as "gluten-free" online; a week later the product name had been quietly changed to "rice bread" — no asterisk, no notice.
 
 That last one is the reason for the standing rule in our kitchen: a front-label claim is where the checking starts, and the 원재료명 is where it finishes.
@@ -87,7 +90,7 @@ That last one is the reason for the standing rule in our kitchen: a front-label 
 
 Everything above is written from our reality, which is non-celiac gluten sensitivity. For NCGS, the goal is avoiding wheat as an ingredient — a wheat-free soy sauce and a kitchen that doesn't cook with flour go a long way.
 
-If you're **celiac**, apply a stricter standard than we do. The condiment problem is worse for you, because it's not just *"is there wheat in this soy sauce"* but *"was this pan wiped with the same cloth as the wheat-battered chicken."* Trace amounts that don't bother my wife can genuinely harm a celiac. So: assume shared fryers, shared woks and shared surfaces unless told otherwise, treat "저글루텐" as unsafe, and lean hard on dedicated-GF sources and home cooking where you control the whole chain. A shared wok is the one that catches japchae and stir-fries — the dish can be built entirely from safe ingredients and still come out of a pan that fried something battered. When in doubt, this whole cuisine rewards the person who cooks it themselves.
+If you're **celiac**, apply a stricter standard than we do. The condiment problem is worse for you, because it's not just *"is there wheat in this soy sauce"* but *"was this pan wiped with the same cloth as the wheat-battered chicken."* Trace amounts that don't bother my wife can genuinely harm a celiac. So: assume shared fryers, shared woks and shared surfaces unless told otherwise, treat "저글루텐" as unsafe, and lean on places that can answer the flour and fryer questions, and on home cooking, where you control the whole chain. A shared wok is the one that catches japchae and stir-fries — the dish can be built entirely from safe ingredients and still come out of a pan that fried something battered. When in doubt, this whole cuisine rewards the person who cooks it themselves.
 
 ## The good news: control the condiments, reclaim the cuisine
 
@@ -105,7 +108,7 @@ The single biggest unlock was a standing supply of wheat-free versions of the tw
 
 1. **Treat the fermented condiments as guilty until proven innocent** — soy sauce, gochujang, doenjang, ssamjang.
 2. **Learn to flip and scan the label** for 밀 / 소맥 / 소맥분 (wheat), 보리 (barley), 호밀 (rye) — and don't stop at the bolded allergen line, which only has to declare wheat. Full method in our [label-reading guide](/blog/reading-korean-food-labels).
-3. **Cook the naturally-safe base, control the sauce.** Rice, dangmyeon, plain-grilled protein, and vegetables get you surprisingly far.
+3. **Cook the naturally wheat-free base, control the sauce.** Rice, dangmyeon, plain-grilled protein, and vegetables get you surprisingly far.
 4. When you *do* eat out, use the [restaurant list](/blog/gluten-free-restaurants-seoul) and say "wheat allergy," not "gluten-free."
 
 ## Related guides

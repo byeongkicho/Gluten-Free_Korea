@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "hidden-gluten-korean-food",
+  "source_ref": "working-tree",
+  "content_sha256": "f8c2adfcc4c4783f27e34c3fa6dbe5d2a32472d090a7eb83e5c5a9001ad0453b",
+  "judged_at": "2026-12-25T03:48:00.902Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 2,
+          "max": 3,
+          "note": "The piece does answer 'where is the gluten in Korean food' with a crisp thesis, but only after roughly 160 words of revision changelog — the answer arrives by detour, at the far edge of the window.",
+          "evidence_quote": "*Updated August 2026: anchored the soy sauce claim to the manufacturer's own ingredient listing, added the mandatory-allergen gap for barley and rye, removed a percentage figure we could not source"
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 55 characters including the appended ' | Gluten-Free Korea', description is 153, the keyword sits naturally in both, and the description adds the condiment list, barley gap and swaps rather than restating the title.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Most headings carry the argument and a skim reconstructs the case, but one is a bare label rather than a finding.",
+          "evidence_quote": "## Second-tier hidden sources"
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Four distinct internal destinations, each earned at the point of need — the label guide where the four-step method is deferred, the restaurant list where eating out comes up, and the pillar guide as the entry point.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All three FAQ answers stand alone and are carried by the body, but the fish-cake frequency claim is stated more strongly in the FAQ than the body establishes.",
+          "evidence_quote": "typically bound with wheat starch"
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Named places with dates and outcomes ('237 Pizza in Hannam… still closed when we last went by in summer 2026', monil2 house in Yeonnam, Lotte Mart/Emart/Kim's Club), a specific failure ('a week later the product name had been quietly changed to \"rice bread\"'), and the wife's aunt brewing 집간장 — all first-hand and checkable.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Product-level specificity throughout (Sempio 양조간장 501, Ottogi 옛날당면 vs 옛날녹두당면, KGFC's 20mg/kg ceiling, 제5조제1항 별표 2) with Korean terms glossed on first use, and the brand-vs-product trap named precisely.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Every substantive claim is anchored to a primary source — the manufacturer's own product page, Ottogi's own column, 시행규칙 별표 2 on law.go.kr, and KGFC — each with an explicit retrieval date and a note that the regulation is amended regularly.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated 'what it can't tell you' section states the method's exact ceiling (declared ingredients only, no trace-gluten or shared-equipment finding, not a brand survey), the Goraesa and KGFC gaps are flagged as unverified, and no commercial link appears anywhere.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "search_intent",
+          "severity": "major",
+          "quote": "*Updated August 2026: anchored the soy sauce claim to the manufacturer's own ingredient listing, added the mandatory-allergen gap for barley and rye, removed a percentage figure we could not source",
+          "why": "Three stacked changelog paragraphs (~160 words) sit above the first line of actual answer, pushing the thesis to the very edge of the 200-word window and occupying the entire above-the-fold area that Google samples for snippets. A reader landing on 'gluten in korean food' first reads editorial revision history, not an answer.",
+          "fix": "Move the three update notes to a collapsible block or to the bottom of the piece, directly above 'Related guides', leaving a one-line 'Last updated: December 2026' stamp at the top. Let 'If you take one thing from this post…' be the first body paragraph."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "the dish almost always includes fish cake (어묵), typically bound with wheat starch",
+          "why": "The FAQ answer states fish cake is 'typically' wheat-bound, but the body only establishes that it 'can be bound with wheat starch' and explicitly declines to clear or condemn specific products. If this FAQ renders as a rich result it asserts a frequency the visible content does not support.",
+          "fix": "Change the FAQ wording to 'often bound with wheat starch — and in a stew or at a stall there is no bag to read, so we treat it as wheat', matching the body's own phrasing exactly."
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "## Second-tier hidden sources",
+          "why": "Every other H2 in the piece carries an argument ('The allergen line only covers wheat', 'Noodles: mostly wheat, with two bright spots'); this one is a label. A skimmer learns there is a list but not what it says.",
+          "fix": "Rewrite as something like 'Fish cake, curry roux and fried chicken: the everyday wheat you would not guess' so the heading carries the finding."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 87139,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6333,
+        "output_tokens_details": {
+          "thinking_tokens": 4477
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 87139,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6333,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 87139,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 87139
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "안전 판단을 가르는 핵심 주장(간장·당면·법령·KGFC)은 모두 제조사·법령 원문에 링크되거나 '우리가 직접 본 것이 아니다'로 명시되어 있으나, 2차 목록의 일반화 서술 몇 건은 출처도 관찰 표시도 없다.",
+          "evidence_quote": "**카레 루 (curry roux)** — Japanese-style Korean curry blocks are thickened with wheat flour."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명(샘표 양조간장 501, 오뚜기 옛날당면·옛날녹두당면), 수치(20mg/kg), 날짜(발행 2026-07, 개정 8·9·12월)가 서로 모순되지 않고 FAQ와 본문도 일치하며, 발명된 통계·날짜는 발견되지 않았다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "'Where this comes from, and what it can't tell you' 단락이 방법(직접 쓰는 제품의 원재료명 + 링크된 출처)과 한계(브랜드 조사 아님·제품군별 상이·리포뮬레이션·미량 혼입 입증 불가)를 모두 명시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 선언이 없고(12월 개정에서 'safe' 표현을 걷어냈다고 밝힘), 공용 팬·튀김기·조리도구 교차오염을 식당·노점·잡채 맥락마다 따로 다루며, 셀리악에게 NCGS보다 엄격한 기준을 적용하라고 분명히 구분한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "각 출처에 조회 시점(2026년 8·9·12월)이 붙고, 법령은 '수시 개정', 제품은 '포장 그대로 둔 채 리포뮬레이션'이라는 경과·노후 위험이 본문에서 명시된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 표시 근거를 고시가 아닌 시행규칙 별표 2로 정확히 짚고, 밀은 의무·보리와 호밀은 비의무라는 핵심 사실을 바르게 서술하며 원재료명·알레르기 유발물질·밀떡/쌀떡·밀쌀 등 용어도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "제조사 원문·법령 별표 직결 링크, 라벨에서 찾을 구체적 낱말(밀·소맥분·보리·호밀), KGFC 마크 확인법, 별도 라벨 읽기 가이드까지 독자가 스스로 대조할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "**카레 루 (curry roux)** — Japanese-style Korean curry blocks are thickened with wheat flour.",
+          "why": "2차 목록(카레 루·소시지·드레싱·치킨 반죽·쌀 라면 희소성)은 출처도 '우리 관찰'이라는 표시도 없는 일반화다. 방향이 보수적이라(밀이 있다고 가정) 셀리악 독자를 위험에 빠뜨리지는 않지만, 이 글의 나머지가 주장마다 근거를 붙이는 기준에는 못 미친다.",
+          "fix": "각 항목에 제조사 원재료명 예시 1건을 링크하거나, 조건절을 '우리가 장 본 제품들에서는'처럼 관찰 표시로 바꾼다."
+        },
+        {
+          "criterion": "reader_verification",
+          "severity": "minor",
+          "quote": "**For a trip → monil2 house** in Yeonnam sells travel-sized packets of gluten-free gochujang and soy sauce",
+          "why": "상호가 로마자 변형으로만 적혀 있어 독자가 한국어 간판·지도에서 같은 가게를 특정하기 어렵다. 주장 자체는 '직접 방문 + 라벨 미확인'으로 정직하게 한정되어 점수를 깎지는 않았다.",
+          "fix": "한글 상호를 병기해 독자가 지도·전화로 원재료명을 직접 물어볼 수 있게 한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 92710,
+        "cache_read_input_tokens": 87098,
+        "output_tokens": 7765,
+        "output_tokens_details": {
+          "thinking_tokens": 5803
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 92710,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2435,
+            "cache_read_input_tokens": 87098,
+            "cache_creation_input_tokens": 5612,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 5612
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}
