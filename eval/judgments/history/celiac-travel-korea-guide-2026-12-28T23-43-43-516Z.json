@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "8dafe8340869e475a66f9b20a96af5b0c32700bfa29e8bae89f0286696e71ce0",
+  "judged_at": "2026-12-28T23:45:01.803Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "TL;DR의 첫 불릿이 200단어 안에서 '셀리악으로 한국 여행이 가능한가, 어떻게 하나'라는 키워드 의도에 직답한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "길이와 키워드는 모두 충족하지만 제목 앞머리 문구가 설명 앞머리에 그대로 반복된다.",
+          "evidence_quote": "description: Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you."
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "헤딩이 내용을 서술하고(「Told Us They Are Gluten-Free」, 「Say Wheat Allergy」) 헤딩만 훑어도 티어 논증이 그대로 전달된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "문맥상 필요한 자리에 6개 이상의 내부 링크(장소 페이지·문구 글·라벨 글·편의점 글)가 자연스럽게 놓여 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 5개 모두 본문에 대응 근거(티어1 목록·BBQ 문구·타마리 판매처·밀가루 10% 일화)가 있고 각 답이 단독으로도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "방문 횟수·날짜·지역·통화 시점·봉지 색깔별 라벨 차이 등 직접 관찰 사실과 실패담이 구체적이다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "한글 용어와 로마자 병기, 제조사·제품명(대두식품 강력쌀가루 17%, 고래사, 참쌀설병, 포카칩)까지 독자가 검증 가능한 수준으로 적혀 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2·제조사 FAQ·오리온 상품 페이지·인스타그램 게시물이 모두 게시일 또는 확인일과 함께 링크되어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "NCGS 기준이라 셀리악에 대해 말할 수 없다는 한계와 '가게의 말일 뿐 인증 아님'을 반복 명시하고, 제휴 링크가 없다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "description: Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you.",
+          "why": "제목 'Celiac Travel in Korea: Field Guide'와 설명 앞머리가 동일 문구로 겹쳐, SERP에서 같은 말이 두 줄 연속으로 노출되고 설명이 벌 수 있는 추가 질의 범위를 낭비한다.",
+          "fix": "설명 앞머리를 키워드 반복 없이 가치로 바꾼다. 예: 'Where we ate gluten-free around Seoul, the one allergy phrase that gets the kitchen to check, and what a \"gluten-free\" sign actually means here.'"
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "## In This Guide",
+          "why": "바로 위 'If You're Celiac, Start Here' 5개 규칙과 목차가 연달아 나와 본문 진입 전 요약이 세 겹(TL;DR → 규칙 → 목차)이 된다. 스크롤 깊이가 늘어 모바일에서 첫 실질 문단 도달이 늦다.",
+          "fix": "TL;DR에 앵커 링크를 붙여 목차 기능을 흡수하거나, 'In This Guide' 블록을 접이식으로 돌려 TL;DR → 셀리악 규칙 → 본문으로 바로 잇는다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 31211,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4773,
+        "output_tokens_details": {
+          "thinking_tokens": 2714
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 31211,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4773,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 31211,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 31211
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "Nearly every factual claim is sourced or explicitly attributed (\"told us in the shop\", \"field notes, not a database\"), but a brand-level product claim is passed on with no source and no attribution to the authors' own observation.",
+          "evidence_quote": "A few brands make versions without wheat — Goraesa (고래사) is the name that comes up most, but verify the specific product's 원재료명"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "Product names, figures (17%/13% rice-flour gluten, 10% wheat loaf), and dates (visits, Instagram posts, blogger post, law amendment) are all checkable and internally consistent, including the elapsed-time arithmetic.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "The piece states its evidence base and its limits explicitly — shop statements are labelled as such, the pattern section is labelled field notes, and borrowed snack data is labelled as leads from a blogger.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "No absolute safety guarantees; NCGS is never conflated with celiac disease, cross-contamination is addressed at grills, fryers, toasters, ovens and shared facilities, and Tier 1 is framed as the shop's word rather than certification.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "Dates are given with elapsed time flagged where it matters (blogger roundup \"more than three years old\", HQ call \"More than a year has passed\", links \"last checked in August 2026\") and reformulation risk is stated plainly.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "The load-bearing labelling fact is stated correctly — mandatory allergen declaration covers wheat only, with barley and rye excluded — and Korean terms, phrases and product categories (밀떡/쌀떡, 어묵, 집간장, 맥아/엿기름) are accurate.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "Readers get direct links to the 시행규칙 별표 2 text, the Orion product page and the rice-flour maker's FAQ, plus the exact Korean words to scan and the exact questions to ask a bakery or kitchen.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "A few brands make versions without wheat — Goraesa (고래사) is the name that comes up most, but verify the specific product's 원재료명",
+          "why": "A named brand is presented as the known wheat-free fish cake option with no source and no statement that the authors checked it themselves; \"the name that comes up most\" points at unattributed hearsay. The verify instruction keeps it out of safety-decision territory, but the claim itself is not checkable as written.",
+          "fix": "Either cite a specific Goraesa product page or 원재료명 image with a retrieval date, or restate it as hearsay the authors have not verified (e.g. \"other GF travellers name Goraesa (고래사); we have not checked a packet ourselves\")."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 31211,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 5589,
+        "output_tokens_details": {
+          "thinking_tokens": 4435
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 31211,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5589,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 31211,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 31211
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

@@ -151,12 +151,14 @@ export default function GuidePage() {
             <span className="lang-en">
               In Korea, products sold as &apos;rice bread&apos; (쌀빵) are not always gluten-free.
               Some use a mix of rice flour and wheat flour (e.g. 90% rice, 10% wheat).
-              Always check the label or ask staff directly before purchasing.
+              Rice flour sold for baking can also have gluten mixed in, so &quot;no wheat flour&quot; is not the whole answer.
+              Before you buy, check the label, or ask staff both questions: is there wheat flour in it, and does the rice flour have gluten in it?
             </span>
             <span className="lang-ko">
               한국에서 &apos;쌀빵&apos;으로 판매되는 제품이 항상 글루텐프리인 것은 아닙니다.
               쌀가루와 밀가루를 혼합해 만드는 경우가 있습니다 (예: 쌀가루 90% + 밀가루 10%).
-              구매 전 반드시 라벨을 확인하거나 직원에게 밀가루 포함 여부를 직접 물어보세요.
+              제빵용 쌀가루에는 글루텐을 섞은 제품(강력·중력 쌀가루)도 있어서, 밀가루가 없다는 말만으로는 알 수 없습니다.
+              구매 전 라벨을 확인하거나, 직원에게 밀가루가 들어가는지와 글루텐이 들어간 쌀가루를 쓰는지를 함께 물어보세요.
             </span>
           </p>
         </section>

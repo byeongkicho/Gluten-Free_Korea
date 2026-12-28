@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "8dafe8340869e475a66f9b20a96af5b0c32700bfa29e8bae89f0286696e71ce0",
+  "judged_at": "2026-12-28T23:45:00.830Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The TL;DR answers \"celiac travel korea\" within the first 200 words — doable with prep, the three shops, the allergy phrase, the label words — and a dedicated celiac rules block follows immediately.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "Keyword present and both lengths pass (55 chars with the appended suffix; ~136 chars), but the description duplicates the title's opening phrase verbatim.",
+          "evidence_quote": "Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you."
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument (\"If You're Celiac, Start Here\", \"What Korean Food Actually Looks Like, From a Gluten Angle\", \"Tier 1 — Told Us They Are Gluten-Free\"), so a skim yields the thesis.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six distinct internal destinations (restaurants post, monil2 place page, phrases guide, label guide, snacks post, about) each placed where a reader would want the deeper file.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All five frontmatter Q/As are reproduced verbatim in the visible FAQ and each is established in the body, and each answer carries its own caveat so it stands alone as a rich result.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated visits (six times June 2025–October 2026; 14 February 2026), named dishes, a recorded phone call to franchise HQ, and failures that are owned (a loaf renamed to \"rice bread\", \"I didn't write down when\").",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms are given in hangul with romanisation and gloss, products are named (Goraesa, 참쌀설병 pink vs green, Poca Chip Original/Onion), and the 17%/13% rice-flour gluten figures are checkable against the cited source.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources are linked with dates throughout: the maker's own product FAQ, Orion's product page, the shops' Instagram posts, and the labelling rule with its amendment and enforcement dates.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The piece repeatedly states what it cannot establish (\"That is the shop's word, not a certificate\", \"We can't tell you how it works for celiac disease\"), logs its own corrections in a dated update note, and carries no commercial links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Celiac travel in Korea: where we ate gluten-free around Seoul",
+          "why": "The description opens by repeating the title's exact phrase \"Celiac Travel in Korea\", so the SERP snippet wastes its first 22 characters restating the headline instead of adding a second hook.",
+          "fix": "Rewrite the description to start with the payoff rather than the keyword, e.g. \"Three Seoul-area shops told us their food is gluten-free, one allergy phrase that makes kitchens check, and what a GF sign actually means.\""
+        },
+        {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "My wife has non-celiac gluten sensitivity (not celiac). Celiac travelers: apply stricter standards than we do.",
+          "why": "The keyword is \"celiac travel korea\" but the piece's own evidence base is NCGS, which it discloses honestly; a celiac searcher gets rules rather than celiac-verified venues. Honest, but worth flagging for keyword-fit.",
+          "fix": "Consider a sibling piece targeting the NCGS keyword set, and keep this one anchored on the celiac-specific decision rules (Tier 1 + reconfirmation + barley/rye) that a celiac reader cannot get elsewhere."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 94842,
+        "output_tokens": 4582,
+        "output_tokens_details": {
+          "thinking_tokens": 3057
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4582,
+            "cache_read_input_tokens": 94842,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "대부분의 사실 주장이 링크로 출처가 달리거나 「field notes, not a database」처럼 저자 관찰로 명시되어 있으나, 타마리의 밀 함유 주장 등 출처 없는 일반 주장이 남아 있다.",
+          "evidence_quote": "not all tamari is wheat-free, as some brands include a small amount of wheat"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "상호·방문 횟수·날짜(monil2 6회 2025-06~2026-10, Cafe Rebirth 2026-02-14, 237 Pizza 폐업)와 TL;DR·FAQ·목차의 수치가 서로 일치하고, 수치 주장(강력쌀가루 17%·중력 13%, Poca Chip 알레르겐)은 모두 검증 가능한 링크를 동반한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "무엇으로 알았는지(원재료명 읽기·매장 문의·전화)와 그 방법이 증명하지 못하는 것(「the shop's word, not a certificate, and we can't audit a kitchen」, 블로거 출처는 lead)을 모두 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대적 안전 보증이 없고, 교차오염(공용 그릴·튀김기·토스터·오븐·같은 시설 문구)을 해당 지점마다 다루며, NCGS와 셀리악을 반복해서 분리해 셀리악 위험을 낮춰 말하지 않는다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "출처 날짜가 모두 적혀 있고 경과 시간이 필요한 곳에서 명시된다(블로거 「published October 2023, so more than three years old」, 통화 「More than a year has passed」, 재확인 날짜, 제조사 임의 리뉴얼 경고).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "한국 의무 알레르기 표시가 밀만 포함하고 보리·호밀·귀리는 아니라는 핵심 사실을 시행규칙 별표2 링크와 함께 정확히 서술했고, 용어(원재료명·소맥분·엿기름·밀떡/쌀떡)와 문장도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2·오리온 제품 페이지·대두식품 FAQ 직링크와 함께 스캔할 한글 낱말 목록, 제과점·매장에 던질 구체적 질문 문장을 주어 독자가 직접 확인할 수 있다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "not all tamari is wheat-free, as some brands include a small amount of wheat",
+          "why": "타마리 대체재 권고는 안전 판단에 쓰이는 문장인데, 이 주장만은 출처도 없고 저자 관찰로도 표시되어 있지 않다. 방향은 보수적(라벨 확인 권고)이라 위험을 키우지는 않지만 독자가 검증할 길이 없다.",
+          "fix": "밀을 포함하는 타마리 브랜드 1개의 원재료명 사진·제품 페이지를 링크하거나, 「우리가 서울에서 라벨을 읽어 본 범위에서는」처럼 관찰임을 명시한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 94801,
+        "output_tokens": 5250,
+        "output_tokens_details": {
+          "thinking_tokens": 3868
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5250,
+            "cache_read_input_tokens": 94801,
+            "cache_creation_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

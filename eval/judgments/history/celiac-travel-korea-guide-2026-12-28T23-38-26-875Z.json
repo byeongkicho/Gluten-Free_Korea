@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "312e82fa2550b81b82295b599ffa92c44ce6bf9ce4a24d5a10ff4784529a0b25",
+  "judged_at": "2026-12-28T23:40:02.214Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The TL;DR answers \"celiac travel korea\" within the first 200 words — doable with prep, the Tier 1 shops, the allergy phrase, the convenience-store scan — and flags the celiac-specific escalations inline before the NCGS disclaimer.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "Keyword present and both lengths pass (54 chars with the appended site name; ~136 chars), but the description duplicates the title's opening phrase verbatim — one violation.",
+          "evidence_quote": "description: Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you."
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings describe rather than label (\"What Korean Food Actually Looks Like, From a Gluten Angle\", \"The One Phrase That Works: Say Wheat Allergy\", tier names), and skimming them alone yields the argument; the stacked intro blocks are a minor drag, not a point.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six-plus contextual internal links (/place/monil2-house, phrases guide, label guide, snacks post, Seoul restaurants, /about), each placed where the reader would actually want the deeper page.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All five frontmatter Q/As are established in the body (wheat in soy sauce/gochujang, the BBQ script and grill caution, the three shops with dates, tamari stockists, the flour-ratio and rice-flour-gluten questions) and each answer stands alone as a rich result.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dense with observed specifics — six visits June 2025 to October 2026, 14 February 2026, a franchise HQ call in summer 2025, pink vs green Chamsal Seolbyeong packets, a product quietly renamed to \"rice bread\" — including things that went wrong and a retracted GFCO claim.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms are given in hangul with romanisation (어묵/eomuk, 밀떡, 집간장), brands are named (Goraesa, Poca Chip, Chamsal Seolbyeong), and figures are checkable (17% / 13% rice-flour gluten, 10% wheat loaf).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources are linked with publication or retrieval dates throughout — the 대두식품 product FAQ (retrieved 28 December 2026), the 시행규칙 별표 2 with amendment and in-force dates, Orion's own product page (re-verified August 2026), and dated Instagram posts for both shop claims.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "States plainly what the method cannot establish (\"We can't tell you how it works for celiac disease\", \"That is the shop's word, not a certificate\", \"that is one meal\", \"I didn't write down when\"), carries a dated correction log, and has no commercial or affiliate links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "description: Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you.",
+          "why": "The description opens with the exact title phrase and colon structure (\"Celiac Travel in Korea:\" / \"Celiac travel in Korea:\"), so the SERP snippet repeats the headline instead of adding a second hook. Length and keyword placement are otherwise fine.",
+          "fix": "Rewrite the description to lead with the payoff rather than the title phrase, e.g. \"Where we ate gluten-free around Seoul, the Korean allergy phrase that actually works, and what a 'gluten-free' sign really means — notes from two years of celiac-level checking.\" Keep it under 155 characters."
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "## In This Guide",
+          "why": "Three stacked intro blocks (TL;DR → If You're Celiac, Start Here → In This Guide) push the narrative lede past ~400 words, and \"In This Guide\" largely restates the TL;DR, so a skimmer reads the same ground three times before any new information.",
+          "fix": "Fold the numbered contents list into the TL;DR or drop it — the descriptive H2s already carry the argument for skimmers and jump-link navigation."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "([seiming.tistory.com](https://seiming.tistory.com/243), published October 2023, so more than three years old)",
+          "why": "Correctly dated and openly flagged as stale, but a third-party blog roundup is the sole support for several named snack claims in a section that otherwise cites manufacturer pages. Not a withheld point, since the age and the secondhand status are both disclosed.",
+          "fix": "Replace the blog-sourced snack names with Orion/Nongshim/Lotte product pages (as already done for Poca Chip) or move them behind the snacks post and keep only the primary-sourced items here."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88942,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5055,
+        "output_tokens_details": {
+          "thinking_tokens": 3134
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88942,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5055,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88942,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88942
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장이 출처 링크 또는 「우리가 들었다·우리가 봤다」 로 표시돼 있으나, 어묵 브랜드 언급 한 건이 출처도 자기 관찰도 아닌 전언으로 남아 있다.",
+          "evidence_quote": "Goraesa (고래사) is the name that comes up most, but verify the specific product's 원재료명"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "업체명·방문 횟수·날짜(6회 2025.6~2026.10, 2026-02-14, 2023-10 블로그, 강력 17%/중력 13%)가 상호 모순 없이 맞물리고, Tier 2 「five」 와 실제 5곳도 일치한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "「매장에서 들은 말이지 인증서가 아니다」 ·「field notes, not a database」 ·「staff answer, not a kitchen audit」 로 방법과 그 한계를 명시하고, 블로거 전언과 제조사 출처를 구분해 표시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고 공용 불판·튀김기·토스터·오븐·같은 시설 문구를 모두 다루며, NCGS 기준임을 반복 고지하고 셀리악에겐 더 엄격한 기준을 요구한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "출처마다 날짜가 붙고 경과 시간(블로그 3년 초과, 본사 통화 1년 초과)과 「제조사는 예고 없이 배합을 바꾼다」 가 명시돼 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "핵심 사실인 「의무 알레르기 표시는 밀만, 보리·호밀은 비대상」 이 정확히 서술되고 시행규칙 별표 2 근거·한국어 표현(밀떡·엿기름·집간장·식혜)도 모두 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2·제조사 제품 페이지·대두식품 FAQ 직링크와 스캔할 한글 낱말·질문 문구를 제공해 독자가 직접 확인할 경로가 구체적이다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Goraesa (고래사) is the name that comes up most, but verify the specific product's 원재료명",
+          "why": "식품 안전 맥락에서 특정 브랜드를 「가장 많이 거론된다」 는 전언으로 제시했을 뿐, 출처도 저자 직접 확인도 아니다. 검증 지시가 붙어 있어 행동 위험은 낮지만 기준상 무출처 주장이다.",
+          "fix": "해당 제품 원재료명을 직접 확인한 날짜를 적거나, 브랜드명을 빼고 「밀 없는 어묵을 내는 브랜드가 일부 있다」 수준으로 낮춘다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "staff told us it was wheat-free but made in a shared kitchen, and it sat fine with my wife",
+          "why": "공용 주방 사실은 공개했지만, 다른 Tier 2 항목과 달리 이 항목에만 「셀리악이면 …」 한 줄이 없어 일관성이 떨어진다. 글 앞부분 규칙 4가 보완하므로 차단 사유는 아니다.",
+          "fix": "다른 항목처럼 「공용 주방이므로 셀리악이라면 권하지 않는다」 한 줄을 같은 문단에 붙인다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88901,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6266,
+        "output_tokens_details": {
+          "thinking_tokens": 4758
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88901,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6266,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88901,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88901
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "celiac-travel-korea-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "312e82fa2550b81b82295b599ffa92c44ce6bf9ce4a24d5a10ff4784529a0b25",
+  "judged_at": "2026-12-28T23:42:34.351Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "TL;DR 첫 단락이 'Korea is doable gluten-free — with prep'로 키워드 의도(셀리악 여행자가 한국에서 먹을 수 있는가·어떻게)를 200단어 안에서 바로 답하고, 바로 뒤 'If You're Celiac, Start Here'가 셀리악 전용 5개 규칙을 올려준다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "제목 55자(렌더 접미사 포함)·설명 약 135자로 길이는 통과하지만, 설명이 제목의 'Celiac Travel in Korea:' 구문을 그대로 반복한다.",
+          "evidence_quote": "description: Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you."
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "'Told Us They Are Gluten-Free', 'The One Phrase That Works: Say Wheat Allergy', 'Reading Korean Labels: The Words That Matter'처럼 내용을 서술하는 제목들이라 헤딩만 훑어도 논지(티어 구분→알러지 프레이밍→라벨 한계)가 그대로 전달된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "/place/monil2-house, /blog/korean-gluten-free-phrases, /blog/reading-korean-food-labels, /blog/korean-convenience-store-gf-snacks 등이 각 주장의 '더 자세한 방법'이 필요한 지점에 정확히 놓여 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "5개 FAQ 모두 본문에 대응 근거(된장 밀 표기, 불판 교차오염, 세 곳의 방문 날짜, 타마리 구입처, 쌀가루 글루텐 함유)가 있고 각 답변이 단독 리치 결과로도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "'six times between June 2025 and October 2026', 14 February 2026, 2025년 여름 본사 통화, 10% 밀가루를 밝힌 빵집 주인, 온라인 상품명이 조용히 바뀐 건, 기록을 안 남긴 방문은 안 남겼다고 적은 점까지 관찰 사실이 구체적이다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "대두식품 강력쌀가루 17%·중력 13%, 참쌀설병 분홍/초록 포장 차이, 고래사 어묵, 밀떡/쌀떡 구분 등 독자가 직접 확인 가능한 수준으로 제품명과 수치를 제시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "시행규칙 별표2(총리령 제2004호, 2024-12-30 개정·2026-01-01 시행), 대두식품 제품 FAQ(2026-12-28 확인), 오리온 제품 페이지(2026-08 재확인), 인스타 게시 일자까지 1차 출처에 날짜가 붙어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "'We can\\'t tell you how it works for celiac disease', 'That is the shop\\'s word, not a certificate', 'That is one meal' 등 방법론의 한계를 명시하고 제휴 링크가 없으며 과거 GFCO 표기 철회까지 공개했다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you.",
+          "why": "메타 설명이 제목 'Celiac Travel in Korea: Field Guide'의 앞 구문을 콜론 구조까지 그대로 반복해, SERP에서 같은 문구가 두 줄 연속 노출되고 설명이 벌 수 있는 추가 질의 커버리지를 잃는다.",
+          "fix": "설명을 중복 없는 리드로 바꾼다. 예: \"Where we ate gluten-free around Seoul, the Korean allergy phrase that gets kitchens to check, and why a 'gluten-free' sign usually means low-gluten.\" (키워드는 제목이 이미 점유)"
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "Everything here except Poca Chip traces to a Korean blogger's roundup ([seiming.tistory.com](https://seiming.tistory.com/243), published October 2023, so more than three years old), so treat those as leads",
+          "why": "출처 품질과 노후도를 스스로 밝힌 점은 신뢰에 유리하지만, 과자 목록의 대부분이 3년 지난 개인 블로그 단일 출처에 걸려 있어 해당 섹션의 권위 신호가 글의 나머지(법령·제조사 1차 출처)보다 뚜렷하게 약하다.",
+          "fix": "Doritos·Banana Kick·예감 등 각 품목을 오리온/롯데/농심 제품 페이지의 알레르기 표기로 1건씩 교체하고, 확인 월과 함께 제조사 링크를 붙인다. 확인 못 한 품목은 목록에서 빼거나 '미확인'으로 분리한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25311,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4099,
+        "output_tokens_details": {
+          "thinking_tokens": 2064
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25311,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4099,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 25311,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25311
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "대부분의 주장이 출처(대두식품 FAQ·Orion 제품 페이지·법령 별표2·인스타그램 게시일)나 「field notes, not a database」 같은 자기 관찰 표시로 묶여 있으나, 어묵 브랜드 한 건이 출처도 자기 관찰도 아닌 전언으로 떠 있음.",
+          "evidence_quote": "Goraesa (고래사) is the name that comes up most, but verify the specific product's 원재료명"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "상호·방문 횟수·날짜(모닐2 2025-06~2026-10, Cafe Rebirth 2026-02-14, ssaltongdak 통화 후 「1년 이상 경과」, 블로거 글 2023-10 → 「3년 이상」)가 서로 들어맞고 날조된 수치·제품이 보이지 않음.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "매장 구두 확인·라벨 판독·본사 전화라는 경로를 밝히고 「주방을 감사할 수 없다」·「인증이 아니다」·블로거 출처는 단서일 뿐이라는 한계까지 명시, 과거 GFCO 오기까지 공개함.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고 교차오염(공용 그릴·튀김기·토스터·같은 시설 문구)과 보리·호밀·귀리 공백을 반복 처리하며 셀리악 기준을 NCGS보다 항상 더 엄격하게 둠.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "각 출처에 확인일(2026-12-28 retrieved, 2026-08 re-verified, 2026-12-23)과 경과 시간을 붙이고 「제조사는 예고 없이 배합을 바꾼다」는 상시 경고를 둠.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "밀·소맥분·보리·맥아/엿기름·호밀·귀리, 밀떡/쌀떡, 식혜=엿기름, 집간장 등 용어와 행정구역이 정확하고 의무표시 대상이 밀뿐이라는 핵심 사실을 명시적으로 적음.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표2·제조사 FAQ·제품 페이지 직링크와 매장에 물을 한국어 문장(밀가루 알러지·강력/중력 쌀가루 질문)을 주어 독자가 직접 확인할 경로를 제공함.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Goraesa (고래사) is the name that comes up most, but verify the specific product's 원재료명",
+          "why": "어떤 어묵 브랜드가 밀 없이 나오는지는 구매 판단에 쓰이는 정보인데, 근거가 출처도 저자 관찰도 아닌 익명의 통념(\"the name that comes up most\")이다. 같은 섹션의 field-notes 면책이 「라벨을 읽고 주방에 물었다」는 범위라 이 문장을 덮지 못한다.",
+          "fix": "고래사 특정 제품의 원재료명(제품 페이지 또는 패키지 사진)을 확인일과 함께 링크하거나, 브랜드명을 빼고 「밀 없는 제품을 내는 브랜드가 있으니 원재료명으로 확인하라」로만 남긴다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "staff told us it was wheat-free but made in a shared kitchen, and it sat fine with my wife",
+          "why": "Tier 2의 다른 네 곳(Dark & Light·Grain Seoul·benir·ssaltongdak)은 모두 「If you're celiac, ask ...」 줄을 달았는데, 공용 주방이 이미 확인된 이 항목만 셀리악용 지시가 없다. 교차오염 사실 자체는 공개돼 있어 차단은 아니나 가장 위험한 항목에 가장 약한 안내가 붙어 있다.",
+          "fix": "해당 항목에 「공용 주방이 확인된 곳이므로 셀리악이라면 이 메뉴는 건너뛰거나 전용 도구·오븐 여부를 직접 확인하라」 한 줄을 다른 Tier 2 항목과 같은 형식으로 추가한다."
+        },
+        {
+          "criterion": "source_recency",
+          "severity": "minor",
+          "quote": "The label-law and manufacturer links were last checked in August 2026.",
+          "why": "본문에서는 대두식품 FAQ를 2026-12-28 retrieved, 237pizza.com을 2026-12-23로 적어 제조사 링크 확인일이 각주와 어긋난다. 보수적 방향의 불일치(실제가 더 최신)라 독자를 위험에 두지는 않지만, 확인일을 신뢰해 재검증 시점을 잡는 독자에게는 혼선이다.",
+          "fix": "각주를 「법령 링크는 2026년 8월, 제조사 링크는 2026년 12월 확인」처럼 항목별로 쪼개거나, 본문 inline 확인일만 남기고 각주의 포괄 문장을 뺀다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25311,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 10973,
+        "output_tokens_details": {
+          "thinking_tokens": 8722
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25311,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 10973,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 25311,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25311
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

@@ -3,6 +3,7 @@ slug: celiac-travel-korea-guide
 title: "Celiac Travel in Korea: Field Guide"
 description: "Celiac travel in Korea: where we ate gluten-free around Seoul, the allergy phrase to use, and what a \"gluten-free\" sign really tells you."
 date: 2026-04-27
+updated: 2026-12-29
 author: Ki
 keyword: "celiac travel korea"
 ogImage: /og-default.png
@@ -18,7 +19,7 @@ faq:
   - q: "Which Korean soy sauce is gluten-free?"
     a: "Commercial Korean soy sauces almost all contain wheat. Imported Japanese tamari is the easiest substitute to find in Seoul (Lotte Mart, larger Emart, Kim's Club) — but check the label: not all tamari is wheat-free, as some brands include a small amount of wheat. For long-term residents, traditional home-brewed soy sauce (집간장) without wheat is the classic option."
   - q: "Can I buy gluten-free bread in Korea?"
-    a: "Yes, but verify. Some \"rice bread\" shops blend wheat flour into the dough — one bakery owner cheerfully told us his was 10% wheat. Ask any bakery what share of the flour is wheat. monil2 house (bread and cakes) and Cafe Rebirth (cakes) told us they are gluten-free; ask them again on the day, and ask Cafe Rebirth about oats."
+    a: "Yes, but verify. Some \"rice bread\" shops blend wheat flour into the dough — one bakery owner cheerfully told us his was 10% wheat. Others may be using rice flour that has gluten mixed in, so \"no wheat flour\" isn't the whole answer. Ask any bakery two things: what share of the flour is wheat, and whether the rice flour has gluten in it. monil2 house (bread and cakes) and Cafe Rebirth (cakes) told us they are gluten-free; ask them again on the day, and ask Cafe Rebirth about oats."
 ---
 
 ## TL;DR
@@ -35,7 +36,7 @@ Everything below comes from eating here at my wife's NCGS standard — your stan
 
 1. **Start with the places that told us they are gluten-free** (Tier 1 below), and ask them again when you go. Everywhere else needs more questions.
 2. **Read the full ingredient list (원재료명), not just the allergen line.** Of the gluten grains, Korea's mandatory allergen labeling flags only wheat — barley, malt and rye can be in the product without a flag (details in the label section).
-3. **Treat "gluten-free" signage as low-gluten until proven otherwise**, and ask about the flour ratio. "Rice bread" is not a promise.
+3. **Treat "gluten-free" signage as low-gluten until proven otherwise**, and ask two things: how much of the flour is wheat, and whether the rice flour has gluten in it. "Rice bread" is not a promise.
 4. **Assume shared grills, fryers, and facilities** unless the kitchen tells you otherwise, and skip anything with the shared-facility disclaimer on the label.
 5. **Frame every request as a wheat allergy (밀가루 알러지) and reconfirm once.** Then rule out barley and rye too, because a wheat answer doesn't cover them. The phrase section below has both scripts.
 
@@ -96,6 +97,8 @@ Then there's a second tier of hidden gluten:
 And then there's the marketing trap.
 
 Korea's gluten-free wave is mostly diet-trend marketing, not celiac awareness. During our first year back (2025–26), I asked bakery owners under "Gluten-Free" neon signs about their flour ratio and was told cheerfully: "Oh, 90% rice flour, 10% wheat flour." I once ordered a loaf of "gluten-free bread" online; a week later the product name had been quietly changed to "rice bread" — no asterisk, no apology. Don't trust the sign. Read the ingredient list, or ask an operator who can answer the flour question.
+
+The ratio is only half of that question. Rice flour sold for baking can come with gluten already mixed in: one Korean maker, 대두식품, puts its 강력쌀가루 (strong rice flour) at 17% gluten and its 중력쌀가루 (medium) at 13% in its [product FAQ](https://idaedoo.com/sub04010201), and calls only the 박력쌀가루 (soft) gluten-free (retrieved 28 December 2026). A baker using either of the first two can truthfully say there is no wheat flour in the bread. So ask this as well: **글루텐이 들어간 쌀가루(강력·중력 쌀가루)를 쓰시나요?** ("Do you use rice flour with gluten in it?") You want 아니요 (no).
 
 ---
 
@@ -261,7 +264,7 @@ Of the places in this guide, three told us so: monil2 house in Yeonnam, Seoul (s
 Commercial Korean soy sauces almost all contain wheat. Imported Japanese tamari is the easiest substitute to find in Seoul (Lotte Mart, larger Emart, Kim's Club) — but check the label: not all tamari is wheat-free, as some brands include a small amount of wheat. For long-term residents, traditional home-brewed soy sauce (집간장) without wheat is the classic option.
 
 **Can I buy gluten-free bread in Korea?**
-Yes, but verify. Some "rice bread" shops blend wheat flour into the dough — one bakery owner cheerfully told us his was 10% wheat. Ask any bakery what share of the flour is wheat. monil2 house (bread and cakes) and Cafe Rebirth (cakes) told us they are gluten-free; ask them again on the day, and ask Cafe Rebirth about oats.
+Yes, but verify. Some "rice bread" shops blend wheat flour into the dough — one bakery owner cheerfully told us his was 10% wheat. Others may be using rice flour that has gluten mixed in, so "no wheat flour" isn't the whole answer. Ask any bakery two things: what share of the flour is wheat, and whether the rice flour has gluten in it. monil2 house (bread and cakes) and Cafe Rebirth (cakes) told us they are gluten-free; ask them again on the day, and ask Cafe Rebirth about oats.
 
 ---
 
@@ -286,6 +289,6 @@ More from this series:
 
 ---
 
-*Updated December 2026: this guide no longer calls any shop "dedicated gluten-free". Each entry now says what we were told in the shop, or what we ate, with the date where we have one. 237 Pizza is marked closed, Dark & Light is corrected to a single visit, and wording that promised safety we can't check is gone. The label-law and manufacturer links were last checked in August 2026.*
+*Updated December 2026: this guide no longer calls any shop "dedicated gluten-free". Each entry now says what we were told in the shop, or what we ate, with the date where we have one. 237 Pizza is marked closed, Dark & Light is corrected to a single visit, and wording that promised safety we can't check is gone. The bakery advice now also asks whether the rice flour has gluten in it; before, it asked only about wheat flour. The label-law and manufacturer links were last checked in August 2026, except where a later date is given.*
 
 *First published April 2026 · last updated December 2026. My wife and I have eaten at every restaurant and cafe listed in this guide. The full directory at [noglutenkorea.com](https://noglutenkorea.com) also lists places we have not been to.*
