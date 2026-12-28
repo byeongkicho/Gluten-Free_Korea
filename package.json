@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev -H 0.0.0.0 -p 3000",
     "build:places": "node scripts/build_places.mjs",
-    "validate:places": "node scripts/validate_places.mjs",
+    "validate:places": "node scripts/validate_places.mjs && node scripts/check-images.mjs live",
     "build": "next build",
     "pages:build": "npm run build:places && npm run build && next-on-pages",
     "start": "next start",
@@ -24,6 +24,7 @@
     "generate:caption": "node scripts/generate-caption.mjs",
     "judge": "node scripts/judge-post.mjs",
     "check:harness": "node scripts/check-harness.mjs",
+    "check:safety": "node scripts/safety-copy/lint-safety-copy.mjs",
     "health": "node scripts/healthcheck.mjs",
     "health:summary": "node scripts/daily-summary.mjs",
     "ga4": "node --env-file=.env scripts/ga4-report.mjs",

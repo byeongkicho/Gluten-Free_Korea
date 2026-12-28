@@ -1,0 +1,6 @@
+[
+ {"file":"app/contact/page.js","rule":"claim-dedicated","text":"A dedicated gluten-free kitchen, a bakery using rice flour","reason":"독자에게 「이런 곳을 알려 달라」 고 청하는 문장 — 어느 가게를 전용이라 부르지 않는다","by":"Ki 승인 2026-12-29","at":"2026-12-25"},
+ {"file":"content/blog/gluten-free-butter-tteok.md","rule":"claim-safe","text":"a rare safe item on someone else's menu","reason":"우리가 찾던 것을 말하는 문장 — 특정 음식이 안전하다는 말이 아니다","by":"Ki 승인 2026-12-29","at":"2026-12-25"},
+ {"file":"content/blog/hidden-gluten-korean-food.md","rule":"claim-safe","text":"shifted from chasing safe restaurants to stocking a safe kitchen","reason":"우리 집 생활 이야기 — 특정 식당 단언이 아니다","by":"Ki 승인 2026-12-29","at":"2026-12-25"},
+ {"file":"content/blog/reading-korean-food-labels.md","rule":"claim-trust","text":"I'll do it without thinking: pick up a new snack","reason":"라벨을 뒤집어 보는 버릇 이야기 — 확인 없이 먹는다는 말이 아니다","by":"Ki 승인 2026-12-29","at":"2026-12-25"}
+]

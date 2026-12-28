@@ -1,0 +1,15 @@
+{
+  "id": "safety-copy-001",
+  "name": "안전 문장 점검",
+  "description": "독자에게 보이는 글에 「전용·안전」 단언, 밀만 말하는 문장, 편집 메모, 깨진 내부 링크, 영·한 데이터 불일치가 없는지 확인",
+  "steps": [
+    {
+      "command": "npm run check:safety",
+      "check": "exit_code_zero",
+      "desc": "ERROR 0건 (REVIEW 는 사람이 읽는다)"
+    }
+  ],
+  "threshold": 0.9,
+  "category": "안전 문장",
+  "weight": "high"
+}

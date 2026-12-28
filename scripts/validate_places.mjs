@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const placesPath = path.resolve(__dirname, "..", "data", "places.json");
+const overridesPath = path.resolve(__dirname, "..", "data", "overrides.json");
 
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -25,6 +26,8 @@ async function main() {
   if (!Array.isArray(places)) {
     fail("places.json must be a top-level array");
   }
+
+  const overrides = JSON.parse(await fs.readFile(overridesPath, "utf8"));
 
   const seenSlugs = new Set();
   const seenSids = new Set();
@@ -55,6 +58,17 @@ async function main() {
         fail(`duplicate sid found: ${sid}`);
       }
       seenSids.add(sid);
+    }
+
+    // overrides.json 에 사진 목록을 직접 적은 매장: 고치고 build:places 를 안 돌리면 두 목록이 달라진다.
+    const override =
+      overrides[place.naverPlaceId] ||
+      Object.values(overrides).find((item) => item.slug === slug);
+    if (
+      override?.images?.length &&
+      JSON.stringify(override.images) !== JSON.stringify(place.images)
+    ) {
+      fail(`${slug}: images differ from overrides.json — run npm run build:places`);
     }
   });
 

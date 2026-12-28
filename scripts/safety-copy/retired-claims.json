@@ -1,0 +1,38 @@
+[
+ {
+  "id": "kr-certifier-none",
+  "pattern": "\\bno Korean (?:third-party certifier|equivalent)\\b|\\bfound no Korean equivalent\\b|(?:국내|한국)[^.]{0,20}인증[^.]{0,15}(?:없|찾지 못)|\\bKorean equivalent of (?:a )?\\[?GFCO\\b|\\bwe have not found one\\b",
+  "retired": "2026-12-05",
+  "why": "한국글루텐프리인증(KGFC)이 있다 (단체표준 20mg/kg · 제조 기업 대상 · 2026-12-05 원문 확인)"
+ },
+ {
+  "id": "gfco-237",
+  "pattern": "\\bGFCO[- ]certified\\b|GFCO 인증",
+  "retired": "2026-08",
+  "why": "237 Pizza 의 GFCO 인증은 디렉터리에서 다시 확인하지 못했다"
+ },
+ {
+  "id": "romanization",
+  "pattern": "\\bwith romani[sz]ation\\b|\\bromani[sz]ed phrase",
+  "retired": "2026-08-27",
+  "why": "발음 표기는 모두 걷었다 — 복사 버튼·뜻 풀이로 안내한다"
+ },
+ {
+  "id": "map-marks-dedicated",
+  "pattern": "\\b(?:map|site)\\b[^.]{0,30}\\bmark(?:s|ed)?\\b[^.]{0,30}\\bdedicated\\b|\\bmarked dedicated\\b|\\bmarked it dedicated\\b",
+  "retired": "2026-12-07",
+  "why": "지도에 「dedicated」 표시가 더는 없다"
+ },
+ {
+  "id": "all-visited",
+  "pattern": "\\b(?:every|each|all)\\b[^.]{0,40}\\bpersonally visited\\b|\\bpersonally visit(?:ed)? (?:and verify )?(?:each|every|all)\\b|모든 (?:매장|장소)[^.]{0,15}직접 (?:방문|가)",
+  "retired": "2026-12-07",
+  "why": "안 가 본 매장이 있다"
+ },
+ {
+  "id": "verified-places",
+  "pattern": "\\bverified places\\b|검증된 장소",
+  "retired": "2026-12-07",
+  "why": "「등록된 장소」 로 바꿨다"
+ }
+]

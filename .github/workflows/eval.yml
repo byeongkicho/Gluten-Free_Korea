@@ -18,6 +18,7 @@ on:
       - 'scripts/**'
       - 'content/blog/**'
       - 'data/overrides.json'
+      - 'app/**'
       - 'package.json'
   pull_request:
     paths:
@@ -30,6 +31,7 @@ on:
       - 'scripts/**'
       - 'content/blog/**'
       - 'data/overrides.json'
+      - 'app/**'
       - 'package.json'
   workflow_dispatch:
 
