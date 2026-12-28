@@ -1,7 +1,14 @@
+import { pageOpenGraph } from "@/app/lib/site";
+
+const pageTitle = "Privacy Policy";
+const pageDescription =
+  "Privacy policy for noglutenkorea.com — how we collect, use, and protect your data.";
+
 export const metadata = {
-  title: "Privacy Policy",
-  description: "Privacy policy for noglutenkorea.com — how we collect, use, and protect your data.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/privacy" },
+  openGraph: pageOpenGraph({ path: "/privacy", title: pageTitle, description: pageDescription }),
 };
 
 export default function PrivacyPage() {

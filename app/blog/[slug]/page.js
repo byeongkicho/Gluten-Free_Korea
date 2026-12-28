@@ -6,7 +6,7 @@ import rehypeSlug from "rehype-slug";
 import AffiliateBox from "@/app/components/AffiliateBox";
 import CopyButton from "@/app/components/CopyButton";
 import { resolveAffiliate } from "@/app/lib/affiliate";
-import { getAllPosts, getPostBySlug } from "@/app/lib/blog";
+import { getAllPosts, getPostBySlug, getPublishedPosts } from "@/app/lib/blog";
 
 // Korean phrases in these posts are meant to be *shown* to staff, not read
 // aloud: romanisation is hard to pronounce and, per the operator (2026-08-25),
@@ -242,6 +242,24 @@ export default async function BlogPostPage({ params }) {
           ))}
         </section>
       )}
+
+      <section className="mt-12 border-t border-rim pt-6">
+        <h2 className="text-sm font-semibold text-fg">More guides</h2>
+        <ul className="mt-3 space-y-2 text-sm">
+          {getPublishedPosts()
+            .filter((p) => p.slug !== post.slug)
+            .map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/blog/${p.slug}`}
+                  className="text-accent underline-offset-2 hover:underline"
+                >
+                  {p.title}
+                </Link>
+              </li>
+            ))}
+        </ul>
+      </section>
     </main>
   );
 }

@@ -1,8 +1,14 @@
+import { pageOpenGraph } from "@/app/lib/site";
+
+const pageTitle = "Contact";
+const pageDescription =
+  "How to reach No Gluten Korea — corrections, place submissions, and questions about eating gluten-free in Korea.";
+
 export const metadata = {
-  title: "Contact",
-  description:
-    "How to reach No Gluten Korea — corrections, place submissions, and questions about eating gluten-free in Korea.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/contact" },
+  openGraph: pageOpenGraph({ path: "/contact", title: pageTitle, description: pageDescription }),
 };
 
 const reasons = [

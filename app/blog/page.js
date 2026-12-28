@@ -1,11 +1,16 @@
 import Link from "next/link";
 import { getPublishedPosts, getUpcomingPosts } from "@/app/lib/blog";
+import { pageOpenGraph } from "@/app/lib/site";
+
+const pageTitle = "Blog";
+const pageDescription =
+  "Personal field notes on gluten-free dining and travel in Korea — restaurants, phrases, label-reading hacks, convenience-store survival.";
 
 export const metadata = {
-  title: "Blog",
-  description:
-    "Personal field notes on gluten-free dining and travel in Korea — restaurants, phrases, label-reading hacks, convenience-store survival.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/blog" },
+  openGraph: pageOpenGraph({ path: "/blog", title: pageTitle, description: pageDescription }),
 };
 
 function fmtDate(d) {

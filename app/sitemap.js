@@ -9,56 +9,46 @@ export default function sitemap() {
   // also noindex'd at the page level (see app/blog/[slug]/page.js).
   const posts = getAllPosts().filter((p) => p.status === "published");
 
-  // Build time stands in as a freshness signal for hand-authored static pages
-  // rather than a hardcoded date that silently goes stale.
-  const buildDate = new Date();
-
+  // No lastModified on hand-authored pages: build time would claim every page
+  // changed on every deploy, and Google only uses lastmod when it is accurate.
   const staticRoutes = [
     {
       url: `${base}/`,
-      lastModified: buildDate,
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${base}/places`,
-      lastModified: buildDate,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${base}/guide`,
-      lastModified: buildDate,
       changeFrequency: "monthly",
       priority: 0.6,
     },
     {
       url: `${base}/about`,
-      lastModified: buildDate,
       changeFrequency: "monthly",
       priority: 0.5,
     },
     {
       url: `${base}/blog`,
-      lastModified: buildDate,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${base}/contact`,
-      lastModified: buildDate,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${base}/terms`,
-      lastModified: buildDate,
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${base}/privacy`,
-      lastModified: buildDate,
       changeFrequency: "yearly",
       priority: 0.3,
     },
@@ -71,21 +61,19 @@ export default function sitemap() {
     .filter((place) => place?.slug && isIndexable(place))
     .map((place) => ({
       url: `${base}/place/${place.slug}`,
-      lastModified: buildDate,
       changeFrequency: "monthly",
       priority: 0.6,
     }));
 
   const areaRoutes = ["seoul", "gyeonggi", "cheonan"].map((area) => ({
     url: `${base}/area/${area}`,
-    lastModified: buildDate,
     changeFrequency: "weekly",
     priority: 0.7,
   }));
 
   const blogRoutes = posts.map((post) => ({
     url: `${base}/blog/${post.slug}`,
-    lastModified: new Date(post.updated || post.date || buildDate),
+    lastModified: new Date(post.updated || post.date),
     changeFrequency: "monthly",
     priority: post.pillar ? 0.95 : 0.85,
   }));

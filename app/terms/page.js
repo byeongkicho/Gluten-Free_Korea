@@ -1,8 +1,14 @@
+import { pageOpenGraph } from "@/app/lib/site";
+
+const pageTitle = "Terms of Use";
+const pageDescription =
+  "Terms of use for noglutenkorea.com — what this site is, the limits of the information here, and how affiliate links work.";
+
 export const metadata = {
-  title: "Terms of Use",
-  description:
-    "Terms of use for noglutenkorea.com — what this site is, the limits of the information here, and how affiliate links work.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/terms" },
+  openGraph: pageOpenGraph({ path: "/terms", title: pageTitle, description: pageDescription }),
 };
 
 export default function TermsPage() {

@@ -1,7 +1,14 @@
+import { pageOpenGraph } from "@/app/lib/site";
+
+const pageTitle = "About";
+const pageDescription =
+  "About No Gluten Korea — dated, first-hand notes on eating gluten-free in Korea, for celiac and gluten-sensitive people.";
+
 export const metadata = {
-  title: "About",
-  description: "About No Gluten Korea — dated, first-hand notes on eating gluten-free in Korea, for celiac and gluten-sensitive people.",
+  title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/about" },
+  openGraph: pageOpenGraph({ path: "/about", title: pageTitle, description: pageDescription }),
 };
 
 export default function AboutPage() {

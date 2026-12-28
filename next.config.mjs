@@ -21,7 +21,7 @@ const nextConfig = {
   // Old place slugs (live 2026-03-10 to 03-21). public/_redirects never fired:
   // next-on-pages routes every path through _worker.js, which skips that file.
   async redirects() {
-    return [
+    const oldPlaceSlugs = [
       ["/place/place-1056359801", "/place/cucciolo-seoul"],
       ["/place/place-1434476104", "/place/ssal-tongdak-rice-fried-chicken-dangsan"],
       ["/place/place-1312707678", "/place/cafe-rebirths"],
@@ -32,6 +32,15 @@ const nextConfig = {
       ["/place/grain-seoul-1413655852", "/place/grain-seoul"],
       ["/place/sunny-bread-1142091847", "/place/sunny-bread"],
     ].map(([source, destination]) => ({ source, destination, statusCode: 301 }));
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.noglutenkorea.com" }],
+        destination: "https://noglutenkorea.com/:path*",
+        statusCode: 301,
+      },
+      ...oldPlaceSlugs,
+    ];
   },
   async headers() {
     return [

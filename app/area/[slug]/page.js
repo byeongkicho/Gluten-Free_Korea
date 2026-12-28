@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import places from "@/data/places.json";
 import { listablePlaces } from "@/app/lib/places";
+import { pageOpenGraph } from "@/app/lib/site";
 import AreaContent from "./AreaContent";
 
 const AREAS = {
@@ -52,12 +53,11 @@ export async function generateMetadata({ params }) {
     title: `Gluten-Free ${area.nameEn} — ${count} Places`,
     description: area.descEn,
     alternates: { canonical: `/area/${slug}` },
-    openGraph: {
-      type: "website",
-      url: `/area/${slug}`,
+    openGraph: pageOpenGraph({
+      path: `/area/${slug}`,
       title: `Gluten-Free ${area.nameEn}`,
       description: area.descEn,
-    },
+    }),
   };
 }
 

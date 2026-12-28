@@ -46,7 +46,15 @@ export default function GuidePage() {
     description: guideDescription,
     inLanguage: ["en", "ko"],
     url: "https://noglutenkorea.com/guide",
+    mainEntityOfPage: "https://noglutenkorea.com/guide",
+    datePublished: "2026-03-09",
+    dateModified: "2026-12-29",
     author: {
+      "@type": "Organization",
+      name: "No Gluten Korea",
+      url: "https://noglutenkorea.com/about",
+    },
+    publisher: {
       "@type": "Organization",
       name: "No Gluten Korea",
     },
