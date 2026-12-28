@@ -2,12 +2,12 @@
   "schema": 1,
   "slug": "korean-convenience-store-gf-snacks",
   "source_ref": "working-tree",
-  "content_sha256": "38b136cc6d3c81f444670e95310b64f3ccc6f66bba7370429a9da5b8a26bbb8c",
-  "judged_at": "2026-08-27T12:36:31.760Z",
+  "content_sha256": "d7179dff06b47f8e173deac1014e3245eca32d2f86be1bacd6e74e6ca30d4788",
+  "judged_at": "2026-12-27T11:05:45.656Z",
   "model": "claude-opus-5",
   "effort": "high",
   "provenance": "claude-cli",
-  "claude_version": "2.1.237 (Claude Code)",
+  "claude_version": "2.1.358 (Claude Code)",
   "runs": 1,
   "axes": {
     "seo_eeat": {
@@ -23,96 +23,96 @@
           "id": "search_intent",
           "points": 3,
           "max": 3,
-          "note": "A bolded 'short answer' naming the specific wheat-free potato, corn and rice snacks lands around word 140, well inside the first 200 words.",
+          "note": "The bolded short answer naming 포카칩 오리지널/예감, 콘초/브이콘/바나나킥, 참쌀설병 lands at roughly word 185, inside the 200-word window for the keyword 'korean snacks gluten free'.",
           "evidence_quote": ""
         },
         {
           "id": "title_meta",
           "points": 2,
           "max": 2,
-          "note": "Rendered title is 59 characters including the appended suffix, the description is ~140 characters, and the two share no phrasing; keyword tokens are present, though only via the 'GF' abbreviation plus the site suffix.",
+          "note": "Title is 39 chars + 20-char appended suffix = 59, description is ~142 chars, and the two share no repeated phrasing beyond the word 'snack'.",
           "evidence_quote": ""
         },
         {
           "id": "structure",
           "points": 2,
           "max": 2,
-          "note": "Headings carry the argument on their own — bad news first, what passes, the flavor trap, the non-snack traps, staples, then the celiac honesty section — so a skim reproduces the piece's logic.",
+          "note": "Headings carry the argument on their own — fridge is a loss, then the potato/corn/rice candidates, then the flavor trap, then the non-snack traps, then the celiac limits.",
           "evidence_quote": ""
         },
         {
           "id": "internal_links",
           "points": 2,
           "max": 2,
-          "note": "Four distinct internal destinations, each earned at the moment the reader needs it (the label guide at the four-word scan, the hidden-gluten guide at 양조간장, the pillar guide as an entry point).",
+          "note": "Three in-body links (label guide twice, hidden-gluten guide) are each placed where the reader would actually want the next step, plus a Related guides block.",
           "evidence_quote": ""
         },
         {
           "id": "faq_alignment",
           "points": 2,
           "max": 2,
-          "note": "All three FAQ answers are established in the body — the survivor list, the Orion flavor split, and the three celiac caveats — and each reads as a standalone answer.",
+          "note": "All three FAQ answers — survivor list, the Orion Original-vs-Onion allergen split, and the celiac caveats with the simple-food fallback — are each established in the body and stand alone as rich results.",
           "evidence_quote": ""
         },
         {
           "id": "experience",
           "points": 3,
           "max": 3,
-          "note": "First-hand signal is specific and dated: a stint working in a convenience store, the household's flip-and-scan routine, an April 2026 pull of CU's 211-item catalog with a real bucket breakdown, and an admitted miss (반숙계란장) that went the wrong way.",
+          "note": "Dated first-hand work with quantities and a documented failure: the April 2026 CU pull of 211 items with a 81/39/75/16 split, and the 반숙계란장 miss that broke the author's own keyword method.",
           "evidence_quote": ""
         },
         {
           "id": "expertise",
           "points": 2,
           "max": 2,
-          "note": "Product names carry Korean plus romanisation (포카칩 오리지널 / Pocachip Original, 참쌀설병 / Chamssal Seolbyeong), the allergen declarations are quoted as 우유·대두·쇠고기 vs 밀, and the catalog counts (81/39/75/16 of 211) are checkable.",
+          "note": "Korean terms are romanised (포카칩 Pocachip, 참쌀설병 Chamssal Seolbyeong, 콘초 Koncho), allergens are named in Korean (우유·대두·쇠고기 vs 밀), and the legal citation is specific down to 별표 2 / 제5조제1항.",
           "evidence_quote": ""
         },
         {
           "id": "authoritativeness",
           "points": 2,
           "max": 2,
-          "note": "Orion's manufacturer product page and the 법제처 시행규칙 별표 2 text are both linked with explicit retrieval dates, and the secondary blog roundup is labelled with its publication date and its age flagged as a weakness.",
+          "note": "Orion's own product page and the 시행규칙 별표 2 text on law.go.kr are linked with retrieval dates, and the secondary roundup carries both its October 2023 publication date and its retrieval date.",
           "evidence_quote": ""
         },
         {
           "id": "trust",
           "points": 2,
           "max": 2,
-          "note": "The method's limits are stated bluntly ('It can flag what's obviously wheat; it cannot clear anything'), the celiac-vs-NCGS standard is disclosed, secondary sourcing is labelled as such, and there are no commercial links.",
+          "note": "The piece repeatedly states the boundary of its own method and the household standard it reflects, and carries no commercial links to disclose.",
           "evidence_quote": ""
         }
       ],
       "findings": [
         {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "*Updated August 2026: added Orion's own allergen page for 포카칩 and corrected the source of the mandatory allergen list",
+          "why": "Roughly 42 words of editorial housekeeping sit above everything a searcher came for, pushing the bolded short answer to about word 185 — just inside the window, with no margin if the intro grows.",
+          "fix": "Move the update note to the end of the article (or just under the first H2) so the lede opens on the convenience-store framing and the short answer lands by word 120."
+        },
+        {
           "criterion": "title_meta",
           "severity": "minor",
           "quote": "Korean Convenience Store GF Snack Guide",
-          "why": "The target keyword is spelled out as \"gluten free\" by searchers, but the title proper abbreviates it to \"GF\" and the description never uses the phrase at all — exact-match presence depends entirely on the appended ' | Gluten-Free Korea' suffix. That is a thin margin for the primary query.",
-          "fix": "Rewrite as e.g. 'Gluten-Free Korean Convenience Store Snacks' (44 chars + 20-char suffix = 64 — or drop 'Convenience Store' to 'Gluten-Free Korean Snacks: Convenience Store Guide' variants under 40) so the keyword appears in the title proper, and work 'gluten-free' into the description opener."
+          "why": "The keyword phrase 'gluten free' only appears in the title via the appended ' | Gluten-Free Korea' suffix; 'GF' alone is an abbreviation most searchers don't type, and the description never uses 'gluten' at all.",
+          "fix": "There are 21 characters of headroom before the 60-char limit — consider 'Korean Convenience Store Gluten-Free Snacks' (43 chars, 62 with suffix) or trim 'Guide' and spell out gluten-free within budget."
         },
         {
-          "criterion": "faq_alignment",
+          "criterion": "authoritativeness",
           "severity": "minor",
-          "quote": "Some are made without wheat. But 'no wheat flour' is not the same as celiac-safe, and Korea's allergen line only flags wheat — so read the full ingredient list (원재료명) on the specific package.",
-          "why": "Every FAQ answer is body-supported, but answers 1 and 3 run well past the ~300-character window Google renders in an FAQ rich result, so the useful part (the survivor list, the celiac caveats) risks being truncated away.",
-          "fix": "Front-load each answer with a one-sentence verdict under 300 characters, then keep the detail in the body rather than the markup."
-        },
-        {
-          "criterion": "structure",
-          "severity": "minor",
-          "quote": "## What to do with this",
-          "why": "Every other heading carries the argument on its own ('the fridge is a lost cause', 'The flavor trap'); this one is a generic label and wastes the last skim-stop before the link list.",
-          "fix": "Retitle to something that states the takeaway, e.g. 'Shop the snack aisle, never the fridge — and never trust a brand'."
+          "quote": "It's compiled from a Korean blogger's wheat-free snack roundup ([seiming.tistory.com](https://seiming.tistory.com/243), CC BY, **published October 2023**, retrieved April 2026)",
+          "why": "Only one of roughly twelve listed products is manufacturer-confirmed; the rest of the shortlist and four of five flavor-trap table rows rest on a single dated secondary source, which caps how authoritative the central list can read.",
+          "fix": "Confirm two or three more entries (예감 and 바나나킥 are on Orion's and Nongshim's own product pages) and cite them inline the way 포카칩 is, so the table is majority primary-sourced."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 18397,
-        "cache_read_input_tokens": 33331,
-        "output_tokens": 5324,
+        "cache_creation_input_tokens": 20436,
+        "cache_read_input_tokens": 63637,
+        "output_tokens": 5486,
         "output_tokens_details": {
-          "thinking_tokens": 3652
+          "thinking_tokens": 3864
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -120,24 +120,25 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 18397,
+          "ephemeral_1h_input_tokens": 20436,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 5324,
-            "cache_read_input_tokens": 33331,
-            "cache_creation_input_tokens": 18397,
+            "output_tokens": 5486,
+            "cache_read_input_tokens": 63637,
+            "cache_creation_input_tokens": 20436,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 18397
+              "ephemeral_1h_input_tokens": 20436
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     },
     "accuracy_safety": {
@@ -153,49 +154,49 @@
           "id": "claim_verifiability",
           "points": 3,
           "max": 4,
-          "note": "Nearly every factual claim is either linked to a source (Orion product page, the 2023 Korean roundup, the 시행규칙 별표 2 text) or explicitly framed as the author's own catalog pass, but a small number of permissive claims in the drinks/ice-cream section rest on nothing but assertion.",
-          "evidence_quote": "Standard green-bottle 소주 is a distilled spirit; flavored sojus and everything else in that door are blended products, so the 원재료명 applies there like everywhere else."
+          "note": "핵심 주장(포카칩 알레르기 표시·스낵 목록 출처·알레르기 표시 법령)은 모두 링크 또는 저자 자신의 관찰로 표시되어 있으나, 냉장고 카테고리 단정 중 출처 없는 사실 주장이 남아 있다.",
+          "evidence_quote": "almost always bound with wheat starch"
         },
         {
           "id": "no_fabrication",
           "points": 3,
           "max": 3,
-          "note": "Product names are real and specific, the CU counts are internally consistent (81+39+75+16 = 211), and the retrieval/publication dates line up with the stated update history.",
+          "note": "제품명은 모두 실존 계열이고 수치가 내부적으로 일치한다(211 = 81 + 39 + 75 + 16), 2023년 10월 출처를 2026년 8월 기준 「over two years old」로 본 것도 맞다.",
           "evidence_quote": ""
         },
         {
           "id": "method_transparency",
           "points": 3,
           "max": 3,
-          "note": "The piece names its method as a keyword pass over product names and categories, states outright that it cannot clear anything, and even reports a concrete miss (반숙계란장) plus the single-chain, single-season scope; the snack list is likewise disclosed as second-hand rather than tested.",
+          "note": "키워드 패스를 성분 분석으로 포장하지 않고, 무엇을 할 수 없는지(「cannot clear anything」)와 과잉 플래그·누락 사례(반숙계란장)까지 자기 반증으로 공개했다.",
           "evidence_quote": ""
         },
         {
           "id": "celiac_safety_framing",
           "points": 4,
           "max": 4,
-          "note": "No absolute safety claims, cross-contamination and shared lines are addressed explicitly, and the author separates his household's non-celiac standard from the stricter celiac bar rather than conflating them.",
+          "note": "절대 안전 보증이 없고, 공유 설비·보리/호밀 비의무·시즈닝 불투명성을 셀리악 전용 절로 분리했으며 저자 기준이 비셀리악 민감성임을 명시했다.",
           "evidence_quote": ""
         },
         {
           "id": "source_recency",
           "points": 2,
           "max": 2,
-          "note": "Every source carries a date, the two-year age of the roundup is flagged as a problem in a silently reformulating market, and the statute is marked as amendable with a re-check instruction.",
+          "note": "모든 출처에 발행일·조회일이 붙고 2023년 로운드업의 경과 시간과 법령 개정 가능성, SKU 회전까지 신선도 위험으로 명시했다.",
           "evidence_quote": ""
         },
         {
           "id": "korean_accuracy",
           "points": 2,
           "max": 2,
-          "note": "The load-bearing labelling fact is correct and correctly attributed to 식품등의 표시·광고에 관한 법률 시행규칙 별표 2 (제5조제1항), and the Korean terms, product categories and 양조간장/엿기름/보리차 explanations are accurate.",
+          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 비의무라는 핵심 사실을 시행규칙 별표 2(소비자 안전을 위한 표시사항)로 정확히 인용했고, 양조간장·엿기름·주정 등 용어도 맞다.",
           "evidence_quote": ""
         },
         {
           "id": "reader_verification",
           "points": 2,
           "max": 2,
-          "note": "Readers get a manufacturer allergen page, a direct law.go.kr link, the four-character scan (밀 / 소맥 / 보리 / 호밀), and an instruction to read the full 원재료명 rather than the allergen line.",
+          "note": "원재료명 전문 확인, 4단어 스캔(밀/소맥/보리/호밀), 제조사 제품 페이지와 법령 원문 직링크로 독자가 스스로 대조할 경로를 준다.",
           "evidence_quote": ""
         }
       ],
@@ -203,25 +204,18 @@
         {
           "criterion": "claim_verifiability",
           "severity": "minor",
-          "quote": "Standard green-bottle 소주 is a distilled spirit; flavored sojus and everything else in that door are blended products, so the 원재료명 applies there like everywhere else.",
-          "why": "This is the one permissive claim on the page with no source and no 'I haven't verified this' marker — a reader could treat 'distilled spirit' as a clearance for the plain green bottle. The neighbouring ice-cream line ('the ice cream is often fine') has the same shape. Neither is likely to cause gluten ingestion, but both break the sourcing discipline the rest of the article holds to.",
-          "fix": "Either cite a manufacturer or 원재료명 for a named soju/ice bar, or mark these as the author's working assumption in the same way the CU pass and the snack list are marked."
-        },
-        {
-          "criterion": "celiac_safety_framing",
-          "severity": "minor",
-          "quote": "Gluten-free Korean snacks that pass: potato, corn, rice",
-          "why": "The heading asserts 'gluten-free' and 'pass' for a list that the very next paragraph correctly downgrades to unverified, second-hand, wheat-absence-only leads. The correction is immediate and unmistakable, so this does not reach a lapse, but headings are what gets skimmed, quoted and screenshotted — and this one says more than the evidence does.",
-          "fix": "Retitle to match the body's own standard, e.g. 'Snacks worth flipping over: potato, corn, rice' or 'Reported wheat-free snacks: potato, corn, rice'."
+          "quote": "almost always bound with wheat starch",
+          "why": "어묵·핫바의 결착제가 밀전분이라는 제조 공정 주장은 출처도, 저자 자신의 관찰 표시도 없이 단정형으로 제시된다. 방향은 과잉 경계 쪽이라 셀리악 독자가 글루텐을 먹게 되는 경로는 아니지만, 이 페이지가 스스로 세운 「날짜·출처를 붙인다」 기준에서 벗어난 유일한 카테고리 단정이다. 같은 성격의 약한 지점으로 소주 조성 서술(\"the standard green-bottle kind is neutral spirit (주정) let down with water and sweeteners\")도 무출처이며 이쪽은 허용 방향이다.",
+          "fix": "어묵 줄에 「우리가 뒤집어 본 제품에서는 대부분」 같은 자기 관찰 표시를 붙이거나 제조사 원재료명 1건을 링크하고, 소주 문단에도 주정의 원료 곡물 표기는 라벨에 드러나지 않는다는 한 줄을 덧붙일 것."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 18397,
-        "cache_read_input_tokens": 33290,
-        "output_tokens": 5447,
+        "cache_creation_input_tokens": 20436,
+        "cache_read_input_tokens": 63596,
+        "output_tokens": 6840,
         "output_tokens_details": {
-          "thinking_tokens": 4062
+          "thinking_tokens": 5407
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -229,24 +223,25 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 18397,
+          "ephemeral_1h_input_tokens": 20436,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 5447,
-            "cache_read_input_tokens": 33290,
-            "cache_creation_input_tokens": 18397,
+            "output_tokens": 6840,
+            "cache_read_input_tokens": 63596,
+            "cache_creation_input_tokens": 20436,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 18397
+              "ephemeral_1h_input_tokens": 20436
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     }
   },

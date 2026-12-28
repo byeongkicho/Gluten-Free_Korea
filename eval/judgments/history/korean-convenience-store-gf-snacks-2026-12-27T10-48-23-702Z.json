@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-convenience-store-gf-snacks",
+  "source_ref": "working-tree",
+  "content_sha256": "0dd9b0ee66ecb6f2ed9d1f6aa47ee055bcdda2a53145cd7f39e5cc50fc3aea75",
+  "judged_at": "2026-12-27T10:50:06.075Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "약 135단어 지점의 \"The short answer\" 블록에서 감자·옥수수·쌀 스낵 목록과 '포장지마다 확인' 결론을 200단어 이내에 직접 제시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "렌더링 제목 58자(접미사 포함), 설명 141자, 양쪽 문구 중복 없음, 키워드 요소(Korean·Snack·Gluten-Free) 모두 노출.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "\"the fridge is a lost cause\", \"The flavor trap\", \"no wheat flour ≠ celiac-safe\"처럼 헤딩만 훑어도 논지가 순서대로 전달된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "라벨 읽기 가이드(2회)·숨은 글루텐 가이드가 문맥상 필요한 자리에 들어갔고, 관련 가이드 4건이 추가로 연결된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 3건의 답변(생존 스낵 목록, 포카칩 맛별 차이, 셀리악 주의사항)이 모두 본문에 근거가 있고 단독 리치 결과로도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "2026년 4월 CU 간편식사 211개 분류, 81/39/75/16 분포, 반숙계란장 누락이라는 자기 실패까지 날짜·수량으로 기록했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "포카칩 오리지널·참쌀설병 등 제품명에 한글+로마자 병기, 알레르기 표시 근거를 시행규칙 별표 2 조항까지 특정했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "오리온 제품 페이지(2026년 8월 조회)와 법령 별표 2(2026년 8월 조회), 블로그 출처(2023년 10월 게시)를 모두 날짜와 함께 링크했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "\"It can flag what's obviously wheat; it cannot clear anything\"로 방법의 한계를 명시하고, 제휴 링크는 존재하지 않는다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Korean Convenience Store GF Snack Guide",
+          "why": "제목 자체는 'GF' 약어를 쓰고 있어 'gluten free' 완전 일치는 레이아웃이 붙이는 ' | Gluten-Free Korea' 접미사에 의존한다. 접미사는 잘리거나 재작성될 수 있고, 약어는 검색 결과에서 키워드 볼드 처리도 받지 못한다.",
+          "fix": "'Korean Gluten-Free Convenience Store Snacks'처럼 제목 본문에 'Gluten-Free'를 직접 넣는다(접미사 포함 60자 이내 유지 가능)."
+        },
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Potato, corn and rice snacks that skip wheat, the flavor trap that catches people at the shelf, and why the fresh-food fridge is a lost cause.",
+          "why": "설명문에 'gluten' 계열 단어가 전혀 없어 'korean snacks gluten free' 질의에서 스니펫 키워드 매칭 신호가 제목 접미사 하나뿐이다.",
+          "fix": "'skip wheat'를 'are gluten-free by base ingredient' 류로 바꿔 155자 안에서 키워드를 한 번 노출시킨다."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "The usual survivors: potato chips (포카칩 오리지널, 예감), corn snacks (콘초, 브이콘, 바나나킥), and pink-package 참쌀설병.",
+          "why": "리치 결과로 단독 노출될 때 포카칩 외 품목이 2023년 블로그 roundup 기반의 '확인 대상 후보'라는 본문 등급 구분이 사라져, 본문보다 강한 확언으로 읽힐 여지가 있다.",
+          "fix": "FAQ 답변에 '포카칩만 제조사 확인, 나머지는 2023년 자료 기반 후보'라는 한 구절을 추가해 본문의 출처 등급과 표기를 일치시킨다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 77786,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5363,
+        "output_tokens_details": {
+          "thinking_tokens": 3503
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 77786,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5363,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 77786,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 77786
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "대부분의 주장이 출처(오리온 제품 페이지·2023 블로거 정리글·법령 링크)로 뒷받침되거나 저자 본인 관찰로 명시되었으나, 섭취 판단에 쓰일 수 있는 소주 관련 단정이 무출처로 남아 있다.",
+          "evidence_quote": "Standard green-bottle 소주 is a distilled spirit"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명이 모두 실재하고 211 = 81+39+75+16로 수치가 정합하며, 2023년 10월 발행·2026년 4월 조회·\"over two years old\"라는 날짜 서술도 서로 모순이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "키워드 패스를 성분 분석으로 포장하지 않고 \"it cannot clear anything\"이라 명시했으며, 반숙계란장 누락·꼬마김밥 과잉 플래그·CU 웹 단일 시즌이라는 범위 한계까지 스스로 공개했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 선언이 없고, 공용 생산라인·시즈닝 분말·보리/호밀 비의무 표시를 따로 다루며 NCGS 기준임을 밝히고 셀리악에게는 \"shortlist of what to pick up, not a list of what's safe\"로 명확히 낮춰 말한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "각 출처의 발행·조회 시점이 모두 적혀 있고, 2023년 정리글의 노후화와 법령의 잦은 개정을 \"so re-check it\"까지 포함해 명시적으로 경고한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 제외된다는 핵심 사실과 근거 법령(시행규칙 별표 2)이 정확하며, 원재료명·엿기름·맥아·양조간장 등 용어 사용도 올바르다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "오리온 제품 페이지와 법령 원문 링크를 직접 제시하고, 원재료명에서 밀/소맥/보리/호밀 4단어를 스캔하는 구체적 확인 절차를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Standard green-bottle 소주 is a distilled spirit",
+          "why": "독자가 이 문장에 근거해 소주를 마실 수 있는데, 출처가 없고 희석식 소주의 주정 원료(타피오카·고구마·곡물)에 대한 단서도 없다. 글의 다른 소비 판단 문장들이 모두 출처나 \"원재료명을 보라\"는 절차를 동반하는 것과 대비된다.",
+          "fix": "\"소주\" 문장에도 다른 항목과 동일한 처리를 적용한다 — 희석식 소주의 주정이 증류 공정을 거친다는 점을 출처와 함께 밝히거나, 최소한 \"증류주로 알려져 있으나 제품별 원재료명으로 확인\" 수준으로 하향 서술한다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "포카칩 오리지널 (Pocachip Original) — potato-based, and the one entry here that's manufacturer-confirmed",
+          "why": "\"manufacturer-confirmed\"가 확인한 것은 알레르기 표시란에 밀이 없다는 사실이지 글루텐 부재가 아니다. 보리·맥아가 표시란에 나타나지 않을 수 있다는 보완은 한참 뒤 정직성 섹션 1번에서야 나오므로, 목록만 훑는 셀리악 독자는 이 항목을 검증된 안전 품목으로 오독할 수 있다.",
+          "fix": "해당 줄에 확인 범위를 붙인다 — 예: \"manufacturer-confirmed (알레르기 표시란 기준 — 보리·맥아는 이 줄에 나타나지 않을 수 있음)\" 로 적어 섹션 간 거리를 없앤다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 77745,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6553,
+        "output_tokens_details": {
+          "thinking_tokens": 4304
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 77745,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6553,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 77745,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 77745
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

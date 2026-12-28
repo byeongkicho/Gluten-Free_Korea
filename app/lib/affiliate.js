@@ -32,8 +32,8 @@ export const COUPANG_PRODUCTS = [
     program: "coupang",
     title: { en: "[Ad] Gluten-Free Ssamjang (BBQ Dipping Sauce)", ko: "[광고] 글루텐프리 쌈장" },
     note: {
-      en: "Dipping sauce for Korean BBQ wraps — check label for wheat-free certification",
-      ko: "한국 바비큐 쌈용 소스 — 밀가루 무첨가 인증 확인",
+      en: "Dipping sauce for Korean BBQ wraps — check the label for wheat, barley, rye and malt",
+      ko: "한국 바비큐 쌈용 소스 — 라벨에서 밀·보리·호밀·맥아를 확인하세요",
     },
   },
   {

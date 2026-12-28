@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-convenience-store-gf-snacks",
+  "source_ref": "working-tree",
+  "content_sha256": "d7179dff06b47f8e173deac1014e3245eca32d2f86be1bacd6e74e6ca30d4788",
+  "judged_at": "2026-12-27T11:04:03.640Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "키워드 'korean snacks gluten free' 의도에 해당하는 직답(감자·옥수수·쌀 스낵 목록 + 포장지 확인 원칙)이 'The short answer' 단락, 약 130~160단어 지점에서 나온다 — 200단어 안.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "렌더 제목 59자(접미사 포함)·설명 약 140자로 길이 기준을 모두 통과하고, 제목과 설명 사이 문구 중복이 없으며 키워드 토큰(Korean·Snack·Gluten-Free)이 렌더 제목에 존재한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "헤딩이 라벨이 아니라 주장을 담고 있어('the fridge is a lost cause', 'The flavor trap', 'The honesty section') 헤딩만 훑어도 논지가 복원된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "본문 맥락에서 자연히 필요해지는 내부 링크가 3개 이상(라벨 가이드 2회·숨은 글루텐 가이드) 있고, 각각 그 문단의 독자 행동과 직접 연결된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 3문항 모두 본문이 뒷받침하고(포카칩 오리온 알레르기 표기, 보리·호밀 비의무 표시, 단순 식품 목록) 각 답변이 리치 결과로 단독 노출돼도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "2026년 4월 CU 간편식사 카탈로그 211건 직접 분류, 81/39/75/16 분포, 반숙계란장 누락이라는 자기 실수까지 날짜·수량·실패와 함께 적었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "제품명에 한글+로마자 병기(포카칩 오리지널/Pocachip Original, 참쌀설병/Chamssal Seolbyeong), 원재료명·양조간장·주정·엿기름 등 용어와 법령 조문까지 독자가 대조 가능한 수준으로 적시.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "오리온 제품 페이지(2026-08 열람), 시행규칙 별표 2 법령 링크(2026-08 기준 명시), 2023-10 발행 블로그 roundup(2026-04 열람) 모두 날짜와 함께 링크됐다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "키워드 패스가 '무엇을 입증할 수 없는지'를 명시하고(이름으로는 안전을 판정 못 함), 비셀리악 기준임을 밝히며 제휴 링크가 없다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Korean Convenience Store GF Snack Guide",
+          "why": "키워드의 'gluten free'가 본 제목에서는 'GF'로 축약돼 있고, 전체 철자는 layout.js가 붙이는 사이트 접미사에만 존재한다. 설명문에는 'gluten'이 아예 없어 SERP 스니펫에서 키워드 굵게 표시가 거의 걸리지 않는다.",
+          "fix": "설명문 첫 구절을 'Gluten-free Korean snacks worth flipping over: potato, corn and rice…' 처럼 바꿔 키워드를 한 번 철자대로 넣는다(제목은 59자라 확장 여지가 없으므로 설명 쪽에서 해결)."
+        },
+        {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "I love convenience stores. I worked in one for a long stretch",
+          "why": "직답은 200단어 안에 들어오지만, 그 앞에 업데이트 노트 약 40단어 + 개인 회고 약 90단어가 놓여 있어 모바일 첫 화면에는 답이 아니라 서문이 뜬다.",
+          "fix": "'The short answer' 블록을 업데이트 노트 바로 다음, 개인 회고 앞으로 올린다. 회고는 그 뒤에서 '왜 이 목록을 믿을 만한가'의 근거로 이어 붙이면 길이 손실 없이 순서만 바뀐다."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "it isn't my own lab work. It's compiled from a Korean blogger's wheat-free snack roundup",
+          "why": "스낵 후보 목록 13개 중 제조사 1차 출처로 확인된 것은 포카칩 1건뿐이고 나머지는 2023년 10월 블로그 글 한 편에 의존한다. 공개한 점은 신뢰에 플러스지만, 권위 축에서는 목록 본체가 2차 출처 단일 소스다.",
+          "fix": "최소한 상위 노출 후보(예감·콘초·브이콘·바나나킥·참쌀설병)만이라도 오리온·롯데웰푸드·해태 제품 페이지 알레르기 표기를 건별로 링크하고 열람일을 붙여, 포카칩 행처럼 1차 출처로 승격시킨다."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "The fresh-food fridge — 삼각김밥, 도시락, sandwiches, cup noodles — is mostly a loss.",
+          "why": "컵라면은 냉장 매대가 아니라 상온 진열대 상품이라 'fresh-food fridge' 묶음에 들어가 있는 것이 사실관계상 어색하다(본문도 같은 섹션에 함께 두고 있어 FAQ와 본문은 일관됨 — 정합성 문제는 아님). 판정은 다른 심사 축이므로 점수에 반영하지 않았다.",
+          "fix": "FAQ 문장을 'The fresh-food fridge — 삼각김밥, 도시락, sandwiches — plus the instant-noodle shelf is mostly a loss.' 로 쪼개고 본문 목록 헤딩도 '냉장 + 라면 매대'로 명시한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 20436,
+        "cache_read_input_tokens": 63637,
+        "output_tokens": 8178,
+        "output_tokens_details": {
+          "thinking_tokens": 5824
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 20436,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8178,
+            "cache_read_input_tokens": 63637,
+            "cache_creation_input_tokens": 20436,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 20436
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "출처 링크·검색일·저자 관찰 구분이 전반적으로 철저하나, 소주 조성 등 무출처 단정이 남아 있다(안전 판단을 위험 방향으로 돌리지는 않음).",
+          "evidence_quote": "the standard green-bottle kind is neutral spirit (주정) let down with water and sweeteners"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "분류 수치가 합계와 일치하고(81+39+75+16=211), 출처 발행일·검색일·경과 연수가 서로 모순되지 않으며 제품명도 모두 실재·확인 가능한 형태다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "211건 집계를 '제품명·카테고리 키워드 패스'로 명시하고 성분표를 본 적 없음·'cannot clear anything'·반숙계란장 누락·단일 체인 단일 시즌 한계까지 자진 공개했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "NCGS(아내 기준)와 셀리악을 명시적으로 분리하고, 절대 안전 보증 없이 공용 설비 교차오염·보리/호밀 비의무 표시·시즈닝 불투명성을 각각 별도 항목으로 경고한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "출처별 발행일·검색일이 모두 기재되고, 2023년 로undup의 2년 경과를 '무고지 리포뮬레이션 시장에서는 긴 시간'이라고 명시적으로 경고하며 법령도 재확인을 요구한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "밀만 의무·보리/호밀 비의무라는 핵심 사실이 정확하고, 시행규칙 별표 2(제5조제1항) 인용과 원재료명·알레르기 유발물질·양조간장·엿기름 등 용어 사용이 모두 올바르다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "네 단어 스캔(밀/소맥/보리/호밀), 법령 원문 링크, 제조사 알레르기 페이지 링크, 원재료명 전수 확인 지시로 독자가 직접 검증할 경로를 제공한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "the standard green-bottle kind is neutral spirit (주정) let down with water and sweeteners",
+          "why": "소주 조성에 대한 유일한 '허용 방향' 단정인데 출처도 없고 저자 관찰로도 표시되지 않았다. 기사 전체가 출처·관찰 구분을 철저히 지킨 것에 비해 이 대목만 근거가 비어 있다. 다만 바로 뒤에 '라벨의 원재료명을 읽으라'는 지시가 붙어 셀리악 독자가 이를 근거로 글루텐을 섭취할 경로는 사실상 막혀 있다.",
+          "fix": "주정 기반이라는 서술에 출처(제조사 제품 페이지 또는 주세법·식품유형 근거)를 달거나, '우리가 확인한 바로는' 같은 저자 관찰 표시를 붙인다. 어묵의 'almost always bound with wheat starch' 역시 같은 처리를 권한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 20436,
+        "cache_read_input_tokens": 63596,
+        "output_tokens": 5369,
+        "output_tokens_details": {
+          "thinking_tokens": 3557
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 20436,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5369,
+            "cache_read_input_tokens": 63596,
+            "cache_creation_input_tokens": 20436,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 20436
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

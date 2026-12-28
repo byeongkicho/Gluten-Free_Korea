@@ -45,7 +45,7 @@ The category rule over-flags in the other direction, too: it stamped four rice �
 
 Even that last bucket isn't clean. One of the 16 was a **soy-sauce-braised egg** (반숙계란장) — soy sauce is wheat, and my keyword list missed it because the string didn't contain 간장. That single miss is the honest summary of this whole exercise: *a name can't tell you what's in a package.* This was CU's web catalog only, in one season — GS25, 7-Eleven and Emart24 use different suppliers, and SKUs rotate faster than my spreadsheet does.
 
-## Gluten-free Korean snacks that pass: potato, corn, rice
+## Gluten-free Korean snack candidates: potato, corn, rice
 
 Snacks are the exception, because many Korean snacks aren't built on flour at all.
 
@@ -95,8 +95,8 @@ Flavor lineups rotate and recipes get reformulated without announcement, so **ch
 Three categories catch people who've already learned the chip rules:
 
 - **보리차 (barley tea)** — it's in every cooler, it's the default "just water" drink, and it is *literally barley*. 옥수수수염차 (corn silk tea) is the usual swap — but flip that bottle too: the 원재료명 tells you whether it's pure corn silk or a roasted-grain blend. Watch 식혜 as well, which is made with 엿기름 (malt).
-- **Beer** — barley, obviously, but worth saying because people assume the cooler is uniform. Standard green-bottle 소주 is a distilled spirit; flavored sojus and everything else in that door are blended products, so the 원재료명 applies there like everywhere else.
-- **Ice cream with a cone or wafer** — the ice cream is often fine; the cone, biscuit, or sandwich shell is wheat. 죠스바-style ice bars and cup ice creams are the safer shapes.
+- **Beer** — barley, obviously, but worth saying because people assume the cooler is uniform. 소주 isn't a blanket pass either: the standard green-bottle kind is neutral spirit (주정) let down with water and sweeteners, and flavored sojus add more, so read the 원재료명 on the bottle like everything else in that door.
+- **Ice cream with a cone or wafer** — the cone, biscuit, or sandwich shell is wheat. An ice bar or a cup leaves out the shell, not the need to check: run the same four-word scan (밀 / 소맥 / 보리 / 호밀) on the 원재료명 there too, and look for 맥아 (malt) and cookie pieces.
 
 ## Beyond snacks: the boring staples
 

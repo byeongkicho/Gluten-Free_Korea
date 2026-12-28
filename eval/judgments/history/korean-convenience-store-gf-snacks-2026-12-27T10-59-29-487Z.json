@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "slug": "korean-convenience-store-gf-snacks",
+  "source_ref": "working-tree",
+  "content_sha256": "a63a2969688a2de94a137cc745932b980673f98395752da1443d29d788b97a2f",
+  "judged_at": "2026-12-27T11:01:21.421Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "키워드 'korean snacks gluten free'의 의도(어떤 한국 과자가 글루텐프리인가)에 대한 직답이 도입부 140단어 지점의 '짧은 답' 블록에서 제품명까지 포함해 제시된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "길이·중복은 문제없으나 저자가 쓴 title·description 어디에도 'gluten free'가 철자 그대로 없고, 'GF' 약어와 렌더 시 자동 붙는 사이트명에만 의존한다.",
+          "evidence_quote": "title: Korean Convenience Store GF Snack Guide"
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "헤딩만 훑어도 '냉장고는 포기 → 감자·옥수수·쌀은 통과 → 맛별 함정 → 과자 코너 밖 함정 → 한계 고백'이라는 논지가 그대로 따라온다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "라벨 읽기 가이드(2회, 네 단어 스캔 맥락)·숨은 글루텐 가이드(양조간장 맥락)·관련 가이드 4건 모두 독자가 실제로 다음에 필요할 지점에 놓였다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 3건의 답(생존 품목 목록, 포카칩 오리지널/어니언 알레르기 표기 차이, 보리·호밀 비의무 표시와 단순 식품 대안)이 모두 본문에 근거가 있고 각각 단독 리치리절트로도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "2026년 4월 CU 간편식사 211개 전수 분류, 81/39/75/16 분포, 반숙계란장 누락과 꼬마김밥 과잉 플래그 같은 '틀린 지점'까지 날짜·수량과 함께 적었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "포카칩 오리지널(Pocachip Original)·참쌀설병(Chamssal Seolbyeong) 식 로마자 병기, 원재료명·맥아·엿기름, 시행규칙 별표 2 제5조제1항까지 독자가 직접 대조 가능한 수준으로 특정했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "오리온 제품 페이지(2026년 8월 조회), 티스토리 로드업(2023년 10월 발행·2026년 4월 조회), 법제처 시행규칙 별표 2(2026년 8월 조회) 모두 링크와 날짜가 붙어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "키워드 분류가 '무엇을 밝힐 수 없는지'를 명시하고(이름으로는 안전 판정 불가), 비셀리악 민감성이라는 자신의 기준도 공개했으며 제휴 링크는 없다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "title: Korean Convenience Store GF Snack Guide",
+          "why": "프론트매터 키워드는 'korean snacks gluten free'인데 저자가 쓴 제목은 이를 'GF'로 축약했고, description도 'skip wheat'으로 우회해 'gluten free' 문자열이 없다. 결과적으로 키워드 일치는 layout.js가 붙이는 보일러플레이트 ' | Gluten-Free Korea'에만 의존하게 되어, SERP 스니펫에서 질의어 볼드 매칭을 사이트명 한 곳에 맡기는 셈이다.",
+          "fix": "제목을 'Korean Gluten-Free Convenience Store Snacks'(렌더 후 약 58자)처럼 키워드를 철자 그대로 넣는 형태로 바꾸고, description 첫머리를 'The Korean convenience store snacks that are gluten-free — potato, corn and rice...'로 고쳐 사이트명 접미사 없이도 키워드가 성립하게 한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 20415,
+        "cache_read_input_tokens": 63637,
+        "output_tokens": 5065,
+        "output_tokens_details": {
+          "thinking_tokens": 3441
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 20415,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5065,
+            "cache_read_input_tokens": 63637,
+            "cache_creation_input_tokens": 20415,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 20415
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "Nearly every claim is sourced (Orion page, 2023 roundup, 시행규칙 별표 2) or explicitly marked as the author's own catalog pass, but a few background claims — including one permissive one about soju — carry no source.",
+          "evidence_quote": "Standard green-bottle 소주 is a distilled spirit; flavored sojus and everything else in that door are blended products, so the 원재료명 applies there like everywhere else."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "The 211-item breakdown adds up exactly (81+39+75+16), product names are real Korean SKUs, and the July publish date versus August retrieval dates is explicitly reconciled in the update note.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "The piece states plainly that the CU survey was a keyword pass over product names and categories, that it cannot clear anything, and names its own miss and over-flagging; the snack list is labelled as compiled, not verified.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "No absolute safety guarantees, shared-facility and seasoning-powder risk addressed explicitly, and celiac risk is separated from the author's wife's non-celiac standard rather than conflated with it.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "Every source is dated and the elapsed time is flagged where it matters — the roundup is called out as over two years old in a silently reformulating market, and the law text is flagged as regularly amended.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 1,
+          "max": 2,
+          "note": "The load-bearing labelling fact (밀 mandatory, 보리·호밀 not) and the 시행규칙 별표 2 citation are correct, but the soju product category is described backwards for the Korean market.",
+          "evidence_quote": "Standard green-bottle 소주 is a distilled spirit; flavored sojus and everything else in that door are blended products"
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "The reader gets the manufacturer's own allergen page, the law text link, the source roundup, and a concrete four-word 원재료명 scan to run on the package in hand.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "korean_accuracy",
+          "severity": "minor",
+          "quote": "Standard green-bottle 소주 is a distilled spirit; flavored sojus and everything else in that door are blended products",
+          "why": "Standard green-bottle soju is 희석식 소주 — neutral spirit (주정) diluted with water and sweeteners — so it is itself the blended category the sentence contrasts it against. Readers who learn Korean categories from this will misclassify 증류식 versus 희석식 soju.",
+          "fix": "Rewrite as: 초록병 소주 is 희석식 (주정 diluted with water and sweeteners); the 주정 is distilled, which is why it is generally treated as gluten-free, but 희석식 and flavored sojus alike carry additives, so read the 원재료명."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "almost always bound with wheat starch",
+          "why": "This and the soju line are stated as fact with no source and no 'our own observation' marker, unlike the rest of the page. The 어묵 claim errs on the cautious side, but the soju line is permissive and a reader could act on it.",
+          "fix": "Either cite an 원재료명 from one representative 어묵/핫바 package and one soju label, or prefix both with the same honesty marker used elsewhere ('from flipping over the ones we see, not a survey')."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "Gluten-free Korean snacks that pass: potato, corn, rice",
+          "why": "The heading asserts 'gluten-free' and 'pass' for a list the very next paragraph says is second-hand, mostly unverified, and two years stale. A celiac reader skimming headings could read it as a cleared list.",
+          "fix": "Retitle to something the method supports, e.g. 'Korean snacks worth flipping over: potato, corn, rice', and keep 'gluten-free' out of any heading that labels unverified items."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 20415,
+        "cache_read_input_tokens": 63596,
+        "output_tokens": 7478,
+        "output_tokens_details": {
+          "thinking_tokens": 5344
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 20415,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7478,
+            "cache_read_input_tokens": 63596,
+            "cache_creation_input_tokens": 20415,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 20415
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
+  }
+}

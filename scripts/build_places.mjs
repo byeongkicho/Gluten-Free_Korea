@@ -259,6 +259,8 @@ async function main() {
       const files = await fs.readdir(placeImgDir);
       const imageFiles = files
         .filter((f) => imageExtensions.has(path.extname(f).toLowerCase()) && !f.startsWith("thumb_"))
+        // *_old* is gitignored (.gitignore:92), so only this Mac's build would link it.
+        .filter((f) => !f.includes("_old"))
         .sort();
       if (imageFiles.length > 0) {
         // If coverImage is set, move it to the front of the array
