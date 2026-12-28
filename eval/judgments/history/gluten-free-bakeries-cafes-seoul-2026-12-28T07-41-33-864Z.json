@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-bakeries-cafes-seoul",
+  "source_ref": "working-tree",
+  "content_sha256": "a502a77c1d43e4e23f7c79087314bd63a66a012115bf119371744e83e1c00154",
+  "judged_at": "2026-12-28T07:45:53.882Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The keyword intent ('gluten free bakery seoul') is answered in the first substantive paragraph, which names the four shops that stated gluten-free in person and frames all nine by evidence tier — well inside 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title with the appended site name is ~55 chars, description ~151 chars, keyword terms present in both, and the description adds new information (oats, evidence split) rather than echoing the title.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings are argumentative rather than labelling — the three H2 tiers ('told us', 'their own posts', 'kitchens that also use wheat') plus the low-gluten and counter-questions sections carry the whole thesis to a skimmer.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Nine /place/ entries plus six blog links (restaurants, butter tteok, label-reading, hidden gluten, phrases, pillar guide), each placed where a reader would actually need the next step.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers trace to body passages — the 142 m pin distance, the KGFC applicant rules, the 20 mg/kg 무글루텐 provision and the NCGS limitation are each established in the text.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated visit counts, a photographed in-shop notice, named dishes, a recorded failure to log the date of a conversation, and a published correction all read as first-hand.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Hangul terms with glosses, a named miller's gluten percentages, review counts, addresses and opening hours are all precise enough to verify.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources (KGFC pages, 시행규칙 별표 2 with 총리령 number and enforcement date, Encyclopedia of Korean Culture, maker FAQ) are linked with retrieval or revision dates.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The method section states plainly what the keyword search cannot establish, the NCGS caveat is repeated, and there are no commercial or affiliate links to disclose.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "Four shops told us in person that they are gluten-free, but that is each shop's word, not a certificate. Three are in Mapo-gu: Monil2 House and Angbearbake, 142 m apart in Yeonnam by our map pins, and Sunny House near Mangwon Station.",
+          "why": "The answer is supported by the body and stands alone, but at ~700 characters it exceeds what Google renders in an FAQ rich result; the load-bearing caveat about barley, malt and oats sits at the very end and would be truncated away.",
+          "fix": "Front-load the caveat: open with 'Four shops told us so in person — their word, not a certificate — so ask about 보리, 맥아 and 귀리 on the day,' then list the shops. Keep each FAQ answer under about 300 characters."
+        },
+        {
+          "criterion": "search_intent",
+          "severity": "minor",
+          "quote": "*Updated December 2026: corrected an error — the first version said a \"100% rice flour\" answer settles what is in the dough.*",
+          "why": "The first thing a searcher for 'gluten free bakery seoul' sees is editorial housekeeping about a prior error rather than the shop list. It still answers inside 200 words, but the correction note spends the most valuable screen space in the SERP-click moment.",
+          "fix": "Move the update note to just above the '\"Low-gluten\" and \"rice bread\" are not gluten-free' section it concerns, or compress it to a single dated line beneath the H1, and let the nine-shop paragraph open the body."
+        },
+        {
+          "criterion": "structure",
+          "severity": "minor",
+          "quote": "## Gluten-free by their own posts, with something to ask",
+          "why": "This H2 and the one below it both start with 'Gluten-free', so in a table-of-contents or an AI-overview extraction the three evidence tiers look more alike than they are — the distinction that organises the whole guide is carried by the trailing clause.",
+          "fix": "Lead each tier heading with its distinguishing evidence word, e.g. 'Shops whose own posts say gluten-free — and what to ask' versus 'Shared kitchens: order the item, not the shop'."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 91291,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 3826,
+        "output_tokens_details": {
+          "thinking_tokens": 2242
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 91291,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 3826,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 91291,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 91291
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 17,
+      "max_points": 20,
+      "score": 8.5,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장이 링크·날짜·「우리 관찰」 표시로 뒷받침되지만, 이전 날짜 등 안전 판단과 무관한 미출처 주장이 남아 있다.",
+          "evidence_quote": "The shop moved here from Sangsu in October 2026, so older guides may show the old address."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "상호·게시물 날짜·수치가 서로 어긋나지 않으나, 발행일(12월 25일)보다 늦은 12월 28일 열람 출처가 frontmatter의 updated 표기 없이 들어가 사소한 내부 불일치를 만든다.",
+          "evidence_quote": "and calls only the 박력쌀가루 (soft) gluten-free (retrieved 28 December 2026)"
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "키워드 검색임을 명시하고 그것이 성분 확인이 아니라는 점·사진/스토리/댓글 미포함·「없음이 증명이 아님」까지 밝혔다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 3,
+          "max": 4,
+          "note": "절대 안전 단정이 없고 교차오염·NCGS 구분이 일관되나, Sunny House의 「may contain wheat」 사용을 셀리악에게 필수 주의가 아닌 개인 취향 문제처럼 적은 한 대목이 약하다.",
+          "evidence_quote": "If you avoid \"may contain\" products, ask which items use them."
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "열람일·개정일·시행일과 게시물 날짜가 붙어 있고, 오트밀크 최신 게시물이 2024년 8월이라는 점처럼 경과 시간이 중요한 곳에서 「지금 다시 물어보라」고 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "무글루텐 20mg/kg 임의표시·저글루텐 무정의·별표2 의무 알레르기 표시가 밀만 포함하고 보리·호밀은 빠진다는 핵심 사실이 정확하다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "모든 매장 계정·법령 본문·제조사 FAQ 링크와 카운터에서 보여줄 한국어 질문 표를 제공해 독자가 직접 확인할 수 있다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "major",
+          "quote": "If you avoid \"may contain\" products, ask which items use them.",
+          "why": "매장이 「한국 공장은 실제 교차오염이 없어도 그 문구를 찍는 경우가 많다」고 말한 내용을 전한 직후라, 셀리악 독자가 '밀 혼입 가능' 표시 원료를 쓴 품목을 선택지 문제로 받아들일 수 있다. 셀리악에게 'may contain'은 취향이 아니라 교차오염 위험 자체다.",
+          "fix": "「If you avoid」를 「If you have coeliac disease, treat 'may contain wheat' as a cross-contact risk — ask which items use those ingredients and skip them unless the shop can show the test or manufacturer confirmation」처럼 셀리악 기준 문장으로 바꾼다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "and calls only the 박력쌀가루 (soft) gluten-free (retrieved 28 December 2026)",
+          "why": "frontmatter 발행일은 2026-12-25인데 출처 열람일이 12-28이다. updated 필드가 없어 독자에게는 발행일보다 나중에 본 자료가 인용된 것으로 보인다.",
+          "fix": "frontmatter에 `updated: 2026-12-28`을 넣고 본문 수정 고지에도 정확한 날짜를 적는다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "The shop moved here from Sangsu in October 2026, so older guides may show the old address.",
+          "why": "이전 시점(2026년 10월)만 출처·관찰 표시 없이 단정된다. 안전 판단에는 영향이 없지만 다른 주장들과 달리 근거 표시 원칙에서 벗어난다.",
+          "fix": "이전을 알린 게시물에 링크하거나 「by the shop's posts」·「by our visit」처럼 근거를 한 구절로 붙인다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 91250,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 10130,
+        "output_tokens_details": {
+          "thinking_tokens": 8401
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 91250,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 10130,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 91250,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 91250
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 8.5/9.5"
+  }
+}

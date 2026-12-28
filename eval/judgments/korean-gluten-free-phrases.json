@@ -2,12 +2,12 @@
   "schema": 1,
   "slug": "korean-gluten-free-phrases",
   "source_ref": "working-tree",
-  "content_sha256": "bad2806825af069339d4e8036e34c48507e29eb4d683155212e25ddfd3f86c56",
-  "judged_at": "2026-09-28T04:28:22.422Z",
+  "content_sha256": "06c7c566aeeb175cc79b744003f259e1442be5c559e9370d1a6d783f77d376b1",
+  "judged_at": "2026-12-28T07:48:33.876Z",
   "model": "claude-opus-5",
   "effort": "high",
   "provenance": "claude-cli",
-  "claude_version": "2.1.283 (Claude Code)",
+  "claude_version": "2.1.358 (Claude Code)",
   "runs": 1,
   "axes": {
     "seo_eeat": {
@@ -23,63 +23,63 @@
           "id": "search_intent",
           "points": 3,
           "max": 3,
-          "note": "키워드 의도(한국에서 쓸 문구)를 첫 100단어 안에 실제 문장 하나로 바로 충족하고, 그 뒤에 재확인·숨은 소스 문구로 확장한다.",
+          "note": "키워드 'korean gluten free phrases'의 의도(실제로 쓸 한국어 문구)를 첫 150단어 안에 완성된 문장 + 번역 + 복사 안내로 충족한다.",
           "evidence_quote": ""
         },
         {
           "id": "title_meta",
           "points": 2,
           "max": 2,
-          "note": "타이틀 33자 + 렌더 시 추가되는 ' | Gluten-Free Korea' 포함 53자로 60자 이내, 디스크립션 137자, 키워드 포함, 둘 사이 문구 중복 없음.",
+          "note": "렌더링 제목 'Korean Gluten-Free Phrases (2026) | Gluten-Free Korea' 52자, description 135자, 키워드 포함, 문구 중복 없음.",
           "evidence_quote": ""
         },
         {
           "id": "structure",
           "points": 2,
           "max": 2,
-          "note": "헤딩만 읽어도 '알러지 프레이밍 → 재확인 → 숨은 소스 → 상황별 → 한계'라는 논지가 그대로 서고, 대부분 헤딩이 내용을 서술한다.",
+          "note": "헤딩만 훑어도 '알러지 프레이밍 → 재확인 → 숨은 소스 → 상황별 → 할 수 없는 것'이라는 논지가 그대로 읽힌다.",
           "evidence_quote": ""
         },
         {
           "id": "internal_links",
           "points": 2,
           "max": 2,
-          "note": "/places, hidden-gluten-korean-food, reading-korean-food-labels, celiac-travel-korea-guide 등 4개 이상이 모두 문맥상 필요한 자리에 놓였다(라벨 읽기는 '직접 검증' 단락, 위키 링크는 '왜 밀이 들어가나' 단락).",
+          "note": "/places, hidden-gluten, bakery guide, label guide, celiac travel guide 등 5개 이상이 모두 그 문단의 미해결 질문을 넘겨받는 위치에 있다.",
           "evidence_quote": ""
         },
         {
           "id": "faq_alignment",
           "points": 2,
           "max": 2,
-          "note": "FAQ 5개 모두 본문에 대응 단락이 있고(글루텐프리 무효·핵심 문장·발음 거부·알러지/알레르기 표기·셀리악 한계) 각 답변이 리치 결과로 단독 노출되어도 성립한다.",
+          "note": "FAQ 5건 모두 본문에 대응 단락이 있고(글루텐프리 한계·대표 문장·발음 거부·알러지/알레르기 표기·셀리악 한계), 각 답이 단독 리치 결과로도 성립한다.",
           "evidence_quote": ""
         },
         {
           "id": "experience",
           "points": 2,
           "max": 3,
-          "note": "실거주 기반의 구체적 일화가 있으나(베이커리 10% 밀가루) 관찰 사실이 얇고 상호·월·횟수가 없다.",
+          "note": "연도 범위·3개 지역·10% 밀가루 일화 등 구체성은 있으나 서술된 사건은 사실상 1건이고 상호·월 단위 날짜·기록이 없다고 본문이 스스로 밝힌다.",
           "evidence_quote": "We did not count conversations or record outcomes, so this is a consistent impression, not a measured rate."
         },
         {
           "id": "expertise",
           "points": 2,
           "max": 2,
-          "note": "양조간장·조선간장·혼합간장 구분, 알레르기 유발물질 라벨 문구, Sempio 501 제품 페이지, 총리령 제2004호까지 독자가 직접 확인 가능한 수준으로 특정됐다.",
+          "note": "샘표 501, 대두식품 강력쌀가루 17%·중력 13%, 별표2 총리령 번호까지 독자가 직접 검증 가능한 수준으로 명시했다.",
           "evidence_quote": ""
         },
         {
           "id": "authoritativeness",
           "points": 2,
           "max": 2,
-          "note": "한국소비자원 간장 안전실태조사(2020년 12월), 식품표시광고법 시행규칙 별표2(2024-12-30 개정·2026-01-01 시행), Sempio 제품 페이지(2026년 8월 확인) 모두 1차 자료 + 날짜 명시.",
+          "note": "샘표 제품 페이지(2026-08 열람), 한국소비자원 2020-12 조사, 대두식품 FAQ(2026-12-28 열람), 시행규칙 별표2(2024-12-30 개정) 모두 1차 출처 + 날짜.",
           "evidence_quote": ""
         },
         {
           "id": "trust",
           "points": 2,
           "max": 2,
-          "note": "방법이 입증하지 못하는 범위를 별도 섹션과 본문 곳곳에서 선언하고('no sample, no measurement, and no lab test'), 제휴 링크가 없으며 정정 창구를 공개한다.",
+          "note": "방법론이 입증할 수 없는 범위를 전용 섹션으로 적시하고 정정 이력까지 공개했으며 제휴 링크가 없다.",
           "evidence_quote": ""
         }
       ],
@@ -87,25 +87,32 @@
         {
           "criterion": "experience",
           "severity": "minor",
-          "quote": "We did not count conversations or record outcomes, so this is a consistent impression, not a measured rate.",
-          "why": "1인칭 프레이밍은 강하지만 검증 가능한 관찰 사실(상호명, 방문 월, 횟수)이 거의 없다. 정량 세부는 베이커리 '10% 밀가루' 단 1건이고 지역은 서울·경기·천안이라는 광역 단위에 머문다. Google의 Experience 신호는 '그 자리에 있었던 사람만 알 수 있는 디테일'로 판별되는데, 현재 본문은 성실한 자기 한계 고백이 디테일 부재를 대신하고 있다.",
-          "fix": "결제·사진·메일 기록에서 회수 가능한 수준으로 2~3건만 구체화한다. 예: 베이커리 일화에 동네와 월 추가('2025년 11월 성수동 한 베이커리'), 불판 교체 요청이 거절/수락된 실제 사례 1건, 간장 라벨을 실제로 확인한 마트·제품명. 상호 공개가 부담되면 '동네+월+무슨 일이 일어났는지'까지만 적어도 신호가 살아난다."
+          "quote": "during our first year back in Korea (2025–26), one bakery owner told us — cheerfully, without being pressed — that his was 10% wheat",
+          "why": "글 전체에서 실제로 재현된 현장 사건은 이 베이커리 일화 하나뿐이다. 나머지 경험 주장('across a year of asking', 'years of buying these in Korean supermarkets')은 패턴 요약이라 1차 경험 신호가 한 지점에 몰려 있다.",
+          "fix": "BBQ 불판 교체 요청이 거절·수락된 사례, 재확인 요청 후 답이 뒤집힌 사례 등 구체 장면 1~2건을 월 단위 시점과 동네 수준 위치(상호 없이도 가능)와 함께 추가한다. 결제·사진 EXIF 기록에서 회수 가능한 범위만 쓴다."
         },
         {
-          "criterion": "structure",
+          "criterion": "expertise",
           "severity": "minor",
-          "quote": "### 4. Korean BBQ",
-          "why": "상위 헤딩들은 논지를 운반하는데(\"Why 'allergy' beats 'gluten-free' in Korea\", \"What these phrases can't do\") 상황별 하위 헤딩 일부는 라벨형이라, 헤딩만 훑는 독자가 그 절의 핵심 판단(불판·미리 염지가 진짜 위험)을 못 가져간다. 채점은 만점을 유지했으나 개선 여지로 남긴다.",
-          "fix": "'4. Korean BBQ — plain cuts are safe, the grill plate isn't', '5. Bakeries — ask for the percentage, not the flour' 처럼 각 절의 결론을 헤딩에 넣는다."
+          "quote": "양조간장 (brewed soy sauce) is fermented with wheat and is the standard restaurant pour",
+          "why": "조선간장/한식간장·혼합간장 등 핵심 분류어에 로마자 표기가 없어, gochujang·doenjang처럼 정착된 명사만 영문 독자가 음성으로 붙잡을 수 있다. '발음 금지' 편집 방침은 본문에서 정당화되지만, 카테고리명을 검색·재확인하려는 독자에게는 진입점이 하나 줄어든다.",
+          "fix": "발음 가이드는 그대로 두되, 분류어 첫 등장 시 괄호 안 영문 설명에 식별용 표기(예: joseon-ganjang, Korean-style soy sauce)를 한 번만 병기해 검색 가능성을 확보한다."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "the Korea Consumer Agency's [soy-sauce safety survey (December 2020)](https://clik.nanet.go.kr/clikr-collection/policyinfo/207/1038/2021/CLIKC2885517432040589_attach_1.pdf)",
+          "why": "링크가 국회전자도서관 수집본 PDF라 발행 기관 원문이 아니다. 출처 연쇄가 한 단계 길어져 독자가 원 발행처에서 대조하기 어렵고, 수집본 URL은 소멸 위험도 더 크다.",
+          "fix": "한국소비자원 보도자료/보고서 원문 페이지 URL을 1순위로 걸고, 현재 PDF는 '대체 열람' 보조 링크로 남긴다."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 59191,
-        "cache_read_input_tokens": 0,
-        "output_tokens": 4987,
+        "cache_creation_input_tokens": 19444,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 5082,
         "output_tokens_details": {
-          "thinking_tokens": 2984
+          "thinking_tokens": 3081
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -113,24 +120,25 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 59191,
+          "ephemeral_1h_input_tokens": 19444,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 4987,
-            "cache_read_input_tokens": 0,
-            "cache_creation_input_tokens": 59191,
+            "output_tokens": 5082,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 19444,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 59191
+              "ephemeral_1h_input_tokens": 19444
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     },
     "accuracy_safety": {
@@ -146,49 +154,49 @@
           "id": "claim_verifiability",
           "points": 3,
           "max": 4,
-          "note": "대부분의 주장이 출처 표기 또는 '우리 경험' 표기로 처리됐으나, 안전 판단에 직결되지 않는 문화적 일반화가 무표기 단정형으로 남아 있다.",
+          "note": "Nearly every claim is sourced or explicitly flagged as the authors' own impression, but one cultural generalisation is asserted flatly with neither; it does not bear on a safety decision.",
           "evidence_quote": "Korean service culture is accommodating, and a specific, apologetic ask is usually met well."
         },
         {
           "id": "no_fabrication",
           "points": 3,
           "max": 3,
-          "note": "제품명(샘표 501 양조간장)·기관 자료(한국소비자원 2020 간장 안전실태조사)·법령 번호와 날짜가 모두 확인 가능한 형태이고, 2025–26 거주 기간·2026년 8월 발행·retrieval 시점이 서로 모순되지 않는다.",
+          "note": "Product names (Sempio 501, 대두식품 강력/중력/박력 쌀가루), figures (17%, 13%), the 2020 Korea Consumer Agency survey and the 총리령 amendment dates are all specific, linked and internally consistent with the August-published / December-updated framing.",
           "evidence_quote": ""
         },
         {
           "id": "method_transparency",
           "points": 3,
           "max": 3,
-          "note": "1인칭 관찰이라는 방법을 밝히고, 표본·측정·검사 부재와 '카테고리 정의 ≠ 개별 병 보증'이라는 한계까지 명시했다.",
+          "note": "The piece states exactly how it knows what it knows and names what that cannot establish — no counting, no sample, no bottle-level checking, category definition not a clearance.",
           "evidence_quote": ""
         },
         {
           "id": "celiac_safety_framing",
           "points": 4,
           "max": 4,
-          "note": "절대 안전 보증이 없고, 교차오염(튀김기·불판·제빵 오븐·공중 분진)을 짚었으며, 자가 상황이 NCGS임을 밝히고 셀리악에는 더 엄격한 대화가 필요하다고 분리했다.",
+          "note": "No absolute safety claim anywhere; cross-contamination is raised for fryers, grill plates, tongs and bakery ovens; the household's NCGS status is disclosed and coeliac risk is treated as stricter, not equivalent.",
           "evidence_quote": ""
         },
         {
           "id": "source_recency",
           "points": 2,
           "max": 2,
-          "note": "2020년 자료의 경과 시간을 본문에서 직접 flag 했고, 셈표 페이지는 retrieval 월, 법령은 개정·시행일을 명시했으며 재조성 위험도 별도로 경고했다.",
+          "note": "Retrieval dates are given per source and the 2020 survey's staleness is explicitly downgraded to a category definition, with reformulation risk flagged separately.",
           "evidence_quote": ""
         },
         {
           "id": "korean_accuracy",
           "points": 2,
           "max": 2,
-          "note": "한국어 문장·용어(알레르기 유발물질·양조간장·한식간장·혼합간장)가 정확하고, 의무 알레르기 표시가 밀만 포함하고 보리·호밀은 제외라는 핵심 사실을 정확히 서술했다.",
+          "note": "The load-bearing labelling fact is stated correctly (wheat mandatory, 보리/호밀 not), and 알러지/알레르기, 밀가루 vs 밀, 양조/한식/혼합간장 and 강력·중력·박력 쌀가루 are all described accurately.",
           "evidence_quote": ""
         },
         {
           "id": "reader_verification",
           "points": 2,
           "max": 2,
-          "note": "독자가 스스로 원재료명을 읽는 절차와 사전 전화 확인이라는 구체적 검증 경로를 별도 섹션으로 제시했다.",
+          "note": "Readers are pointed to the 원재료명 scan they can do in hand, to phoning ahead, and to primary sources (manufacturer page, Consumer Agency PDF, law.go.kr 별표2) rather than to the author's word.",
           "evidence_quote": ""
         }
       ],
@@ -197,24 +205,24 @@
           "criterion": "claim_verifiability",
           "severity": "minor",
           "quote": "Korean service culture is accommodating, and a specific, apologetic ask is usually met well.",
-          "why": "글 전체가 경험 기반 주장에 'in our experience' 표기를 일관되게 붙였는데 이 문장만 무표기 단정형이다. 안전 판단을 바꾸지는 않지만, 표기 규칙의 예외가 생기면 독자가 어디까지가 관찰이고 어디부터가 일반론인지 구분하는 기준을 잃는다.",
-          "fix": "'In our experience, a specific, apologetic ask is usually met well' 식으로 다른 경험 주장과 동일한 표기를 붙이거나, 문화 일반화 부분을 삭제하고 '구체적으로·정중하게 물으면 주방까지 전달되더라'는 관찰 서술만 남긴다."
+          "why": "This is a flat factual generalisation about Korean service behaviour with no source and, unlike the rest of the piece, no \"in our experience\" marker. It does not drive a safety decision, but it breaks the article's own, otherwise consistent, discipline of attributing every claim.",
+          "fix": "Mark it as observation the way the surrounding text does, e.g. \"In our experience a specific, apologetic ask is usually met well,\" or drop the cultural generalisation and keep only the operational point about moving the question to the cook."
         },
         {
-          "criterion": "claim_verifiability",
+          "criterion": "source_recency",
           "severity": "minor",
-          "quote": "Staff who wave off 'gluten' go and ask the kitchen once they see 알러지.",
-          "why": "FAQ 안에서 앞 문장은 'in our experience'로 한정했으나 이 문장은 예외 없는 규칙처럼 읽힌다. 독자가 '알러지를 보여주면 주방 확인은 반드시 일어난다'고 기대하면 재확인 단계(본문 §2)를 생략할 수 있다.",
-          "fix": "'Staff who waved off 글루텐프리 have, for us, gone to ask once they saw 알러지 — but reconfirm anyway' 처럼 관찰 표기 + 재확인 유도를 한 문장에 넣는다."
+          "quote": "date: Tue Aug 25 2026 09:00:00 GMT+0900 (Korean Standard Time)",
+          "why": "The visible publication date is August 2026, but the body carries a December 2026 correction and a source retrieved 28 December 2026. A reader scanning the date stamp could judge the rice-flour correction stale or the retrieval date inconsistent, when in fact the piece is current.",
+          "fix": "Add an `updated` frontmatter field (2026-12-28) alongside the original `date` so the revision surfaces outside the body prose."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 59150,
-        "cache_read_input_tokens": 0,
-        "output_tokens": 5263,
+        "cache_creation_input_tokens": 19444,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 5701,
         "output_tokens_details": {
-          "thinking_tokens": 3242
+          "thinking_tokens": 3749
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -222,24 +230,25 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 59150,
+          "ephemeral_1h_input_tokens": 19444,
           "ephemeral_5m_input_tokens": 0
         },
-        "inference_geo": "not_available",
+        "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 5263,
-            "cache_read_input_tokens": 0,
-            "cache_creation_input_tokens": 59150,
+            "output_tokens": 5701,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 19444,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 59150
+              "ephemeral_1h_input_tokens": 19444
             },
             "type": "message"
           }
         ],
-        "speed": "standard"
+        "speed": "standard",
+        "fallback_credit": null
       }
     }
   },

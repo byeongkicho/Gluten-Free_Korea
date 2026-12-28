@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "gluten-free-bakeries-cafes-seoul",
   "source_ref": "working-tree",
-  "content_sha256": "76295b6b790e31a60fead7f41715941eab92abcbd9b43005699c463ad96ae2a7",
-  "judged_at": "2026-12-25T06:14:16.633Z",
+  "content_sha256": "814d50f6ff8ffaef6351cb0fb51158d8953f6dd0cbcc10e5d3ba1b81b153a58d",
+  "judged_at": "2026-12-28T07:49:21.317Z",
   "model": "claude-opus-5",
   "effort": "high",
   "provenance": "claude-cli",
@@ -23,96 +23,96 @@
           "id": "search_intent",
           "points": 3,
           "max": 3,
-          "note": "첫 문단에서 바로 9곳의 상호·동네·근거 등급을 제시해 'gluten free bakery seoul' 의도를 200단어 안에 충족한다.",
+          "note": "The opening paragraph names the nine shops, splits them by evidence tier, and identifies four shops told-in-person gluten-free — the exact intent behind \"gluten free bakery seoul\" — well within the first 200 words.",
           "evidence_quote": ""
         },
         {
           "id": "title_meta",
           "points": 2,
           "max": 2,
-          "note": "제목 56자(접미사 포함)·설명 151자로 한도 내이고 키워드 요소가 모두 있으며 제목/설명 간 문구 중복이 없다.",
+          "note": "Title is 37 chars plus the 20-char appended suffix (~57, under 60) and carries the keyword terms; description is ~151 chars and adds new information (oats, evidence tiers) rather than repeating the title.",
           "evidence_quote": ""
         },
         {
           "id": "structure",
           "points": 2,
           "max": 2,
-          "note": "헤딩이 '매장에서 들었다 / 자체 게시물 / 밀도 쓰는 주방' 이라는 근거 등급 논증을 그대로 드러내 헤딩만 훑어도 글의 주장이 선다.",
+          "note": "Headings carry the argument on their own — evidence tiers (\"told us\" / \"their own posts\" / \"kitchens that also use wheat\"), the method's limits, the low-gluten caveat, and the counter questions.",
           "evidence_quote": ""
         },
         {
           "id": "internal_links",
           "points": 2,
           "max": 2,
-          "note": "각 매장 상세 페이지와 라벨·문구·떡 가이드 등 10개 이상의 내부 링크가 문맥상 필요한 자리에 놓였다.",
+          "note": "Nine /place/ links plus five topical /blog/ links, each placed where a reader would actually want the next step (butter tteok beside the butter tteok item, phrases guide beside the counter table).",
           "evidence_quote": ""
         },
         {
           "id": "faq_alignment",
           "points": 2,
           "max": 2,
-          "note": "네 Q/A 모두 본문에 대응 근거가 있고(NCGS 고지·20mg/kg·10% 밀 일화) 단독 노출에도 성립한다.",
+          "note": "All four FAQ answers — the four told-in-shop shops, 쌀빵, 저글루텐's lack of definition, and the coeliac caveat including the whole-wheat-cookie shop — are each established in the body and read as standalone answers.",
           "evidence_quote": ""
         },
         {
           "id": "experience",
           "points": 3,
           "max": 3,
-          "note": "방문 월·횟수, 주문한 품목, 매장에서 촬영한 공지 날짜(2026-05-09), 좌석 수 등 관찰된 사실이 구체적이다.",
+          "note": "Dated repeat visits, named dishes, a photographed in-shop notice (9 May 2026), measured distances from the site's own map pins, and candid failures of record-keeping give dense first-hand signal.",
           "evidence_quote": ""
         },
         {
           "id": "expertise",
           "points": 2,
           "max": 2,
-          "note": "한글 용어+뜻 풀이, 142m·540m·20mg/kg·네이버 리뷰 7,991건·영업시간·전화번호까지 독자가 대조 가능한 수준으로 적혔다.",
+          "note": "Hangul terms with glosses, a named supplier and product grade (대두식품 강력쌀가루 at 17%), the 20 mg/kg ceiling, addresses, hours and review counts are all checkable as stated.",
           "evidence_quote": ""
         },
         {
           "id": "authoritativeness",
           "points": 2,
           "max": 2,
-          "note": "시행규칙 별표2(총리령 제2004호, 2024-12-30 개정)·KGFC(2026-12-25 확인)·민족문화대백과(2023-02-07 개정) 등 1차 출처를 날짜와 함께 링크한다.",
+          "note": "Primary sources are linked with dates: the 별표 2 provision with its amendment and entry-into-force dates, KGFC pages with retrieval dates, the 대두식품 FAQ retrieved 28 December 2026, and every Instagram claim dated.",
           "evidence_quote": ""
         },
         {
           "id": "trust",
           "points": 2,
           "max": 2,
-          "note": "키워드 검색의 한계와 '없음이 증거가 아님', 실험실 결과 미확인, 셀리악 수준 검증 불가를 명시하고 제휴 링크가 없다.",
+          "note": "The method's limits are stated explicitly and repeatedly, the NCGS basis of the visits is disclosed as unable to prove coeliac safety, and there are no affiliate or commercial links to disclose.",
           "evidence_quote": ""
         }
       ],
       "findings": [
         {
-          "criterion": "title_meta",
+          "criterion": "expertise",
           "severity": "minor",
-          "quote": "Gluten-Free Bakeries & Cafes in Seoul",
-          "why": "frontmatter keyword 는 'gluten free bakery seoul' 단수형인데 제목은 'Bakeries' 복수 + 'Cafes' 가 끼어 완전일치가 아니다. 감점 수준은 아니지만(키워드 요소는 모두 존재) 완전일치 쿼리에서 약간 손해를 본다.",
-          "fix": "layout.js 접미사(' | Gluten-Free Korea' 20자) 포함 60자 한도 안에서 'Gluten-Free Bakery Guide: Seoul & Nearby'(39+20=59자)처럼 단수형을 앞세우는 안을 검토."
+          "quote": "Korean terms appear in Hangul with their meaning: you'll match them on a sign or show them, not say them.",
+          "why": "The rubric's expertise bar names romanisation alongside Korean terms. The article deliberately omits it, which is a defensible editorial rule for a show-don't-pronounce guide, but it means a reader who cannot read Hangul has no way to say or search a term such as 강력쌀가루 outside the page, and some search surfaces index the romanised form.",
+          "fix": "Keep the show-don't-pronounce rule, but add a single romanised form in parentheses for the handful of terms a reader may need to search rather than show — e.g. 강력쌀가루 (gangnyeok ssalgaru, strong rice flour) and 무글루텐 (mu-gluten) — on first use only."
+        },
+        {
+          "criterion": "trust",
+          "severity": "minor",
+          "quote": "*Updated 28 December 2026: corrected an error — the first version said a \"100% rice flour\" answer settles what is in the dough.*",
+          "why": "The visible correction is dated three days after the frontmatter `date: Fri Dec 25 2026`, but the frontmatter carries no `updated` field, so the page's structured data will emit only a dateModified equal to the publish date. Google compares visible dates against markup, and a visible update with no matching dateModified weakens both the freshness signal and the credibility the correction is meant to buy.",
+          "fix": "Add `updated: 2026-12-28` to the frontmatter and make sure the Article JSON-LD emits it as `dateModified`, so the markup matches the visible correction line."
         },
         {
           "criterion": "faq_alignment",
           "severity": "minor",
-          "quote": "Four shops told us in person that they are gluten-free, but that is each shop's word, not a certificate.",
-          "why": "네 FAQ 모두 본문 근거가 있고 단독으로 성립하지만, 1번 답변이 약 100 단어라 리치 리절트에서는 앞 1~2문장만 노출되고 KGFC·보리 경고가 잘릴 수 있다.",
-          "fix": "핵심(매장 네 곳 이름 + '매장 자체 주장'이라는 단서)을 첫 두 문장에 모으고 KGFC 설명은 뒤로 보내 앞부분만 잘려도 결론이 서게 한다."
-        },
-        {
-          "criterion": "internal_links",
-          "severity": "minor",
-          "quote": "[Sunny House](/place/sunny-bread)",
-          "why": "표기명(Sunny House)과 슬러그(sunny-bread)가 어긋난다. Cafe Rebirth → /place/cafe-rebirths 도 마찬가지. 리다이렉트가 없으면 상호 변경 이력이 링크 유지보수 위험으로 남는다.",
-          "fix": "places 데이터의 슬러그를 현재 상호에 맞추거나(구 슬러그는 리다이렉트 유지) 최소한 docs 에 불일치 목록을 남긴다."
+          "quote": "Four shops told us in person that they are gluten-free, but that is each shop's word, not a certificate. Three are in Mapo-gu: Monil2 House and Angbearbake, 142 m apart in Yeonnam by our map pins, and Sunny House near Mangwon Station.",
+          "why": "Every FAQ answer is body-supported and self-contained, but Q1 and Q2 each run well past the length a FAQ rich result displays, so the part that survives truncation may be the shop names without the \"each shop's word, not a certificate\" qualifier that makes the answer honest.",
+          "fix": "Front-load the qualifier in the first clause of Q1 and Q2 (e.g. open Q1 with \"No certified one — four shops told us in person...\") so the caveat survives if the snippet is cut."
         }
       ],
       "usage": {
         "input_tokens": 2,
-        "cache_creation_input_tokens": 89076,
-        "cache_read_input_tokens": 0,
-        "output_tokens": 5908,
+        "cache_creation_input_tokens": 21994,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4713,
         "output_tokens_details": {
-          "thinking_tokens": 4108
+          "thinking_tokens": 2932
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -120,19 +120,19 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 89076,
+          "ephemeral_1h_input_tokens": 21994,
           "ephemeral_5m_input_tokens": 0
         },
         "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 5908,
-            "cache_read_input_tokens": 0,
-            "cache_creation_input_tokens": 89076,
+            "output_tokens": 4713,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 21994,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 89076
+              "ephemeral_1h_input_tokens": 21994
             },
             "type": "message"
           }
@@ -154,49 +154,49 @@
           "id": "claim_verifiability",
           "points": 3,
           "max": 4,
-          "note": "거의 모든 주장이 링크·날짜 또는 「we were told / visited」 자기 관찰로 표시돼 있으나, 매장 이전 시점 1건은 출처도 관찰 표시도 없다(안전 판단에는 영향 없음).",
-          "evidence_quote": "The shop moved here from Sangsu in October 2026, so older guides may show the old address."
+          "note": "거의 모든 사실 주장이 링크·날짜 또는 「우리가 봤다」 표식으로 묶여 있으나, 안전 판단에 영향을 주지 않는 비출처 주장이 하나 있다.",
+          "evidence_quote": "237 Pizza in Hannam, once planned for this list, has been closed since summer 2026"
         },
         {
           "id": "no_fabrication",
           "points": 3,
           "max": 3,
-          "note": "매장명·방문 횟수(6회=월 6개)·9곳 내역(서울 7+남부 2)·게시물 수집 범위와 인용 게시물 시점이 서로 모순 없이 맞물리고, 법령·KGFC·백과 출처가 모두 확인 가능한 형태다.",
+          "note": "상호·수집 건수·방문 횟수(6회 = 2025년 3회 + 2026년 3회)·9곳 중 7곳 방문·게시물 날짜와 Instagram 코드 순서가 서로 어긋나지 않고, 대두식품 강력쌀가루 17% 수치도 1차 출처 링크와 맞는다.",
           "evidence_quote": ""
         },
         {
           "id": "method_transparency",
           "points": 3,
           "max": 3,
-          "note": "수집 날짜·계정별 게시물 수·검색어를 밝히고 「성분 확인이 아니다 · 없음이 증명이 아니다 · 사진·스토리·댓글 미포함」까지 한계를 명시했다.",
+          "note": "키워드 검색임을 명시하고 「성분 확인이 아니다 · 아무것도 안 나와도 증명이 아니다」와 미수집 범위(사진 속 글자·스토리·댓글, 3곳은 최근 50건만)까지 밝혔다.",
           "evidence_quote": ""
         },
         {
           "id": "celiac_safety_framing",
           "points": 4,
           "max": 4,
-          "note": "절대 안전 보증이 없고 오븐·트레이·토스터·튀김기·쌀가루 제분소까지 교차오염을 항목마다 묻게 하며, 아내의 NCGS 경험이 셀리악 수준을 증명하지 못한다고 먼저 못 박았다.",
+          "note": "절대 안전 단정이 없고, NCGS와 셀리악을 명시적으로 분리했으며, 교차오염·공유 오븐·「밀 함유 가능」 표시 위험을 매 항목에서 다룬다.",
           "evidence_quote": ""
         },
         {
           "id": "source_recency",
           "points": 2,
           "max": 2,
-          "note": "KGFC 열람일(2026-12-25)·법령 개정일·백과 개정일이 정확하고, 귀리 우유 최종 게시물(2024-08)·이전 주소·2025년 초 통밀 케이크처럼 경과가 중요한 곳에서 「지금은 다시 물으라」고 경과를 밝혔다.",
+          "note": "법령 개정·시행일, 페이지 열람일(12/25·12/28), 게시물 날짜가 모두 적혀 있고 오래된 근거는 「지금은 물어보라」로 경과를 짚는다.",
           "evidence_quote": ""
         },
         {
           "id": "korean_accuracy",
           "points": 2,
           "max": 2,
-          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 빠진다는 핵심 사실, 무글루텐 20mg/kg 임의표시, 저글루텐 무정의, 쌀빵·미숫가루·원재료명 등 용어가 모두 정확하다.",
+          "note": "무글루텐 20mg/kg 임의표시·저글루텐 무정의·강력/중력/박력 쌀가루·미숫가루 설명이 정확하고, 의무 알레르기 표시에 밀은 있고 보리·호밀은 없다는 핵심 사실을 바르게 썼다.",
           "evidence_quote": ""
         },
         {
           "id": "reader_verification",
           "points": 2,
           "max": 2,
-          "note": "모든 계정 링크 + 법령 별표2·KGFC 직결 URL + 카운터에서 보여줄 한국어 질문 4개로 독자가 직접 확인할 경로를 줬다.",
+          "note": "모든 계정·게시물·법령·제조사 FAQ가 직접 링크되고, 카운터에서 보여줄 한국어 질문 5개와 「직접 인스타를 열어보라」는 지시까지 준다.",
           "evidence_quote": ""
         }
       ],
@@ -204,25 +204,32 @@
         {
           "criterion": "claim_verifiability",
           "severity": "minor",
-          "quote": "The shop moved here from Sangsu in October 2026, so older guides may show the old address.",
-          "why": "저자가 2025년 10월(구 주소)과 2026년 12월(신 주소)에만 방문했으므로 「2026년 10월 이전」은 직접 관찰할 수 없는 사실인데 출처 링크도 관찰 표시도 없다. 안전 판단에는 영향이 없으나, 기사가 스스로 세운 증거 표시 규칙에서 벗어난 대목이다.",
-          "fix": "이전 사실을 알린 게시물(또는 바이오 변경) 링크를 달거나 「가게 게시물 기준」·「우리 기록상」 같은 근거 표시를 한 구절 붙인다."
+          "quote": "237 Pizza in Hannam, once planned for this list, has been closed since summer 2026",
+          "why": "폐업 시점이 자사 다른 글로의 내부 링크 외에 근거가 없고 「summer 2026」으로 모호하다. 안전 결정에는 영향이 없지만, 기사 전체의 출처 표기 수준과 어긋난다.",
+          "fix": "확인 경로와 날짜를 붙인다(예: 「네이버 플레이스 영업 종료 표기, 2026년 12월 ○일 확인」) 또는 「우리가 확인한 바로는」으로 자체 관찰임을 명시한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "trace cross-contact she doesn't react to can harm someone with coeliac disease",
+          "why": "셀리악과 NCGS를 가르는 의학적 핵심 문장인데 1차 출처가 없다. 방향은 보수적이라 위험하지는 않으나, 이 사이트 기준(안전 단정은 1차 출처)에는 미달한다.",
+          "fix": "셀리악 학회·보건기관 가이드라인 한 건을 각주로 건다."
         },
         {
           "criterion": "source_recency",
           "severity": "minor",
           "quote": "prints [GF] next to the oatmeal pancake and the fries on its menu (our copy is from March 2026)",
-          "why": "[GF] 표기는 주문 판단에 직접 쓰이는 정보인데 사본이 발행 시점보다 9개월 앞서고, 다른 대목과 달리 「그 사이 메뉴가 바뀌었을 수 있다」는 경과 안내가 붙어 있지 않다. 감점할 정도는 아니지만 보강 가치가 있다.",
-          "fix": "「사본은 2026년 3월 것이라 표기가 바뀌었을 수 있으니 그날 메뉴에서 다시 확인하라」 한 구절을 추가한다."
+          "why": "메뉴 사본이 9개월 전 것인데 현재형으로 서술된다. 날짜는 적혀 있어 감점은 않았으나, 한국 매장은 예고 없이 메뉴·배합을 바꾼다.",
+          "fix": "「9개월 전 사본이므로 현재 표기가 다를 수 있다」 한 줄을 덧붙이거나 방문 시 메뉴 재확인을 명시한다."
         }
       ],
       "usage": {
-        "input_tokens": 4,
-        "cache_creation_input_tokens": 102809,
-        "cache_read_input_tokens": 89035,
-        "output_tokens": 15278,
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 21994,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 9290,
         "output_tokens_details": {
-          "thinking_tokens": 9285
+          "thinking_tokens": 7622
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -230,19 +237,19 @@
         },
         "service_tier": "standard",
         "cache_creation": {
-          "ephemeral_1h_input_tokens": 102809,
+          "ephemeral_1h_input_tokens": 21994,
           "ephemeral_5m_input_tokens": 0
         },
         "inference_geo": "global",
         "iterations": [
           {
             "input_tokens": 2,
-            "output_tokens": 4164,
-            "cache_read_input_tokens": 89035,
-            "cache_creation_input_tokens": 13774,
+            "output_tokens": 9290,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 21994,
             "cache_creation": {
               "ephemeral_5m_input_tokens": 0,
-              "ephemeral_1h_input_tokens": 13774
+              "ephemeral_1h_input_tokens": 21994
             },
             "type": "message"
           }

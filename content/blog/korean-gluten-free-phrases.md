@@ -3,6 +3,7 @@ slug: korean-gluten-free-phrases
 title: "Korean Gluten-Free Phrases (2026)"
 description: "Korean phrases that get a kitchen to actually check — allergy framing, copy-and-show text, and what to do when the first answer is wrong."
 date: 2026-08-25
+updated: 2026-12-28
 author: Ki
 keyword: "korean gluten free phrases"
 ogImage: /og-default.png
@@ -22,6 +23,8 @@ faq:
 ---
 
 *First published August 2026. The Korean here is written by a Korean speaker in Korea, not run through a translator — that is the one thing we can offer that a translation app cannot.*
+
+*Updated December 2026: corrected an error — earlier versions said a "100% rice flour" answer settles what is in the dough. It doesn't, because rice flour sold for baking can come with gluten mixed in. The bakery section now has a third question for that.*
 
 If you only take one sentence to Korea, take this one:
 
@@ -106,8 +109,9 @@ Ssamjang is built on doenjang and gochujang, so it goes. Treat any grill that ha
 |---|---|
 | 이 빵 100% 쌀가루인가요? | Is this bread 100% rice flour? |
 | 밀가루 조금이라도 들어가나요? | Is there any wheat flour in it at all? |
+| 글루텐이 들어간 쌀가루(강력·중력 쌀가루)를 쓰시나요? | Do you use rice flour with gluten in it (강력 strong or 중력 medium)? |
 
-Ask both. **쌀빵** (rice bread) describes what went into the dough, not what stayed out of it — during our first year back in Korea (2025–26), one bakery owner told us — cheerfully, without being pressed — that his was 10% wheat. He wasn't hiding it; nobody had ever asked. The percentage question is the one that works. For coeliac disease, a "100% rice flour" answer settles the dough and nothing else: a bakery that also bakes with wheat shares ovens, trays, tongs and airborne flour, and no phrase here can clear those. A dedicated gluten-free bakery is the only kind where that answer carries the weight you want it to.
+Ask all three. You want 네 (yes) to the first and 아니요 (no) to the other two. **쌀빵** (rice bread) describes what went into the dough, not what stayed out of it — during our first year back in Korea (2025–26), one bakery owner told us — cheerfully, without being pressed — that his was 10% wheat. He wasn't hiding it; nobody had ever asked. The third question is there because "100% rice flour" doesn't settle the dough. Rice flour sold for baking can come with gluten already mixed in: one Korean maker, 대두식품, puts its 강력쌀가루 (strong rice flour) at 17% gluten and its 중력쌀가루 (medium) at 13% in its [product FAQ](https://idaedoo.com/sub04010201), and calls only the 박력쌀가루 (soft) gluten-free (retrieved 28 December 2026). A baker using either of the first two can truthfully say there is no 밀가루 in the bread. For coeliac disease, good answers to all three still don't clear the bread. None of them asks about barley, rye, malt or oats; our [Seoul bakery guide](/blog/gluten-free-bakeries-cafes-seoul) has a question for those. And a bakery that also bakes with wheat shares ovens, trays, tongs and airborne flour, which no phrase here can clear.
 
 ### 6. If you have coeliac disease
 

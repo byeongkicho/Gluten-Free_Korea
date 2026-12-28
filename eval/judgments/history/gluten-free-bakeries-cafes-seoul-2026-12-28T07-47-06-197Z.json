@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-bakeries-cafes-seoul",
+  "source_ref": "working-tree",
+  "content_sha256": "814d50f6ff8ffaef6351cb0fb51158d8953f6dd0cbcc10e5d3ba1b81b153a58d",
+  "judged_at": "2026-12-28T07:49:21.317Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening paragraph names the nine shops, splits them by evidence tier, and identifies four shops told-in-person gluten-free — the exact intent behind \"gluten free bakery seoul\" — well within the first 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 37 chars plus the 20-char appended suffix (~57, under 60) and carries the keyword terms; description is ~151 chars and adds new information (oats, evidence tiers) rather than repeating the title.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument on their own — evidence tiers (\"told us\" / \"their own posts\" / \"kitchens that also use wheat\"), the method's limits, the low-gluten caveat, and the counter questions.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Nine /place/ links plus five topical /blog/ links, each placed where a reader would actually want the next step (butter tteok beside the butter tteok item, phrases guide beside the counter table).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers — the four told-in-shop shops, 쌀빵, 저글루텐's lack of definition, and the coeliac caveat including the whole-wheat-cookie shop — are each established in the body and read as standalone answers.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated repeat visits, named dishes, a photographed in-shop notice (9 May 2026), measured distances from the site's own map pins, and candid failures of record-keeping give dense first-hand signal.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Hangul terms with glosses, a named supplier and product grade (대두식품 강력쌀가루 at 17%), the 20 mg/kg ceiling, addresses, hours and review counts are all checkable as stated.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources are linked with dates: the 별표 2 provision with its amendment and entry-into-force dates, KGFC pages with retrieval dates, the 대두식품 FAQ retrieved 28 December 2026, and every Instagram claim dated.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The method's limits are stated explicitly and repeatedly, the NCGS basis of the visits is disclosed as unable to prove coeliac safety, and there are no affiliate or commercial links to disclose.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "Korean terms appear in Hangul with their meaning: you'll match them on a sign or show them, not say them.",
+          "why": "The rubric's expertise bar names romanisation alongside Korean terms. The article deliberately omits it, which is a defensible editorial rule for a show-don't-pronounce guide, but it means a reader who cannot read Hangul has no way to say or search a term such as 강력쌀가루 outside the page, and some search surfaces index the romanised form.",
+          "fix": "Keep the show-don't-pronounce rule, but add a single romanised form in parentheses for the handful of terms a reader may need to search rather than show — e.g. 강력쌀가루 (gangnyeok ssalgaru, strong rice flour) and 무글루텐 (mu-gluten) — on first use only."
+        },
+        {
+          "criterion": "trust",
+          "severity": "minor",
+          "quote": "*Updated 28 December 2026: corrected an error — the first version said a \"100% rice flour\" answer settles what is in the dough.*",
+          "why": "The visible correction is dated three days after the frontmatter `date: Fri Dec 25 2026`, but the frontmatter carries no `updated` field, so the page's structured data will emit only a dateModified equal to the publish date. Google compares visible dates against markup, and a visible update with no matching dateModified weakens both the freshness signal and the credibility the correction is meant to buy.",
+          "fix": "Add `updated: 2026-12-28` to the frontmatter and make sure the Article JSON-LD emits it as `dateModified`, so the markup matches the visible correction line."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "Four shops told us in person that they are gluten-free, but that is each shop's word, not a certificate. Three are in Mapo-gu: Monil2 House and Angbearbake, 142 m apart in Yeonnam by our map pins, and Sunny House near Mangwon Station.",
+          "why": "Every FAQ answer is body-supported and self-contained, but Q1 and Q2 each run well past the length a FAQ rich result displays, so the part that survives truncation may be the shop names without the \"each shop's word, not a certificate\" qualifier that makes the answer honest.",
+          "fix": "Front-load the qualifier in the first clause of Q1 and Q2 (e.g. open Q1 with \"No certified one — four shops told us in person...\") so the caveat survives if the snippet is cut."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 21994,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4713,
+        "output_tokens_details": {
+          "thinking_tokens": 2932
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 21994,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4713,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 21994,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 21994
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장이 링크·날짜 또는 「우리가 봤다」 표식으로 묶여 있으나, 안전 판단에 영향을 주지 않는 비출처 주장이 하나 있다.",
+          "evidence_quote": "237 Pizza in Hannam, once planned for this list, has been closed since summer 2026"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "상호·수집 건수·방문 횟수(6회 = 2025년 3회 + 2026년 3회)·9곳 중 7곳 방문·게시물 날짜와 Instagram 코드 순서가 서로 어긋나지 않고, 대두식품 강력쌀가루 17% 수치도 1차 출처 링크와 맞는다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "키워드 검색임을 명시하고 「성분 확인이 아니다 · 아무것도 안 나와도 증명이 아니다」와 미수집 범위(사진 속 글자·스토리·댓글, 3곳은 최근 50건만)까지 밝혔다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고, NCGS와 셀리악을 명시적으로 분리했으며, 교차오염·공유 오븐·「밀 함유 가능」 표시 위험을 매 항목에서 다룬다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "법령 개정·시행일, 페이지 열람일(12/25·12/28), 게시물 날짜가 모두 적혀 있고 오래된 근거는 「지금은 물어보라」로 경과를 짚는다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "무글루텐 20mg/kg 임의표시·저글루텐 무정의·강력/중력/박력 쌀가루·미숫가루 설명이 정확하고, 의무 알레르기 표시에 밀은 있고 보리·호밀은 없다는 핵심 사실을 바르게 썼다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "모든 계정·게시물·법령·제조사 FAQ가 직접 링크되고, 카운터에서 보여줄 한국어 질문 5개와 「직접 인스타를 열어보라」는 지시까지 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "237 Pizza in Hannam, once planned for this list, has been closed since summer 2026",
+          "why": "폐업 시점이 자사 다른 글로의 내부 링크 외에 근거가 없고 「summer 2026」으로 모호하다. 안전 결정에는 영향이 없지만, 기사 전체의 출처 표기 수준과 어긋난다.",
+          "fix": "확인 경로와 날짜를 붙인다(예: 「네이버 플레이스 영업 종료 표기, 2026년 12월 ○일 확인」) 또는 「우리가 확인한 바로는」으로 자체 관찰임을 명시한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "trace cross-contact she doesn't react to can harm someone with coeliac disease",
+          "why": "셀리악과 NCGS를 가르는 의학적 핵심 문장인데 1차 출처가 없다. 방향은 보수적이라 위험하지는 않으나, 이 사이트 기준(안전 단정은 1차 출처)에는 미달한다.",
+          "fix": "셀리악 학회·보건기관 가이드라인 한 건을 각주로 건다."
+        },
+        {
+          "criterion": "source_recency",
+          "severity": "minor",
+          "quote": "prints [GF] next to the oatmeal pancake and the fries on its menu (our copy is from March 2026)",
+          "why": "메뉴 사본이 9개월 전 것인데 현재형으로 서술된다. 날짜는 적혀 있어 감점은 않았으나, 한국 매장은 예고 없이 메뉴·배합을 바꾼다.",
+          "fix": "「9개월 전 사본이므로 현재 표기가 다를 수 있다」 한 줄을 덧붙이거나 방문 시 메뉴 재확인을 명시한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 21994,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 9290,
+        "output_tokens_details": {
+          "thinking_tokens": 7622
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 21994,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 9290,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 21994,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 21994
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}
