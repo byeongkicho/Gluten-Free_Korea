@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "is-korean-food-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "81d2c0e805790813d9a04d545873a145cb5b1c732218bc25bb5e27b937a545c0",
+  "judged_at": "2026-12-29T05:03:25.785Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "본문 첫 문장이 키워드 의도(\"is korean food gluten free\")에 직답하고 곧바로 3단계 판정 기준과 15개 표로 이어진다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "타이틀 37자 + 렌더 시 접미사 20자 = 57자로 60자 이내, 설명 151자, 키워드 포함, 타이틀·설명 간 중복 문구 없음.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "제목만 훑어도 \"평범한 구이부터 → 국물은 안 끝난다 → 냉면은 육수 → 밥류는 위·속 → 네 가지는 밀로 가정 → 묻는 법 → 셀리악은 더 → 한계\"로 논지가 읽힌다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "hidden-gluten·reading-labels·phrases·restaurants-seoul·celiac-travel 등 5개가 각각 문맥상 필요한 자리에 놓였다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 4개의 답이 모두 본문(표·국물 절·냉면 절·셀리악 절)에 근거가 있고, 리치 결과로 단독 노출돼도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "라벨 열람일·자사 오류 정정·프랜차이즈 본사 통화는 구체적이나, 15개 요리를 실제로 먹어 본 일자·장소 기록은 스스로 없다고 밝혀 일차 관찰이 얇다.",
+          "evidence_quote": "We haven't kept dated notes on where we ate these 15 dishes, so we won't imply otherwise."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "삼겹살/양념갈비/생갈비/소면/밀분해추출물 등 한국어 표기와 로마자, 제조사명, 쌀가루 15%·100% 메밀 같은 수치가 독자가 확인 가능한 수준으로 적혔다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "제조사 자사 상품 페이지·오뚜기 B2B 카탈로그 PDF·법제처 별표·세계김치연구소 등 1차 출처를 직접 링크하고 전부 2026-12-29 열람으로 시점을 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "방법론이 말할 수 없는 것(식당 레시피 아님·잔류 글루텐량 모름·브랜드 전수조사 아님)을 별도 절로 밝히고, 제휴 링크는 없으며 필자 가구의 상태(비셀리악)까지 공개했다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "When I called the head office of Ssal Tongdak, a rice-fried-chicken franchise, in the summer of 2025, they said the plain chicken is made without wheat and anything sauced contains gluten.",
+          "why": "유일한 직접 취재 일화인데 \"summer of 2025\"로 월·일이 없어 독자가 재확인 시점을 가늠하기 어렵다. 기사 전체가 라벨 열람일을 2026-12-29로 정확히 밝힌 것과 대비된다.",
+          "fix": "통화 월(또는 통화 기록·메일에 남은 날짜)을 적고, 없으면 \"2025년 여름(정확한 날짜 기록 없음)\"처럼 기록 부재를 명시한다. 가능하면 본사에 재확인 후 최신 일자로 갱신."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "That isn't a survey of brands, the pages carry no dates, and makers change recipes without notice.",
+          "why": "1차 출처는 충분히 링크됐으나 대부분 게시일이 없어, 열람일만으로는 그 사이 성분이 바뀌었는지 독자가 검증할 수 없다. 리뷰 시점 관리가 없으면 시간이 갈수록 신뢰도가 떨어진다.",
+          "fix": "각 링크 옆 또는 말미에 재확인 예정 주기(예: 6개월)를 적고, 캡처·보관 링크(Wayback 등)를 병기해 당시 성분표를 독자가 직접 대조할 수 있게 한다."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "Our household deals with non-celiac gluten sensitivity. You need a stricter standard than ours.",
+          "why": "저자 상태를 밝힌 점은 신뢰에 기여하지만, 그 생활에서 나온 구체적 관찰(어떤 가게에서 어떤 답을 들었는지, 불판 교체를 실제로 받아봤는지)이 본문에 없어 표의 각 판정이 라벨 추론에만 기댄다.",
+          "fix": "결제·사진 EXIF·메일 기록에서 확인 가능한 방문 1~2건만이라도 \"무엇을 물었고 무엇을 들었다\"로 추가하고, 확인 불가한 것은 지금처럼 규칙 문장으로 둔다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88778,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5559,
+        "output_tokens_details": {
+          "thinking_tokens": 3548
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88778,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5559,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88778,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88778
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장에 제조사 페이지 링크가 붙고 전화 통화는 저자 관찰로 명시했으나, 보리 회피 판단에 닿는 맥아 일반화가 무출처다.",
+          "evidence_quote": "Malt is usually barley, though this label doesn't name the grain."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "같은 공급사 페이지인데 ID 형식이 timestamp형(1743399726)과 반복숫자형(88888866775·8885553248·3333324598)으로 갈려 내부 일관성이 떨어진다(외부 확인 불가).",
+          "evidence_quote": "[somyeon](https://pulstory.pulmuone.com/shop/88888866775) is a wheat noodle"
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "라벨 판독이라는 방법과 그것이 증명하지 못하는 범위(식당 레시피·그릇 속 내용물·브랜드 표본성)를 모두 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고 교차오염(불판·튀김기·면수)과 보리·호밀을 별도 절로 다루며 자가 기준이 셀리악보다 느슨함을 먼저 밝혔다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "판독일(2026-12-29)·2017년 보도자료·1년 넘은 통화의 경과를 각각 밝히고 무단 리뉴얼 가능성까지 적었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "밀·소맥·보리·호밀·맥아 등 용어와 의무 알레르기 표시가 밀만 포함한다는 핵심 사실이 정확하다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "법령 별표 링크, 포장지 열람 요청 문구, 라벨에서 찾을 한국어 단어 목록으로 독자가 직접 확인할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "no_fabrication",
+          "severity": "major",
+          "quote": "[somyeon](https://pulstory.pulmuone.com/shop/88888866775) is a wheat noodle",
+          "why": "같은 pulstory 도메인 안에서 ID가 1743399726처럼 timestamp 형태인 것과 88888866775·8885553248·3333324598·3333324615처럼 반복 숫자 패턴인 것이 섞여 있다. 후자는 날조된 식별자의 전형적 형태이며, 독자가 라벨을 직접 대조하려 링크를 열었을 때 깨지면 기사 전체 근거가 무너진다.",
+          "fix": "반복 숫자 ID 링크를 전부 다시 열어 제품명·원재료명이 본문 서술과 일치하는지 확인하고, 살아 있지 않은 링크는 실제 상품 페이지로 교체하거나 해당 문장을 삭제할 것."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Malt is usually barley, though this label doesn't name the grain.",
+          "why": "맥아의 원곡 추정은 셀리악 독자의 보리 회피 판단에 닿는 서술인데 출처가 없다. 다만 보수적 방향(보리로 간주)이라 위해로 이어지지는 않는다.",
+          "fix": "식품공전·제조사 문의 등 1차 근거를 붙이거나 「우리 추정」임을 명시할 것."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 93790,
+        "cache_read_input_tokens": 88737,
+        "output_tokens": 6673,
+        "output_tokens_details": {
+          "thinking_tokens": 5108
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 93790,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1902,
+            "cache_read_input_tokens": 88737,
+            "cache_creation_input_tokens": 5053,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 5053
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
+  }
+}

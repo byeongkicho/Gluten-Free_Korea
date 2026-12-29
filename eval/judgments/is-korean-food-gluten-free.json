@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "is-korean-food-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "de8ec7266e6ac4e0ca7c5dccdc7b222d4bc066559cb5d468572d1eab0186540f",
+  "judged_at": "2026-12-29T05:19:43.020Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening sentence answers the keyword question directly (\"Mostly not, as it's normally served\") and the mechanism (soy sauce, gochujang, noodles, batter) follows within the first 100 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title with the appended site name is 57 characters, the description is 149 characters, the keyword is in the title, and the two share no phrasing.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than label it — skimming \"a clear broth doesn't settle it\", \"ask about the broth, not only the noodles\" and \"what it can't tell you\" reproduces the piece's thesis.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Five distinct internal links, each placed where a reader would actually need the next step (sauces guide at the wheat claim, label guide at the label-reading instruction, Seoul list at the visit-notes caveat).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers are each backed by a specific body passage (the table rows, the ssamjang/grill-plate section, the gochujang label, the cold-noodle broth label) and read as self-contained rich results.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete and dated on the desk-research side (label reading on 29 December 2026, a self-correction of its own earlier guide), but first-hand experience of the dishes themselves is explicitly absent and the one restaurant contact is loosely dated.",
+          "evidence_quote": "We haven't kept dated notes on where we ate these 15 dishes, so we won't imply otherwise."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Hangul with romanisation throughout, named products and makers (Pulmuone 불고기양념장, 시골콩 된장, Chungjungwon, Ottogi catalogue), and checkable figures (rice flour at 15%, version 3, page 33).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources (manufacturer product pages, Ottogi's B2B PDF, law.go.kr 별표, World Institute of Kimchi, a 2017 Pulmuone release) are linked, with a stated access date for every product page and a publication month for the press release.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated limits section states what label reading cannot establish, the lead-in disclaims any promise about a particular kitchen, and the external links are cited as evidence with no commercial relationship implied or hidden.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "When I called the head office of Ssal Tongdak, a rice-fried-chicken franchise, in the summer of 2025, they said the plain chicken is made without wheat and anything sauced contains gluten.",
+          "why": "This is the only first-hand contact with a business in the piece, and it is the one data point given without a month or a date, which weakens the strongest experience signal available.",
+          "fix": "Pin the call to a month (and, if the payment or mail record shows it, a day), or state plainly that the exact date is not recoverable, so the reader can weigh staleness against the \"more than a year old\" warning that follows."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "There's no \"tested by us\" column.",
+          "why": "The disclosure is honest but it leaves the article's experience signal resting almost entirely on reading product pages, which any desk researcher could reproduce; for a dish-by-dish guide, readers and raters look for signs the writer has ordered these dishes.",
+          "fix": "Mine the repo photo EXIF and card/mail records for even two or three dated orders (dish, neighbourhood, month) and add them inline against the matching table rows, rather than deferring all visit evidence to the Seoul list."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "Korea's [mandatory allergen list](https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=267855&bylNo=0002&bylBrNo=00&bylCls=BE&bylClsCd=BE) covers wheat and leaves both out.",
+          "why": "Every commercial source carries a read date, but the one statutory source — the claim that does the heaviest work for celiac readers — is cited without the enforcement-rule name or its revision date, so a reader cannot tell which version was checked.",
+          "fix": "Name the instrument (식품 등의 표시·광고에 관한 법률 시행규칙 별표2) and its revision date alongside the link, matching the dating discipline already applied to the product pages."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25653,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 6229,
+        "output_tokens_details": {
+          "thinking_tokens": 4579
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25653,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6229,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 25653,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25653
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 라벨 주장에 제품 페이지·법령·보도자료 링크가 붙고 전화 통화는 저자 관찰로 명시했으나, 'usually/commonly contain wheat' 같은 빈도 단정은 스스로 대표성이 없다고 밝힌 표본만으로는 받침되지 않는다(안전 방향으로는 보수적).",
+          "evidence_quote": "Gochujang commonly contains wheat, and the seasoned vegetables or beef may be made with soy sauce."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·한국어 표기·카탈로그 페이지·버전·날짜가 모두 구체적이고 본문·FAQ·표 사이에 모순이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "열람 날짜와 열람 범위(원재료명+알레르기 표시 두 줄)를 밝히고, 라벨이 식당 레시피·그릇 속 음식을 말해주지 않는다는 한계까지 별도 절로 적었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고, 불판·튀김기·면수 등 교차오염을 명시하며 셀리악 기준을 저자 가정의 비셀리악 기준과 분명히 분리했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "라벨 열람일(29 December 2026), 2017년 보도자료의 현행 여부 불확실성, 1년 넘은 전화 통화의 경과 시간을 모두 표시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 알레르겐이 밀만 포함하고 보리·호밀은 빠진다는 핵심 사실이 맞고, 밀가루/밀 구분·밀면·소맥분·밀쌀 등 용어와 문장이 정확하다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "찾아볼 한국어 낱말 목록, 포장지를 보여달라는 문구, 제품 페이지 직링크, 법령 별표 링크로 독자가 직접 확인할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "We picked them to show where wheat can enter, so they aren't a survey of brands.",
+          "why": "표본에 대표성이 없다고 스스로 밝혔는데, 리드와 표·FAQ는 'usually contain wheat', 'commonly contains wheat', 'normally starch' 같은 빈도 단정을 쓴다. 독자가 밀을 피하는 방향이라 안전 위험은 아니지만, 제시한 방법으로는 빈도를 세울 수 없다.",
+          "fix": "빈도어를 '우리가 읽은 라벨에서는'처럼 표본에 묶거나, 빈도 주장에만은 별도의 2차 출처(업계 통계·양조간장 공정 설명)를 붙인다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "[somyeon](https://pulstory.pulmuone.com/shop/88888866775) (생소면)",
+          "why": "링크된 Pulstory 상품 ID 일부가 88888866775·8885553248·29383827325처럼 반복 숫자 패턴이라, 나머지 링크(1775466855·1756087634)와 형식이 달라 독자가 사라진 링크를 만날 경우 안전 근거를 재확인할 수 없게 된다. 이 채점에서는 쇼핑몰 robots 방침 때문에 실제 접속 검증을 하지 않았으므로 단정이 아니라 재확인 요청이다.",
+          "fix": "발행 전 해당 상품 링크들을 허용 경로(S21)로 한 번 더 열어 ID를 대조하고, 상품명 정식 표기와 열람일을 본문에 병기해 링크가 죽어도 검색으로 찾을 수 있게 한다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "소면은 빼 주세요. 국물에 밀이나 간장 들어가나요?",
+          "why": "설렁탕은 소면을 빼도 면을 국물이나 공용 면수에 삶았으면 글루텐이 남는다. 면수 오염 경고가 셀리악 절에만 있어, 표만 보고 주문하는 독자는 '면만 빼면 된다'로 읽을 여지가 남는다.",
+          "fix": "표의 설렁탕·냉면 줄에 '면을 국물에 넣어 삶으시나요?'를 추가하고, 면수 교차오염 경고를 표 바로 아래 범례에도 한 줄 넣는다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 38484,
+        "cache_read_input_tokens": 152833,
+        "output_tokens": 14553,
+        "output_tokens_details": {
+          "thinking_tokens": 7470
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 38484,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4726,
+            "cache_read_input_tokens": 89243,
+            "cache_creation_input_tokens": 12831,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 12831
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

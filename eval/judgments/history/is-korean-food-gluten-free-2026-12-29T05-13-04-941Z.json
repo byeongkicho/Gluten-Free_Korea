@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "slug": "is-korean-food-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "8a8733dda4daf40fee441af5e794a593678c1d075b5b2a278405ee72eff3366c",
+  "judged_at": "2026-12-29T05:14:57.531Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The keyword's intent is answered in the first sentence in bold, with the dish-by-dish caveat and the three-tier verdict key all inside the first 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 57 chars with the appended site name, description 149 chars, keyword present, and the two do not restate each other.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than label sections, so a skim of the headings alone yields the whole thesis.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Five internal links placed where the reader actually needs the next step, including a self-correction link and a visited-places list offered exactly where the article admits it has no visit notes.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers are established in the body, including the milmyeon and cold-noodle-broth specifics, and each reads as a standalone answer.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete first-hand work exists (label reads, a franchise phone call, a correction of its own earlier guide) but the lived, in-restaurant layer is absent and self-admitted.",
+          "evidence_quote": "We haven't kept dated notes on where we ate these 15 dishes, so we won't imply otherwise."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms are given in hangul with romanisation, products are named individually, and figures (15% rice flour, version 3, page 33) are precise enough to re-check.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Claims are tied to primary manufacturer, government and institute pages, with a read date for every product page and a publication month for the 2017 press release.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The piece states up front that no verdict is a promise about a kitchen, devotes a closing section to what labels cannot establish, and discloses that Pulstory is Pulmuone's own shop; no affiliate links appear.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "major",
+          "quote": "There's no \"tested by us\" column.",
+          "why": "For a query whose searchers want to know what actually happens when they order these dishes, the article's experience signal is almost entirely desk-based: label reads plus one phone call. Competing pages that show a photographed plate, a named restaurant and a date will outrank this on the Experience leg even though this piece is better researched.",
+          "fix": "Mine the repo's own asset photos for EXIF capture dates and GPS, then add 2-3 lines of the form 'At <shop>, <district>, <month year>, the <dish> came with <observation>' to the dishes you can evidence. Even three dated observations would lift this from honest abstention to demonstrated experience without weakening the disclosure."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "When I called the head office of Ssal Tongdak, a rice-fried-chicken franchise, in the summer of 2025, they said the plain chicken is made without wheat and anything sauced contains gluten.",
+          "why": "This is the article's single piece of direct-contact reporting, but 'summer of 2025' is the weakest possible dating for an interaction the piece itself says has an expiry. A reader cannot tell whether it is 16 months or 20 months stale.",
+          "fix": "Recover the month from call logs or email and state it ('in July 2025'). If the month is unrecoverable, say so explicitly ('mid-2025; we no longer have the exact date') rather than leaving a soft season."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "covers wheat and leaves both out",
+          "why": "The allergen-list claim is the one legal assertion in the piece and it is the only major source cited with no date, document title or clause identifier visible to the reader. A law.go.kr byl-link can change target without the URL changing, so the reader has nothing to re-anchor on.",
+          "fix": "Name the instrument in the sentence, with the amendment date, e.g. 'the 22-item allergen list in Annex 2 of the Food Labelling Enforcement Rules (as amended <date>)', and keep the direct Annex 2 URL rather than the 법령 wrapper, which renders as an iframe shell."
+        },
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Is Korean Food Gluten-Free? 15 Dishes",
+          "why": "With the rendered suffix the SERP title reads 'Is Korean Food Gluten-Free? 15 Dishes | Gluten-Free Korea', so 'Gluten-Free' appears twice within 57 characters. It stays inside the limit but wastes pixel width on a repeated token.",
+          "fix": "Consider 'Is Korean Food Gluten-Free? 15 Dishes Checked' only if the suffix were dropped; otherwise trim to 'Korean Food and Gluten: 15 Dishes Checked' so the branded suffix supplies the 'Gluten-Free' token once."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25666,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 6410,
+        "output_tokens_details": {
+          "thinking_tokens": 4097
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25666,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6410,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 25666,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25666
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장이 제품 페이지·법령·자체 통화로 출처가 붙거나 1인칭 관찰로 표시돼 있으나, 일반 식품 상식 한 건이 무출처로 남았다.",
+          "evidence_quote": "Malt is usually barley, though this label doesn't name the grain."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "날짜·경과시간·카탈로그 쪽수는 내부적으로 일관되나, 일부 Pulstory 상품 ID가 나머지와 자릿수·패턴이 달라(반복 숫자) 링크 실재성에 의심이 남는다.",
+          "evidence_quote": "[somyeon](https://pulstory.pulmuone.com/shop/88888866775) (생소면) starts with wheat flour, 소맥분"
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "라벨을 읽은 것이지 식당 레시피를 본 게 아니라는 점, 브랜드 표본이 아니라는 점, 라벨에 날짜가 없다는 점까지 한계를 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고, 불판·튀김기·면수 교차오염과 보리·호밀 누락을 별도 절로 다루며 셀리악 기준이 자기 집보다 엄격해야 함을 밝혔다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "라벨 열람일(2026-12-29), 카탈로그 버전·쪽, 2017년 보도자료의 현행성 불명, 1년 넘은 통화의 노후를 각각 표시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "소맥·소맥분·밀쌀·밀분해추출물·밀글루텐 해석이 정확하고, 의무 알레르기 표시가 밀만 포함하고 보리·호밀을 제외한다는 핵심 사실을 바르게 썼다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "포장지 확인 요청 문구와 찾아볼 한국어 단어 목록, 법령 원문 링크까지 줘서 독자가 스스로 확인할 경로가 있다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "no_fabrication",
+          "severity": "major",
+          "quote": "[somyeon](https://pulstory.pulmuone.com/shop/88888866775) (생소면) starts with wheat flour, 소맥분",
+          "why": "이 링크를 포함해 3333324595·3333324597·3333324598·3333324615·3333324616·8885553248 등 여러 Pulstory ID 가 나머지(10자리 epoch 형태: 1775466855·1756087634 등)와 자릿수·패턴이 달라 자리표시자로 넣은 URL 로 보인다. 라벨 인용이 안전 판단의 유일한 근거인 글에서 링크가 열리지 않으면 독자는 어떤 검증도 못 한다.",
+          "fix": "본문에 걸린 Pulstory·Chungjungwon·Ottogi URL 을 전부 실제로 열어 상품명(생소면·사골육수·사각 어묵 등)과 표기된 원재료·알레르기 문구가 일치하는지 대조하고, 해결되지 않는 링크는 삭제하거나 실제 상품 페이지로 교체할 것. 네이버·쇼핑몰류 robots 금지 경로면 S21 로 연다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "[Ottogi's food-service catalogue](https://www.otoki.com/pdf/OTOKI_B2B_Product_Catalog%28ver.%203%29.pdf)",
+          "why": "오뚜기 공식 도메인은 ottogi.co.kr 계열이라 otoki.com 은 확인이 필요하다. 쌀소면에 밀가루가 먼저 온다는 진술은 독자의 주문 판단을 바꾸는 근거여서 출처가 실재해야 한다.",
+          "fix": "PDF 를 직접 열어 도메인·버전 3·33쪽에 해당 원재료 표기가 있는지 확인하고, 경로가 다르면 실제 URL 로 고치거나 '오뚜기 B2B 카탈로그 v3, 33쪽(2026-12-29 열람)'처럼 인용만 남길 것."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Malt is usually barley, though this label doesn't name the grain.",
+          "why": "맥아의 곡물 종류는 보리·호밀 회피가 필요한 셀리악 독자에게 직결되는 정보인데 출처도 자체 관찰 표시도 없다. 방향은 보수적이라 오도 위험은 낮지만 기준상 무출처 주장이다.",
+          "fix": "식품공전·제조사 문의 등 근거를 붙이거나, '라벨에 곡물이 적혀 있지 않으면 보리로 보고 피하라'는 규칙 문장으로 바꿀 것."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25666,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 8020,
+        "output_tokens_details": {
+          "thinking_tokens": 6058
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25666,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8020,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 25666,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25666
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
+  }
+}

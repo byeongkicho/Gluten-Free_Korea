@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "slug": "hidden-gluten-korean-food",
+  "source_ref": "working-tree",
+  "content_sha256": "f49c1471cdeacc79a33e9990eedbe16247afde2094333598ccb90ecb63ea2e8f",
+  "judged_at": "2026-12-29T05:03:24.232Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 2,
+          "max": 3,
+          "note": "The thesis that condiments are the hidden gluten lands only after roughly 167 words of stacked changelog notes, so the intent is answered by a detour rather than cleanly up front.",
+          "evidence_quote": "*Updated August 2026: anchored the soy sauce claim to the manufacturer's own ingredient listing, added the mandatory-allergen gap for barley and rye, removed a percentage figure we could not source, named the wheat-free condiments actually in our kitchen"
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title with the appended site name is ~52 characters, description is ~153, and the keyword appears in both only as the required keyword itself.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings assert claims rather than label sections, and reading only the headings yields the full argument from condiments through the rice-bread trap to the home-cooking conclusion.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Four distinct internal destinations are linked at the exact moments a reader would need them (label method, dish table, restaurant list, pillar guide).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All three FAQ answers are each fully established in the body (Sempio 501, 밀떡/어묵, Ottogi 옛날당면) and stand alone as rich results.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Named venues, a neighbourhood, a timestamped re-check, specific retail chains, and two things that went wrong supply genuine first-hand signal.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Specific product lines, glossed Korean terms, the 20mg/kg ceiling and the exact regulation clause are all checkable by the reader.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Manufacturer, statutory and certifier pages are each linked with an explicit retrieval date, and the one unverified claim is marked as a lead rather than evidence.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated scope paragraph states what label-reading cannot establish, corrections are logged openly, and there are no commercial links to disclose.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "search_intent",
+          "severity": "major",
+          "quote": "*Updated December 2026: corrected an error — we had written that we could not find a Korean third-party gluten-free certifier.",
+          "why": "Three consecutive changelog paragraphs occupy roughly the first 167 words of the body, pushing the article's actual answer to the query 'gluten in korean food' to the edge of the 200-word window and burying it under editorial housekeeping that no searcher arrived for.",
+          "fix": "Move the three Updated blocks to the foot of the article (or behind a collapsed 'Revision history' element) and open directly with the condiment thesis, keeping only a single dated 'Last updated' line near the title."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "A home version using 쌀떡 with a checked label, a verified wheat-free gochujang and no fish cake removes the declared wheat. For celiac disease, a street-stall or restaurant version also carries shared-pan and shared-utensil risk that no ingredient swap addresses.",
+          "why": "The tteokbokki and japchae answers run well past the length a FAQ rich result will display, so the cross-contact caveat — the most important part — is the portion most likely to be truncated in SERP rendering.",
+          "fix": "Front-load each FAQ answer with a one-sentence verdict including the caveat (e.g. 'Usually not, and restaurant versions carry shared-pan risk'), then let the detail follow."
+        },
+        {
+          "criterion": "internal_links",
+          "severity": "minor",
+          "quote": "- [Reading Korean Food Labels: The Words That Matter](/blog/reading-korean-food-labels)\n- [Gluten-Free Restaurants in Seoul](/blog/gluten-free-restaurants-seoul)",
+          "why": "Two of the three Related guides entries repeat destinations already linked contextually in the body, so the block adds crawl paths without adding reader value.",
+          "fix": "Keep the pillar guide in the Related block and replace the two duplicates with destinations not already linked in the body, such as the dish-by-dish table."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88965,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6862,
+        "output_tokens_details": {
+          "thinking_tokens": 5052
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88965,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6862,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88965,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88965
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "핵심 주장(간장·법령·당면·KGFC)은 모두 링크 또는 자체 관찰로 표시했으나, 2차 위험원 목록과 매장 취급 정보 일부는 출처 없는 일반화로 남아 있다.",
+          "evidence_quote": "Japanese-style Korean curry blocks are thickened with wheat flour."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명(샘표 양조간장 501·오뚜기 옛날당면/옛날녹두당면)·수치(20mg/kg)·갱신 날짜(7월 게시 → 8·9·12월 갱신)가 모두 링크로 확인 가능하고 상호 모순이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "「Where this comes from, and what it can't tell you」 단락에서 브랜드 전수조사가 아님·재배합 가능성·라벨 읽기로는 미량 혼입을 증명할 수 없음을 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고, 공용 팬·튀김기·조리도구 위험을 FAQ와 본문 양쪽에서 다루며, 셀리악 위험을 NCGS보다 낮게 그리지 않는다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "각 출처에 열람 월(2026년 8·9·12월)을 붙이고 법령의 잦은 개정과 제조사 무고지 재배합까지 경과·변동 위험으로 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 빠진다는 핵심 사실을 시행규칙 별표 2 근거로 정확히 서술했고, 한국어 용어·제품 범주도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "제조사·법령 원문 링크, 스캔할 한국어 단어(밀·소맥분·보리·호밀), 포장의 KGFC 마크 확인법까지 독자가 직접 검증할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Japanese-style Korean curry blocks are thickened with wheat flour.",
+          "why": "카레 루·소시지·드레싱·치킨 반죽 등 2차 위험원 목록은 출처도 자체 관찰 표시도 없는 범주 일반화다. 방향이 보수적(위험 쪽)이라 안전 판단을 해치지는 않지만, 본문이 선언한 「각 주장에 출처를 건다」 기준에는 미달한다.",
+          "fix": "한 줄로 근거를 밝힌다 — 링크를 걸거나, 조미료 표처럼 「우리가 읽은 라벨 기준」 또는 「확인 전까지 밀로 간주하는 항목」 이라고 명시한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Lotte Mart, the larger Emart branches and Kim's Club carry it.",
+          "why": "특정 유통점 취급 정보는 출처 없이 사실처럼 제시됐고, 매장·시점에 따라 쉽게 틀린다. 안전 결정에는 닿지 않는다.",
+          "fix": "「우리가 산 곳 기준(2026년 ○월)」 처럼 관찰·시점 표시를 붙인다."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "plain grilled meat, steamed rice, many vegetable banchan, dangmyeon and rice-flour tteok (both label-checked), eggs, tofu.",
+          "why": "집밥 맥락의 문장이고 국물은 예외로 빼 두었으나, 「구운 고기·나물 반찬」 은 외식에서 양념(간장)과 공용 불판이 붙는 대표 품목이라 셀리악 독자가 주문 가능 목록으로 읽을 여지가 남는다. 같은 글 안에 공용 조리면 경고가 따로 있어 감점까지는 가지 않는다.",
+          "fix": "목록 바로 뒤에 「집에서 조리할 때 기준 — 밖에서는 양념·공용 불판을 따로 물어야 한다」 한 줄을 붙인다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88924,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6738,
+        "output_tokens_details": {
+          "thinking_tokens": 4997
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88924,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6738,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88924,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88924
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

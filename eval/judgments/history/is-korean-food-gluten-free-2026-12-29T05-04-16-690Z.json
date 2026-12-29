@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "slug": "is-korean-food-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "3b544e2af20c71429a500d6a594af345d7a03d0be08eb027d72766cba27a3473",
+  "judged_at": "2026-12-29T05:06:48.580Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The first sentence of the body answers the keyword intent directly, followed within the first 200 words by a verdict legend and the 15-dish table.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 34 chars (54 with the appended ' | Gluten-Free Korea'), description is 151 chars, keyword present in the title, and no phrasing is repeated between the two.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings state conclusions rather than label topics, so skimming them alone yields the argument from 'plain grilled meat is easiest' through 'what it can't tell you'.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Five distinct internal links, each placed where the reader would actually need the next step (sauces, label reading, phrases, visited-places list).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four frontmatter FAQ answers are traceable to body passages and each reads as a complete standalone answer.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated label audit, a named franchise phone call, a self-documented error in the site's own earlier guide, and concrete figures give real first-hand signal.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms with romanisation, specific product names and a checkable figure (rice flour at 15%) make the claims verifiable.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 1,
+          "max": 2,
+          "note": "Primary sources are linked throughout, but almost none carry a publication date; only the 2017 Pulmuone newsroom item is dated, with an access date substituting elsewhere.",
+          "evidence_quote": "The product pages carry no dates and recipes change, so the label in front of you beats ours."
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "The piece states its method's limits up front and in a dedicated closing section, and the external shop links are explained rather than monetised.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "The product pages carry no dates and recipes change, so the label in front of you beats ours.",
+          "why": "Most cited primary sources (Pulstory product pages, the WIKIM Codex summary, the law.go.kr 별표2 link) carry no publication or revision date, so a reader cannot tell how current the evidence is. The honest disclosure mitigates but does not replace dating.",
+          "fix": "Add a retrieval date inline for the non-product sources too (e.g. 'law.go.kr 별표2, retrieved 29 Dec 2026'), and where a source does carry a date — the Pulmuone newsroom item is already marked April 2017 — surface it in the link text so each claim shows its vintage at a glance."
+        },
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Mostly not as served. See where wheat gets into bibimbap, bulgogi, naengmyeon",
+          "why": "The description's opening clause is near-identical to the body's first line ('Mostly not, as it's normally served.'), so a SERP visitor who clicks reads the same sentence twice. Not a rubric violation (title and description differ), but it wastes the opening.",
+          "fix": "Reword one of the two — e.g. open the description with the practical promise ('Fifteen menu staples, where the wheat hides in each, and the Korean line to show the kitchen') and keep the verdict sentence for the body."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "in the summer of 2025",
+          "why": "The one genuine field interaction — the Ssal Tongdak head-office call — is the least precisely dated item in a piece that is otherwise exact about dates, which slightly weakens the strongest experience signal.",
+          "fix": "If a call log or phone record can pin the month, state it ('June 2025'); if not, keep the existing 'more than a year old, so ask again' caveat and say plainly that the exact date was not recorded."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25325,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 5815,
+        "output_tokens_details": {
+          "thinking_tokens": 3858
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25325,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5815,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 25325,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25325
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장이 링크 또는 본인 관찰로 표시돼 있으나, 출처 없는 일반 주장이 남아 있다.",
+          "evidence_quote": "Malt is usually barley, though this label doesn't name the grain."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "상품 링크 ID가 두 계열로 갈려 내부 정합성이 깨진다(10자리 16xx/17xx 대 3333324xxx·8885553248·88888866775·29383827325).",
+          "evidence_quote": "One [ox-bone stock concentrate](https://pulstory.pulmuone.com/shop/29383827325) (사골육수) contains wheat gluten."
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "무엇을 어떻게 읽었는지(성분 줄+알레르기 줄, 날짜 명시)와 그 방법이 말할 수 없는 것(식당 레시피·그릇 속 내용물)을 모두 밝혔고, 키워드 매칭을 성분 분석으로 포장하지 않았다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대적 안전 단정이 없고, 교차오염을 불판·튀김기·면수까지 다루며, 셀리악에 더 엄격한 기준을 요구하고 보리·호밀을 따로 지명한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "2017년 보도자료·2025년 여름 통화의 경과 시간을 각각 명시하고 재확인을 요구했으며, 상품 페이지에 날짜가 없다는 점까지 밝혔다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "문구·용어(밀분해추출물·소맥분·맥아·밀면)가 정확하고, 한국 의무 알레르기 표시가 밀만 포함하고 보리·호밀을 뺀다는 핵심 사실을 바르게 서술했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "포장지 열람 요청 문구, 찾아볼 한국어 성분 단어 목록, 법령 별표 직결 링크, 상품 페이지를 줘 독자가 스스로 확인할 수 있다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "no_fabrication",
+          "severity": "major",
+          "quote": "[somyeon](https://pulstory.pulmuone.com/shop/88888866775) is a wheat noodle",
+          "why": "링크된 Pulstory 상품 ID가 두 계열로 갈린다. 대부분은 1775466855·1756087634·1661391569처럼 10자리 16xx/17xx 형식인데, 88888866775(11자리)·29383827325(11자리)·8885553248·3333324595/97/98/615/616은 형식이 다르다. 「29 December 2026에 링크된 모든 상품 페이지를 열어 성분 줄과 알레르기 줄을 읽었다」는 방법 서술이 걸려 있는 식별자이므로, 하나라도 열리지 않으면 근거 전체의 신뢰가 흔들린다. 이 세션에서는 브라우저를 띄울 수 없어 확정하지 못했다.",
+          "fix": "발행 전에 본문에 링크된 모든 Pulstory·Ottogi·Chungjungwon URL을 실제로 열어 상품명이 본문 표기(사골육수·소면·태양초 고추장 등)와 일치하는지 대조하고, 죽은 링크는 실제 ID로 교체하거나 해당 문장을 내릴 것. 200 응답은 「파일이 있다」이지 「맞는 상품이다」가 아니다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "[Ottogi's food-service catalogue](https://www.otoki.com/pdf/OTOKI_B2B_Product_Catalog%28ver.%203%29.pdf) lists wheat flour first and rice flour at 15%",
+          "why": "오뚜기의 공식 도메인은 ottogi.co.kr 계열인데 본문은 otoki.com을 가리키며, 「쌀가루 15%」라는 단일 수치가 '쌀소면은 대안이 아니다'라는 일반화를 혼자 떠받친다. 도메인·PDF 버전이 확인되지 않으면 수치의 출처가 추적 불가해진다.",
+          "fix": "PDF를 다시 열어 도메인·파일명·버전과 해당 제품의 쌀가루 함량 표기를 확인하고, 링크가 유효하지 않으면 공식 사이트의 해당 제품 페이지로 바꾸거나 '한 제품의 예'임을 문장 안에 더 분명히 할 것."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Malt is usually barley, though this label doesn't name the grain.",
+          "why": "출처도 없고 저자 관찰로도 표시되지 않은 사실 주장이다. 방향은 보수적(더 조심하게 만듦)이라 안전 판단을 그르치지는 않으나, 다른 모든 주장이 라벨 링크로 받쳐진 글에서 이 문장만 근거가 없다. 'ssamjang is built on doenjang and gochujang'도 같은 성격이다.",
+          "fix": "맥아의 통상 원료에 대한 1차 출처(식품공전 또는 제조사 표기)를 달거나, '라벨에 곡물이 적혀 있지 않으면 보리일 수 있으니 물어보라'는 식으로 관찰·권고 형태로 바꿀 것."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "**제가 밀가루 알러지가 있어요. 이거 밀가루 들어가나요?**",
+          "why": "모든 독자에게 권하는 첫 문구가 '밀가루 알레르기'라, 셀리악 독자가 그대로 쓰면 바로 뒤 단락이 지적한 '밀가루만 해당되는 아니오'를 유발할 수 있다. 바로 다음 불릿과 셀리악 절에서 교정·보강되므로 단독 결함은 아니지만, 주방에 보여줄 화면이 약한 쪽 문장으로 시작한다.",
+          "fix": "첫 문구 바로 아래에 셀리악용 대체 문구(「밀, 보리, 호밀 전부 안 돼요」)를 함께 배치해, 뒤쪽 절까지 읽지 않아도 더 엄격한 줄을 바로 보여줄 수 있게 할 것."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 32044,
+        "cache_read_input_tokens": 152505,
+        "output_tokens": 10976,
+        "output_tokens_details": {
+          "thinking_tokens": 7621
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32044,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4539,
+            "cache_read_input_tokens": 88915,
+            "cache_creation_input_tokens": 6719,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 6719
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
+  }
+}

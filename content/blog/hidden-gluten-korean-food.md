@@ -3,7 +3,7 @@ slug: hidden-gluten-korean-food
 title: "Hidden Gluten in Korean Food (2026)"
 description: "Soy sauce, gochujang, fish cake and 밀떡 all carry wheat. A map of the gluten in Korean food, the barley gap in the allergen line, and the swaps that work."
 date: 2026-07-28
-updated: 2026-12-25
+updated: 2026-12-29
 author: Ki
 keyword: "gluten in korean food"
 ogImage: /og-default.png
@@ -22,7 +22,7 @@ faq:
 
 *Updated September 2026: sourced the dangmyeon composition to Ottogi's own product description, and noted that starch blends differ between products.*
 
-*Updated December 2026: corrected an error — we had written that we could not find a Korean third-party gluten-free certifier. There is one, KGFC, and it is now described below. Also took out a few lines that called a food or a kitchen "safe" in general.*
+*Updated December 2026: corrected an error — we had written that we could not find a Korean third-party gluten-free certifier. There is one, KGFC, and it is now described below. Also took out a few lines that called a food or a kitchen "safe" in general, and took plain-broth soups off the list of naturally gluten-free foods, because ready-made stock can contain wheat.*
 
 If you take one thing from this post, let it be this: in Korean food, the danger is almost never the dish you're looking at. It's the **condiments inside it.**
 
@@ -94,7 +94,7 @@ If you're **celiac**, apply a stricter standard than we do. The condiment proble
 
 ## The good news: control the condiments, reclaim the cuisine
 
-It's easy to read all this as "Korean food is off-limits." It isn't. Look again and you'll notice how much is *naturally* gluten-free the moment you remove the wheat-bearing seasoning: plain grilled meat, steamed rice, many vegetable banchan, dangmyeon and rice-flour tteok (both label-checked), eggs, tofu, most soups built on plain broth rather than soy sauce.
+It's easy to read all this as "Korean food is off-limits." It isn't. Look again and you'll notice how much is *naturally* gluten-free the moment you remove the wheat-bearing seasoning: plain grilled meat, steamed rice, many vegetable banchan, dangmyeon and rice-flour tteok (both label-checked), eggs, tofu. Soups are the exception: a broth can look plain and still be made from ready-made stock with wheat gluten in it, so ask about each one ([dish-by-dish table](/blog/is-korean-food-gluten-free)).
 
 That's the whole case for cooking at home — and why our own gluten-free life in Korea shifted from chasing safe restaurants to stocking a safe kitchen. When you own the soy sauce, the gochujang, and the batter, the "hidden" gluten stops being hidden.
 
