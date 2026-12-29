@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-bbq-gluten-free-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "e9687285870d3e51a8723c0670f704632504ddb5ea81667f47fe3e9ce2abbb22",
+  "judged_at": "2026-12-29T06:58:07.619Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening bolded line answers \"is Korean BBQ gluten-free\" directly, then gives the actionable order sequence, all well inside 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title lands at exactly 60 characters with the appended site suffix, description is ~152 characters, keyword present in both, and neither repeats the other's phrasing.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument on their own (\"Ssamjang: assume wheat until a tub says otherwise\", \"A fresh grill plate helps, but it isn't proof\"), so a skimmer gets the thesis without the body.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six-plus internal links, each placed where a reader would actually need the next page (hidden gluten, phrases, dish table, Seoul list, Monil2 place page).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers are traceable to body passages (Sempio three-label count, smoked pork belly wheat declaration, celiac-org grill guidance, missing study) and each reads as a standalone answer.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete first-hand detail exists (six Monil2 visits dated June 2025–October 2026, labels opened 29 December 2026, the tamari bottle habit), but none of it is first-hand experience of Korean BBQ itself, which is the article's subject.",
+          "evidence_quote": "There's no \"it worked for us\" story here. We don't have a dated note of a particular BBQ restaurant changing a plate for us, so we won't tell you how that usually goes."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Named makers and products, Korean ingredient strings (소맥분, 밀쌀, 밀분해추출물), and page-level citations (pages 16–17; version 3, printed page 25) make the claims independently checkable.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources are linked with publication dates (BIDMC October 2024, Coeliac UK December 2019, Sidae November 2025), and where a page is undated the article says so and gives its read date.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated limits section states what label-reading cannot establish, the sample is disclosed as non-representative, the household's non-celiac status is stated, and there are no commercial or affiliate links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "There's no \"it worked for us\" story here. We don't have a dated note of a particular BBQ restaurant changing a plate for us, so we won't tell you how that usually goes.",
+          "why": "The honesty is correct and should stay, but a guide on Korean BBQ with zero observed BBQ-table detail leaves the strongest E-E-A-T signal unused: what a reader most wants is how real staff respond to the grill-plate and ssamjang requests.",
+          "fix": "On the next BBQ outing, log one dated, named visit (district, month, cut ordered, exactly what was asked and the answer given) and add it as a short sidebar, keeping the existing caveat that one visit is not a pattern."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "**Dressed green onion** 파절이 and **pickled onion** 양파절임. Soy sauce or chili paste",
+          "why": "The FAQ answers in romanised form (samgyeopsal, ssamjang) but the body gives most dish names only in Hangul plus an English gloss, so queries like \"pajeori gluten\" or \"samgyeopsal gluten free\" have no matching on-page string even though the article answers them.",
+          "fix": "Add a romanisation in parentheses on first mention for the dish names that readers type in Latin script (samgyeopsal, moksal, pajeori, ssammu, gyeran-jjim), keeping the Hangul first so it stays copy-and-show."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "Korea's [mandatory allergen list](https://www.law.go.kr/LSW/lsBylInfoPLinkR.do?lsiSeq=267855&bylNo=0002&bylBrNo=00&bylCls=BE&bylClsCd=BE) covers wheat and leaves both out.",
+          "why": "Every other source in the piece carries a date or an explicit \"undated, read on\" note; this one, which carries the regulatory weight of the celiac section, has neither an enforcement date nor the instrument name, so a reader cannot tell which revision is being cited.",
+          "fix": "Name the instrument and its revision date inline (e.g. 식품등의 표시·광고에 관한 법률 시행규칙 별표2, as amended <date>) and add the read date, matching the treatment given the Gluten Intolerance Group page."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25029,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 5015,
+        "output_tokens_details": {
+          "thinking_tokens": 3275
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25029,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5015,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 25029,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25029
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 4,
+          "max": 4,
+          "note": "Every wheat-related claim is tied to a linked label, a dated organisation PDF, a named news interview, or is explicitly marked as the authors' own reasoning or observation.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "Product names, Korean ingredient terms, page references and dates are all checkable, and the FAQ counts match the body exactly (three Sempio tubs: two declaring wheat, one shared-facility).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "The closing section states the method (reading packaged-product labels, some from package photos) and names what it cannot establish — not a survey, no restaurant recipes, no quantity of residual gluten.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "No absolute safety claim survives anywhere; cross-contamination is covered for plate, tongs, scissors and dip dish, and celiac risk is explicitly separated from the authors' own non-celiac gluten sensitivity with a stricter bar.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "Each external source carries a date, the 2019 Coeliac UK edition is flagged as possibly superseded, the undated GIG page is marked as read 29 December 2026, and undated product pages are flagged with a reformulation warning.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "The load-bearing fact is right — the mandatory allergen list covers wheat and omits barley and rye — and the dish names, ingredient terms (밀쌀, 소맥분, 밀분해추출물, 주정) and request phrases are all correct.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "The reader gets direct source URLs with page numbers, copyable Korean questions including one about how the plate was washed, and an explicit instruction that the package in front of them overrides the article.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "[Sliced duck](https://pulstory.pulmuone.com/shop/88888866716)",
+          "why": "This product ID and the one in `shop/888877822` (레몬무쌈) break the pattern of every other Pulstory link in the piece, which use 10-digit Unix-timestamp-style IDs (1672971993, 1756094309, 1747121700, 1671611467). Repeated-digit IDs are a common shape for an invented URL, and two of them appear. Nothing else in the article is inconsistent, so this is a verification task rather than a demonstrated fabrication.",
+          "fix": "Re-open both links and confirm they resolve to the named products; if either 404s or resolves to a different item, replace the link and re-read the allergen line before republishing, since the 레몬무쌈 bullet carries a safety-relevant 'no wheat' observation."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "The labels show why you can't guess. Sempio alone sells it both ways:",
+          "why": "'Both ways' reads as 'some Sempio ssamjang contains wheat and some does not', but all three tubs listed below it are unsuitable — two declare wheat and the third is shared-facility with no gluten-free claim. A reader skimming could go looking for the wheat-free Sempio tub that the article never shows. The bullets do correct this immediately, so it is ambiguity rather than a lapse.",
+          "fix": "Reword to name the actual contrast, e.g. 'Sempio alone labels it three different ways — wheat spelled out in the ingredients, wheat only in the allergen line, and wheat only as a shared facility' so no reader infers a wheat-free option exists in this set."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 25029,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 8544,
+        "output_tokens_details": {
+          "thinking_tokens": 6620
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 25029,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8544,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 25029,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 25029
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

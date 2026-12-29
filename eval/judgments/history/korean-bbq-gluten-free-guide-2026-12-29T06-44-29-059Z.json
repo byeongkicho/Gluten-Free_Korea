@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-bbq-gluten-free-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "4b81db5ae274c96a53e319475bfaaf1536203c2d45b01027b477824b2b8a7469",
+  "judged_at": "2026-12-29T06:45:59.257Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The bolded opening sentence answers \"is Korean BBQ gluten-free\" directly, and the second paragraph gives the actionable order, all well within 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Keyword present, title 40 chars + 20-char appended suffix = exactly 60, description 144 chars, and no phrase is repeated between them.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than label it — skimming \"Ssamjang: assume wheat until a tub says otherwise\" and \"A fresh grill plate helps, but it isn't proof\" alone gives the reader the thesis.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Four in-body links (hidden gluten, dish-by-dish table, phrases guide, Seoul list) each appear at the moment the reader would want them, plus a related-guides block.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 1,
+          "max": 2,
+          "note": "Three of four FAQ answers are fully supported, but the ssamjang answer makes a frequency claim the body explicitly disclaims the ability to make.",
+          "evidence_quote": "Many Korean ssamjang labels declare wheat."
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete research dates, page numbers and a household detail, but the piece states outright that it has no first-hand restaurant observation to offer.",
+          "evidence_quote": "There's no \"it worked for us\" story here. We don't have a dated note of a particular BBQ restaurant changing a plate for us, so we won't tell you how that usually goes."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Named products, Korean terms in script with glosses, and checkable figures such as page numbers and catalogue version.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Celiac organisation documents are linked with publication dates, and where a source is undated the article says so and gives a read date.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated section states what label reading cannot establish, admits no study was found, and there are no commercial or affiliate links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "faq_alignment",
+          "severity": "major",
+          "quote": "Many Korean ssamjang labels declare wheat.",
+          "why": "The FAQ answer asserts a frequency (\"many\") that the body never establishes — the body shows three Sempio products and then explicitly disclaims frequency: \"We picked products to show where wheat can enter. They aren't a survey, so they don't tell you how often it does.\" If this FAQ is emitted as structured data, the rich result would state something the visible page contradicts, which is the mismatch Google's FAQ guidelines prohibit.",
+          "fix": "Rewrite the FAQ answer to match the body's evidential footing, e.g. \"Assume it isn't unless the tub says otherwise. Of three Sempio ssamjang products we checked, two declare wheat and one does not — and a restaurant's dish arrives with no label.\" Alternatively add a sentence to the ssamjang section that supports a frequency claim with a counted sample."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "There's no \"it worked for us\" story here. We don't have a dated note of a particular BBQ restaurant changing a plate for us, so we won't tell you how that usually goes.",
+          "why": "The disclosure is honest and helps trust, but it also confirms the article carries no first-hand dining observation for its core topic. Everything concrete is desk research on packaged-product labels, so the Experience leg of E-E-A-T rests on the research act rather than on eating Korean BBQ gluten-free.",
+          "fix": "Add even one dated, located observation that is recoverable from records — e.g. a receipt- or photo-dated visit (\"At a samgyeopsal place in Mapo on <date>, the staff swapped the plate but brought back the same tongs\"). If no such note exists, state the one procedural thing you have observed repeatedly in a dated form rather than leaving the section purely negative."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "**Dressed green onion** 파절이 and **pickled onion** 양파절임.",
+          "why": "Most dish terms appear in Hangul with an English gloss but without romanisation, so an English-speaking reader cannot say the term aloud to staff or search for it in Latin script — only ssamjang, samgyeopsal and galbi are romanised. This slightly reduces the checkability the rubric asks for, though the Korean script plus copy-ready phrases largely compensates.",
+          "fix": "Add a short romanisation in parentheses on first use for the dish terms that lack it (pajeori, yangpa-jeorim, gireumjang, ssammu, gyeran-jjim, bokkeumbap, gonggitbap), keeping the Hangul for showing staff."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88104,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 5764,
+        "output_tokens_details": {
+          "thinking_tokens": 3649
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88104,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5764,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88104,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88104
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "대부분의 주장이 제품 페이지·단체 문서로 연결되거나 「by our own reasoning」처럼 자기 관찰로 명시되지만, 쌈장 라벨의 빈도 주장 하나가 출처 없이 일반화돼 있다(다만 안전 쪽으로 기우는 방향이라 판단을 위험하게 바꾸지는 않음).",
+          "evidence_quote": "Many Korean ssamjang labels declare wheat."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·한국어 원문·PDF 쪽수(BIDMC 16–17쪽, Ottogi ver.3 25쪽)·날짜(2026-12-29 열람, 본문 date와 일치)가 모두 확인 가능한 형태이고 FAQ와 본문 사이에 모순이 없다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "「라벨을 읽었지 식당 레시피가 아니다」, 「사진으로 성분을 읽었다」, 「조사 표본이 아니라 빈도를 말하지 못한다」, 「declares wheat 가 잔류 글루텐 양을 뜻하지 않는다」까지 방법과 그 한계를 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고(「safely」를 제거한 경위까지 공개), 불판·집게·가위·앞접시 교차오염을 구체적으로 다루며, 셀리악 기준을 자기 가구의 NCGS보다 명시적으로 높게 세웠다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "BIDMC(2024-10)·Coeliac UK(2019-12, 신판 확인 권고)·GIG(미표기 페이지, 2026-12-29 열람)로 날짜와 경과가 적시됐고 제품 페이지는 무날짜임을 밝히며 「눈앞의 포장이 우선」이라고 썼다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "용어·문장이 모두 자연스럽고, 밀쌀·소맥·밀분해추출물 해설이 정확하며, 의무 알레르기 표시가 밀만 포함하고 보리·호밀은 빠진다는 핵심 사실을 별표 직결 링크와 함께 바르게 서술했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "모든 근거 제품의 링크, PDF 쪽수, 법령 별표 링크, 매장에서 그대로 보여줄 한국어 문장, 라벨 읽기 가이드까지 독자가 스스로 확인할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Many Korean ssamjang labels declare wheat.",
+          "why": "「많다」는 빈도 주장인데 근거는 셈표 제품 3종뿐이고, 본문 스스로 「They aren't a survey, so they don't tell you how often it does」라고 빈도를 말할 수 없다고 밝혀 내적으로 어긋난다.",
+          "fix": "「The Korean ssamjang labels we checked mostly declare wheat (3 Sempio tubs, read 29 Dec 2026)」처럼 확인한 범위로 한정하거나 빈도 표현을 빼고 「assume wheat」 권고만 남긴다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "The white ones are usually a vinegar pickle; ask about brown ones",
+          "why": "흰 쌈무가 「보통」 식초 절임이라는 일반화는 출처가 없고, 뒤의 레몬무쌈 라벨 1건은 이를 뒷받침하지 못한다. 허용 방향으로 기우는 문장이라 독자가 질문을 생략할 여지가 있다.",
+          "fix": "「one white radish wrap we read lists only radish, water, sugar, vinegar and salt」로 사례 한 건임을 드러내고, 색과 무관하게 간장 여부를 묻도록 문장을 바꾼다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 88063,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 6425,
+        "output_tokens_details": {
+          "thinking_tokens": 4776
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 88063,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 6425,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 88063,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 88063
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 9/9.5"
+  }
+}

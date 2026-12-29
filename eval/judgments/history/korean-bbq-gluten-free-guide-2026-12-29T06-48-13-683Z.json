@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-bbq-gluten-free-guide",
+  "source_ref": "working-tree",
+  "content_sha256": "0d42709b1f8e061c99a7c20c543ee6ac68759780a4feeceeaa4ddaa407f15664",
+  "judged_at": "2026-12-29T06:49:35.733Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening bolded sentence answers \"is Korean BBQ gluten-free\" directly, then gives the actionable order sequence, all inside the first ~130 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 40 chars + the 20-char suffix = exactly 60, description is ~144 chars, keyword terms sit in the title, and there is no phrase overlap between the two.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings argue rather than label (\"A fresh grill plate helps, but it isn't proof\", \"Stop before the fried rice\"), so a skim of headings alone reproduces the article's position.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six distinct internal links, each placed where a reader would want the next step (tamari sourcing, phrases, Seoul list, dish-by-dish table).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers trace to specific body passages (Pulstory smoked pork belly, the three Sempio tubs, BIDMC/Coeliac UK guidance, the missing study) and each reads as self-contained.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete and dated on the desk-research side (labels read 29 December 2026, a self-corrected \"safely\" claim), but the article concedes it has no observed restaurant encounter on its core topic.",
+          "evidence_quote": "**There's no \"it worked for us\" story here.** We don't have a dated note of a particular BBQ restaurant changing a plate for us, so we won't tell you how that usually goes."
+        },
+        {
+          "id": "expertise",
+          "points": 1,
+          "max": 2,
+          "note": "Product names, label ingredients and page-level citations are exact, but most Korean menu terms appear in hangul with a gloss and no romanisation, so a reader who cannot read hangul cannot say or search them.",
+          "evidence_quote": "**Dressed green onion** 파절이 and **pickled onion** 양파절임. Soy sauce or chili paste"
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources are linked with publication dates (BIDMC October 2024 pp.16–17, Coeliac UK December 2019, Ottogi catalogue v3 p.25, news item November 2025), and the one undated page is labelled as such with a read date.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated limits section states what label-reading cannot establish, the missing grill-plate study is named explicitly, and there are no affiliate or commercial links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "major",
+          "quote": "We don't have a dated note of a particular BBQ restaurant changing a plate for us, so we won't tell you how that usually goes.",
+          "why": "Honest, but it leaves the highest-intent part of the query — what actually happens when you ask at a Korean BBQ table — with no first-hand observation, which is exactly where the Experience signal is weighed for a dining guide.",
+          "fix": "On the next BBQ visit, log one dated encounter (date, district, cut ordered, what staff said to the 불판 request, whether tongs were replaced) and add it as a short boxed note under the grill-plate section, keeping the caveat that it is a single instance."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "**Radish wraps** 쌈무. Can be pickled in vinegar or in a soy-sauce mix, so ask",
+          "why": "Hangul-only terms (쌈무, 파절이, 기름장, 계란찜, 공깃밥) are unsearchable and unpronounceable for the English-speaking reader this page targets, while settled nouns like ssamjang and gochujang are romanised — so the treatment is inconsistent within one article.",
+          "fix": "Add a parenthetical romanisation on first mention for the menu terms that lack one (ssammu 쌈무, pajeori 파절이, gireumjang 기름장, gyeranjjim 계란찜, gonggitbap 공깃밥), leaving the copy-and-show Korean sentences untouched."
+        },
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Plain pork or beef is the easy part. Where wheat gets into ssamjang, dressed onions, the grill plate and the fried rice, with the Korean to ask.",
+          "why": "The description never contains \"Korean BBQ\" or \"gluten-free\", so no part of the snippet will bold against the target query even though length and phrasing are otherwise clean.",
+          "fix": "Work one keyword term into the opening clause without creating overlap with the title, e.g. \"Plain pork or beef is the easy part of a gluten-free Korean BBQ.\" — still under 155 characters."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 29526,
+        "cache_read_input_tokens": 152045,
+        "output_tokens": 6336,
+        "output_tokens_details": {
+          "thinking_tokens": 2949
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 29526,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1683,
+            "cache_read_input_tokens": 88414,
+            "cache_creation_input_tokens": 4743,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 4743
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 주장이 제품 페이지·기관 PDF·자체 관찰 표시로 뒷받침되나, 출처 없는 보조 주장이 남아 있다(안전 판단을 뒤집는 쪽은 아님).",
+          "evidence_quote": "Don't be fooled by 밀쌀: the second syllable means rice, but the grain is wheat."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·수치·날짜가 내부적으로 일관된다(FAQ의 「샘표 쌈장 3종 중 2종 밀 표시」가 본문 세 항목과 정확히 일치하고, 페이지 번호·판본·열람일도 구체적이다).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "「라벨을 읽었지 식당 레시피를 읽은 게 아니다」, 「조사가 아니라 사례 선정」, 「밀 표시가 잔존 글루텐 양을 뜻하지 않는다」, 샘표 성분은 패키지 사진에서 판독 — 방법과 한계를 모두 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고(\"For celiac disease that still isn't a guarantee\"), 불판·집게·가위·같은 시설 생산까지 교차오염을 다루며, 가족은 NCGS임을 밝히고 셀리악 기준은 더 높다고 분리해 서술했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "2019년 Coeliac UK 문서는 「최신판 확인」을 붙였고, 무날짜 GIG 페이지는 열람일을 적었으며, 제품 페이지는 날짜가 없고 레시피가 바뀐다는 경고까지 달았다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "한국 의무 알레르기 표시가 밀만 포함하고 보리·호밀은 빠진다는 핵심 사실을 정확히 썼고(별표2 직결 링크), 메뉴명·표시 용어(소맥분·밀쌀·밀분해추출물·함유)와 요청 문구가 모두 자연스럽고 정확하다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "모든 제품 라벨을 직접 링크하고 PDF 쪽수를 적었으며, 성분줄과 알레르기줄을 나눠 보는 법·매장에서 물을 한국어 문구·「눈앞의 포장이 우리보다 우선」이라는 지침까지 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Don't be fooled by 밀쌀: the second syllable means rice, but the grain is wheat.",
+          "why": "언어·원료에 관한 사실 주장인데 출처도 없고 「우리가 읽은 것」이라는 표시도 없다. 결론 자체는 맞지만(밀쌀 = 도정한 밀), 독자가 확인할 경로가 없다.",
+          "fix": "표준국어대사전·식품공전 표기 또는 해당 라벨 사진 근거를 한 줄 달거나, 「우리가 라벨에서 읽은 것」으로 명시한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "because Korean soy sauce and chili paste [usually contain it](/blog/hidden-gluten-korean-food)",
+          "why": "글 전체를 떠받치는 중심 전제인데 근거가 자사 다른 글로만 연결된다. 그 글이 1차 출처를 들고 있더라도 이 페이지만 읽는 독자에게는 자기참조다.",
+          "fix": "같은 문장에 제조사 라벨 1~2건(예: 이미 인용한 샘표 갈비양념) 또는 1차 출처를 직접 건다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 24783,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 5425,
+        "output_tokens_details": {
+          "thinking_tokens": 3889
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 24783,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 5425,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 24783,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 24783
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 9/9.5"
+  }
+}
