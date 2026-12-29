@@ -1,0 +1,253 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-butter-tteok",
+  "source_ref": "working-tree",
+  "content_sha256": "f52d47812c18bfc075ac110905a0d4822e423b5f9a3ede92a531abbc6c936df4",
+  "judged_at": "2026-12-29T07:51:18.737Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening bolded sentence answers the keyword intent directly, then the legend and 12-row table deliver the per-kind verdict well inside the first 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "Keyword present and description is 148 chars with no duplicated phrasing, but the rendered title runs 62 characters once the site suffix is appended.",
+          "evidence_quote": "Is Tteok Gluten-Free? 12 Korean Rice Cakes"
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than label sections — a skimmer learns where wheat hides in each group from the headings alone.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Five internal links (hidden gluten, label guide, place page, pillar guide, dishes table) each placed where the reader would want the next step.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers are established in the body — the 밀떡/쌀떡 split, gochujang and fish cake, the shared-bakery caution, and both celiac-organisation ingredient lists — and each stands alone as a rich result.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "Dated label reading, a receipt figure, six dated shop visits, a withdrawn product claim and a self-correction all signal genuine first-hand work.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Maker names, Korean terms in hangul with romanised headwords, and checkable figures (99% rice, 0.9% soy sauce, 5% glutinous rice flour, catalogue page number).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources — encyclopedia entries, the enforcement-rule annex, Coeliac NZ and NCA PDFs, the government liquor portal — are linked with publication or revision dates plus access dates.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated limits section states what label-reading cannot establish, the symptom-based evidence is explicitly disclaimed, and no commercial or affiliate link appears.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Is Tteok Gluten-Free? 12 Korean Rice Cakes",
+          "why": "At 42 characters plus the ' | Gluten-Free Korea' suffix layout.js appends, the rendered title is 62 characters and will be truncated in the SERP, cutting part of the brand.",
+          "fix": "Trim to about 40 rendered characters before the suffix, e.g. 'Is Tteok Gluten-Free? 12 Rice Cakes' (35 chars → 55 rendered)."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "A shop's version is a separate question, because recipes vary and every cafe we've bought it from also baked wheat pastries.",
+          "why": "The claim is supported in the body, but the FAQ gives no count or period for 'every cafe', so as a standalone rich result it reads as broader than the sample actually behind it.",
+          "fix": "Mirror the body's precision in the answer — name how many cafes and over what period, or say 'every cafe we tried' with the same hedge used in the kitchen bullet."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "제가 밀가루 알러지가 있어요. 밀가루뿐 아니라 밀도 안 돼요.",
+          "why": "The show-the-shop lines are hangul plus English gloss only; a reader who cannot read hangul on a phone screen has no way to confirm they are showing the right line.",
+          "fix": "If the no-romanisation house rule holds, add a one-line note that the phrase is meant to be shown rather than spoken, so readers know the hangul is the deliverable."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 26811,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4426,
+        "output_tokens_details": {
+          "thinking_tokens": 3048
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26811,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4426,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 26811,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26811
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 4,
+          "max": 4,
+          "note": "모든 제품 주장에 라벨 링크와 한국어 제품명이 붙고, 카페 주방·영수증·방문 횟수처럼 출처가 없는 것은 전부 저자 관찰로 명시되어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·퍼센트(99% 쌀, 0.9% 간장, 찹쌀가루 5%)·가격·방문 기간·갱신 이력이 서로 모순 없이 맞물리고, 모두 링크로 검증 가능한 형태다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "열람일과 '원재료명 + 알레르기 표시줄을 읽었다'는 방법을 밝히고, 그 방법이 시장 매대·점유율·미량 혼입을 말해주지 못한다는 한계를 별도 절로 적었다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고(‘None of them clears a particular shop or packet’), 교차오염을 공유시설·공유주방·제분 이력까지 다루며, 비셀리악 민감증 경험을 셀리악 근거로 쓰지 않는다고 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "2차 출처마다 발행·개정 연월과 열람일(29 December 2026)을 붙였고, 제품 페이지에 날짜가 없어 재배합 위험이 있다는 점을 '손에 든 라벨이 우선'으로 경고했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "의무 알레르기 표시가 밀만 포함하고 보리·호밀은 빠진다는 하중 사실을 시행규칙 별표 2 근거로 정확히 적었고, 떡 분류·용어·제시 문장도 맞다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "한글 성분어 목록, 함유 표시줄 읽는 법, 매대에서 보여줄 문장, 모든 라벨 원문 링크까지 독자가 스스로 확인할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "The sauce is normally built on gochujang, which usually contains wheat",
+          "why": "'normally/usually'라는 빈도 주장이 고추장 1건·어묵 1건의 제품 링크에만 기대고 있다. 방향은 안전 쪽이라 셀리악 독자가 글루텐을 먹을 위험은 없지만, 같은 글이 떡 종류에 대해서는 'a few makers, not a survey'라고 스스로 제한을 건 것과 비교하면 근거 강도가 고르지 않다.",
+          "fix": "'usually contains wheat' 를 '밀을 넣은 제품이 흔하다 — 우리가 읽은 라벨 중 ○건이 그랬다' 식으로 읽은 범위를 밝히거나, hidden-gluten 가이드에서 세어 본 숫자를 그대로 인용한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 26811,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 9998,
+        "output_tokens_details": {
+          "thinking_tokens": 7813
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26811,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 9998,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 26811,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26811
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-butter-tteok",
+  "source_ref": "working-tree",
+  "content_sha256": "1c05173dd4197032b871fae787b699f6c3d97fb62e7963cd6eddb3c3775a8b23",
+  "judged_at": "2026-12-29T07:42:08.191Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "첫 문장(볼드)이 키워드 'is tteok gluten free'의 의도를 즉시 해소하고, 200단어 안에서 판정 범례와 12종 표까지 제시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "description(150자)과 키워드 포함은 충족하나, 렌더 시 붙는 ' | Gluten-Free Korea'(20자)를 더하면 제목이 62자로 60자를 넘는다.",
+          "evidence_quote": "Is Tteok Gluten-Free? 12 Korean Rice Cakes"
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "각 heading이 라벨이 아니라 결론을 서술해(예: 'Jeungpyeon: wheat declared, but not explained') 제목만 훑어도 논지가 전달된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "hidden-gluten, reading-korean-food-labels, celiac-travel-korea-guide, is-korean-food-gluten-free, /place/monil2-house 등 5개가 모두 독자가 다음에 궁금해할 지점에 놓여 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "4개 Q/A 모두 본문에 대응 근거가 있고(밀떡·고추장·어묵·카페 주방·GIG 출처), 각각 리치 결과로 단독 노출돼도 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "영수증 금액(6,000원/3개 + 연유 500원), Monil2 House 6회 방문(2025-06~2026-10), 라벨 판독일(2026-12-29), 그리고 자기 오류 정정까지 관찰 사실이 구체적이다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "한글 표기+로마자(가래떡/garaetteok, 소맥전분 등)와 확인 가능한 수치(쌀 99%, 소금 1%, 간장 0.9%, 찹쌀가루 5%)가 제품 링크와 함께 제시된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "한국민족문화대백과(2023-05 개정), GIG(2021-02 갱신·2026-08 열람), 오뚜기 카탈로그 v3 p.5, 시행규칙 별표 2(2026-01-01 시행) 등 1차 출처에 날짜가 붙어 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "'What this is based on, and what it can't tell you' 절에서 방법의 한계를 명시하고, 가족의 비셀리악 민감성과 '괜찮았다는 근거가 아니다'까지 밝히며 제휴 링크는 없다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Is Tteok Gluten-Free? 12 Korean Rice Cakes",
+          "why": "본문 제목 42자에 layout.js가 렌더 시 덧붙이는 ' | Gluten-Free Korea' 20자를 더하면 62자가 되어 SERP에서 잘린다. 잘리는 부분이 사이트 브랜드명이라 피해는 작지만 기준 초과는 맞다.",
+          "fix": "'Is Tteok Gluten-Free? 12 Rice Cakes'처럼 2~5자 줄여 접미사 포함 60자 이내로 맞춘다('Korean'은 접미사의 Korea와도 중복된다)."
+        },
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "The base recipe is: glutinous rice flour, tapioca starch, butter and condensed milk contain no gluten.",
+          "why": "본문 주장('The recipe is. The shop is the question.')과는 일치하지만 문장 자체가 'The base recipe is:' + 'contain no gluten'으로 이어져 비문에 가깝다. 리치 결과로 단독 노출될 때 가독성이 떨어진다.",
+          "fix": "'The base recipe has no gluten ingredient: glutinous rice flour, tapioca starch, butter and condensed milk.' 처럼 한 문장으로 정리한다."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "names wheat nuruk, a fermentation starter, as one of its main ingredients",
+          "why": "다른 출처에는 모두 발행·갱신·열람일이 붙어 있는데 정부 운영 전통주 포털 링크만 날짜가 없다. 2점을 깎을 정도는 아니나 일관성이 빠진 지점이다.",
+          "fix": "다른 링크와 같이 '(read 29 December 2026)' 형태의 열람일을 괄호로 덧붙인다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 26373,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4713,
+        "output_tokens_details": {
+          "thinking_tokens": 2868
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26373,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4713,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 26373,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26373
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장에 제품 페이지·백과·법령·GIG 링크가 붙거나 「we read」·「we've bought」로 자기 관찰임이 명시돼 있으나, 버터떡 기본 배합의 근거가 되는 '공개된 한국 레시피'는 한 건도 인용되지 않았다.",
+          "evidence_quote": "Published Korean recipes vary and add egg, sugar or milk, but the base they share is glutinous rice flour (찹쌀가루), tapioca starch (타피오카 전분), butter and condensed milk."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·한글 표기·URL·판본(카탈로그 ver.3 p.5)·열람일(2026-12-29)·갱신 이력이 서로 어긋나지 않고, 가격·방문 횟수·법령 시행일도 내적으로 일관된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "「About the label links below」와 「What this is based on, and what it can't tell you」에서 무엇을 어떻게 읽었는지와 그것이 증명하지 못하는 것(시장 점유·눈앞의 트레이·미량 혼입)을 명시했고, 라벨 열람을 성분 분석으로 과장하지 않았다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 단정이 없고(「None of them clears a particular shop or packet.」), 교차오염을 설비·주방·제분 세 단계로 나눠 다루며, 비셀리악 민감증이 자기 가정의 기준임을 밝히고 셀리악에는 더 엄격한 기준을 요구한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "모든 제품 페이지 열람일이 발행일과 같고, GIG(2021-02 갱신·2026-08 열람)·백과(2023-05 개정)·법령 시행일을 각각 밝히며 제품 페이지에 날짜가 없다는 한계까지 드러냈다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "밀떡/쌀떡·소맥분·맥아·엿기름·탁주·카스테라가루·박력분·같은 제조시설 등 용어가 정확하고, 핵심 사실인 「시행규칙 별표 2 는 밀만 의무·보리·호밀은 제외」를 바르게 서술했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "직접 열 수 있는 제품 URL, 원재료명·함유 두 줄을 읽는 법과 찾을 한글 낱말 목록, 매장용 문장, 「The label in your hand beats ours.」까지 독자가 스스로 확인할 경로를 준다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Published Korean recipes vary and add egg, sugar or milk, but the base they share is glutinous rice flour (찹쌀가루), tapioca starch (타피오카 전분), butter and condensed milk.",
+          "why": "버터떡 섹션의 전제인 '공통 기본 배합'이 어떤 레시피를 몇 건 보고 내린 결론인지 독자가 추적할 수 없다. 레시피와 매장을 분리해 두어 안전 판단을 직접 좀우하진 않지만, 다른 주장에는 모두 링크가 붙은 글에서 이 대목만 출처가 없다.",
+          "fix": "참고한 한국어 레시피 2~3건을 링크하거나, 「우리가 읽은 레시피 N건에서는」처럼 범위를 자기 관찰로 명시할 것."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "제가 밀가루 알러지가 있어요. 밀가루뿐 아니라 밀도 안 돼요.",
+          "why": "본문은 셀리악 독자에게 「Name barley and rye」라고 지시하면서, 정작 매장에서 보여줄 대표 문구에는 보리·호밀이 없고 '밀가루 알러지'로만 틀이 잡혀 있다. 표의 오메기떡 행에만 보리가 들어간 문장이 있어 지시와 제공된 도구가 어긋난다. 다만 셀리악 위험을 축소하진 않아 점수 차감 사유로는 보지 않았다.",
+          "fix": "같은 인용 블록에 보리·호밀·맥아를 포함한 문장(예: 「밀·보리·호밀 모두 안 됩니다」)을 한 줄 더 넣어 셀리악 독자가 그대로 쓸 수 있게 할 것."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 36122,
+        "cache_read_input_tokens": 153553,
+        "output_tokens": 11476,
+        "output_tokens_details": {
+          "thinking_tokens": 4811
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 36122,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4805,
+            "cache_read_input_tokens": 89963,
+            "cache_creation_input_tokens": 9749,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 9749
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

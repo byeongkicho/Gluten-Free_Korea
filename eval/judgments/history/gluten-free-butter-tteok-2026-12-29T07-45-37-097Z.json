@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "slug": "gluten-free-butter-tteok",
+  "source_ref": "working-tree",
+  "content_sha256": "f294fd386a2afcbfcce1ddc738b4fd5efa794c643cb45f14250e70f6041c9a99",
+  "judged_at": "2026-12-29T07:47:40.161Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "첫 문장이 굵은 글씨로 'Some tteok is gluten-free, but you can't tell which by the name.'라고 답하고, 200단어 안에 판정 기준 3단계와 12종 표가 시작된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 1,
+          "max": 2,
+          "note": "키워드가 제목에 있고 설명은 148자로 중복 표현도 없으나, 렌더 접미사 포함 제목이 62자로 상한을 넘는다.",
+          "evidence_quote": "Is Tteok Gluten-Free? 12 Korean Rice Cakes"
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "제목만 훑어도 '밀이 어디로 들어오는가'라는 논지가 그대로 따라온다(증편: 밀 표시는 있는데 설명이 없다 / 코팅: 아무도 말 안 하는 카스테라 가루).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "/blog/hidden-gluten-korean-food, /blog/reading-korean-food-labels, /place/monil2-house 등이 모두 독자가 그 지점에서 실제로 필요한 자리에 놓여 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "FAQ 4개 모두 본문에 대응 근거가 있고(밀떡·포장 인절미 라벨·버터떡 주방 주의·GIG 인용), 리치 결과로 단독 노출돼도 오해 없이 성립한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 3,
+          "max": 3,
+          "note": "영수증 금액(6,000원/3개 + 연유 500원), 6회 방문 기간(2025년 6월~2026년 10월), 직접 만들어 본 과정, 그리고 과거 조언이 틀렸음을 밝힌 정정까지 관찰된 사실이 구체적이다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "제조사·상품명(풀무원 우리쌀 떡국떡, 청년떡집 콩고물 인절미, 오뚜기 카탈로그 ver.3 p.5)과 쌀 99%·간장 0.9%·찹쌀가루 5% 같은 수치, 소맥전분·함유 등 한국어 용어가 독자가 직접 확인 가능한 수준으로 적혀 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "1차 출처(한국민족문화대백과·법제처 시행규칙 별표 2·GIG·전통주 포털·제조사 상품 페이지)가 모두 개정일 또는 열람일과 함께 링크돼 있다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "'What this is based on, and what it can't tell you' 절이 방법의 한계(시장 좌판 미조사·표본이 시장 점유율이 아님·무표시가 미량 부재의 증거가 아님)를 명시하고, 쿠팡 언급은 제휴 링크가 아니며 비셀리악 가정이라는 입장까지 밝힌다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "title_meta",
+          "severity": "minor",
+          "quote": "Is Tteok Gluten-Free? 12 Korean Rice Cakes",
+          "why": "layout.js가 렌더 시 ' | Gluten-Free Korea'(20자)를 붙이므로 최종 제목은 62자로 60자 상한을 2자 초과한다. SERP에서 끝부분(사이트명 또는 'Cakes')이 잘릴 수 있다.",
+          "fix": "'12 Korean Rice Cakes'를 'Tteok by Type' 또는 '12 Rice Cakes'로 줄여 본문 제목을 40자 이하로 맞춘다(예: 'Is Tteok Gluten-Free? 12 Rice Cakes' = 34자 + 20 = 54자)."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "Every cafe we've bought butter tteok from was also baking wheat pastries, with the same counters and trays.",
+          "why": "다른 일화는 날짜·금액·방문 횟수가 구체적인데, 교차오염 근거가 되는 이 관찰만 상호·동네·시기가 없어 독자가 범위를 가늠할 수 없다(채점에는 영향 없음).",
+          "fix": "카페 수와 대략적 기간만이라도 명시한다(예: '서울에서 사 본 네 곳 모두, 2025–2026'). 기억에 없으면 '우리가 사 본 모든 곳'을 '우리가 사 본 곳마다'처럼 표본 크기를 주장하지 않는 문장으로 바꾼다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 26587,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4814,
+        "output_tokens_details": {
+          "thinking_tokens": 2930
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26587,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4814,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 26587,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26587
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "Nearly every claim is tied to a label the authors read or marked as their own observation, but the frequency claims about gochujang and fish cake rest only on an internal self-link.",
+          "evidence_quote": "the sauce is normally built on gochujang, which usually contains wheat, and the fish cake is often made with wheat flour or wheat starch ([more on both](/blog/hidden-gluten-korean-food))"
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "Product names, Korean label wording, prices, page/version references and the layered update dates are specific, checkable and internally consistent (12 kinds in the table matches the title).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "The piece states exactly what it did (opened and read maker product pages on a named date, ingredient line plus allergen line where present) and devotes a closing section to what that cannot establish.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "No absolute guarantees, buckets are labelled 'easier to check' rather than safe, cross-contamination is raised at the mill, facility, kitchen and coating level, and celiac readers are explicitly held to a stricter standard than the household's non-celiac sensitivity.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "Read-dates are given for every web source, encyclopedia revision months and the regulation's in-force date are stated, and reformulation staleness is flagged outright.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms, the 원재료명/함유 two-line check and the load-bearing labelling fact are correct: wheat is covered and barley and rye are not.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "The reader gets the exact Korean ingredient words to look for, direct links to every label cited, and copyable lines to show a shop.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "the sauce is normally built on gochujang, which usually contains wheat, and the fish cake is often made with wheat flour or wheat starch ([more on both](/blog/hidden-gluten-korean-food))",
+          "why": "These are frequency claims ('normally', 'usually', 'often') supported only by a link to the site's own article; the one packaged example cited in this piece puts the wheat starch in the sausage, not the fish cake, so the claim is not established here. It points readers toward caution rather than toward gluten, so it is not blocking.",
+          "fix": "Add one primary label or maker ingredient line for a mainstream gochujang and one for a fish cake, as was done for every tteok product, or soften to 'the gochujang and fish cake we have read labels for contained wheat'."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 26587,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 8842,
+        "output_tokens_details": {
+          "thinking_tokens": 7610
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 26587,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 8842,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 26587,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 26587
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}
