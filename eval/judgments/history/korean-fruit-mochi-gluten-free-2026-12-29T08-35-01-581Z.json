@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-fruit-mochi-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "6bebe59ec881be792e1c5dd6ef1f457b2468593c711e7e43e738631294631f56",
+  "judged_at": "2026-12-29T08:36:58.958Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening sentence answers the keyword's intent directly and the bullets plus decision table resolve it well within 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title with the appended site name is ~52 chars, description is ~150 chars, keyword present, and no phrasing is duplicated between them.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings state conclusions rather than labels ('Dunkin: looks like mochi, declares wheat', 'Yoajung: the allergen table leaves them out'), so skimming them conveys the full argument.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Seven internal links (phrases guide, tteok guide, Monil2 House, Seoul bakery guide, label-reading, convenience snacks, pillar guide), each placed where a reader would want the next step.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 1,
+          "max": 2,
+          "note": "Three of four FAQ answers are fully supported and stand alone, but the Hanjungsun answer adds a 'Greek yogurt' menu detail the body never establishes.",
+          "evidence_quote": "Hanjungsun's menu describes most of its fruit chapssaltteok as fruit with bean paste or Greek yogurt"
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete but thin first-hand signal: six visits to one unrelated bakery and a stated household context, but no observed visit to any fruit mochi shop.",
+          "evidence_quote": "This isn't a tasting report, and we haven't confirmed any of these kitchens."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean product names with romanisation and checkable figures throughout (301 rows, 54 doughnut items, seven flavors, 99% fig / 1% 소맥분, 50-outlet threshold).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources (Dunkin's own allergen table, maker product pages, 시행규칙 별표 2, easylaw guide, Coeliac New Zealand PDF) are linked with publication or read dates.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "States plainly what the method cannot establish, flags a missing allergen chart as a gap not an all-clear, names two brands it could not resolve, and carries no commercial links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "Hanjungsun's menu describes most of its fruit chapssaltteok as fruit with bean paste or Greek yogurt",
+          "why": "The body's Hanjungsun section lists only red bean paste and white bean paste fillings; Greek yogurt never appears there, so this FAQ answer (eligible for rich-result markup) asserts a menu detail the visible content does not establish.",
+          "fix": "Either add the Greek yogurt items to the Hanjungsun paragraph on the menu page, or drop 'or Greek yogurt' from the FAQ answer so the Q/A matches the body exactly."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "This isn't a tasting report, and we haven't confirmed any of these kitchens.",
+          "why": "All first-hand signal is desk research plus one tangential bakery visit; no fruit mochi shop was visited or asked in person, so the piece lacks observed facts about its actual subject.",
+          "fix": "Add one counter-level observation from a real visit (shop, district, month, the exact answer the staff gave, and what was unclear) even if the answer was inconclusive."
+        },
+        {
+          "criterion": "expertise",
+          "severity": "minor",
+          "quote": "We haven't seen the label of the kataifi Hanjungsun uses.",
+          "why": "Not a scoring deduction, but the kataifi inference rests on two non-Korean brands (US and Canada), which a reader checking the claim in Korea cannot verify locally.",
+          "fix": "Add at least one Korea-distributed kataifi product's ingredient list, or state explicitly that no Korean-market kataifi label was found."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23950,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4859,
+        "output_tokens_details": {
+          "thinking_tokens": 3314
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23950,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4859,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 23950,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 23950
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 4,
+          "max": 4,
+          "note": "모든 안전 관련 주장(던킨 알레르기 표, 카다이프 밀 함유, 시행규칙 별표2, 제품 원재료)에 직접 링크가 붙어 있고, 저자 관찰분은 「We went through all 301 rows」·「we asked in the shop」처럼 1인칭으로 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "제품명·수치(301행·54개·7종·8개 매장)는 모두 대조 가능하나, Newsis 기사 날짜가 본문 표기와 URL 내 날짜가 어긋난다.",
+          "evidence_quote": "[Newsis](https://www.newsis.com/view/NISX20261021_0003835124) (22 October) describes it as chapssaltteok filled with cream and fruit"
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "읽은 범위(메뉴·라벨·알레르기 표·보도)와 못 하는 것(주방 미확인·표본 아님·사이트 「텍스트」에서만 확인)을 모두 밝혀, 라벨 읽기를 성분 분석으로 부풀리지 않았다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "「We haven't cleared any fruit mochi shop for celiac disease」로 단정 회피, 공용 작업대·밀 취급 시설·제분 교차오염을 모두 다루고, 자가 기준이 비셀리악 민감성임을 밝히며 셀리악에는 더 엄격한 기준이 필요하다고 명시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "열람일(29 December 2026)·법 시행일(1 January 2026)·보도일이 모두 적혀 있고, 레시피 변경 가능성을 「The label or the answer in front of you beats ours」로 경고했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "핵심 사실인 「별표 2는 밀만 명시하고 보리·호밀은 의무 아님」을 정확히 서술했고, 카다이프·소맥분·엿기름 등 용어와 질문 문장도 자연스럽다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "알레르기 표·법령 원문 직링크, 매대에서 쓸 한국어 문장, 「원재료명과 알레르기 표시 두 줄을 다 읽으라」는 구체적 검증 절차를 제공한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "[Newsis](https://www.newsis.com/view/NISX20261021_0003835124) (22 October) describes it as chapssaltteok filled with cream and fruit",
+          "why": "본문은 보도일을 10월 22일로 적었으나 링크된 Newsis 기사 ID(NISX20261021)는 10월 21일을 가리킨다. 안전 판단에는 영향이 없지만, 날짜가 대조 가능한 형태로 서로 어긋나 있어 세부 검증 가능성을 떨어뜨린다.",
+          "fix": "기사 상단의 실제 게재 일시를 다시 확인해 「(21 October)」로 고치거나, 수정 게재라면 「21 October, updated 22 October」처럼 둘 다 남길 것."
+        },
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "minor",
+          "quote": "**제가 밀가루 알러지가 있어요. 밀가루뿐 아니라 밀도 안 돼요.**",
+          "why": "점원이 「알러지」를 미량은 괜찮은 문제로 받아들일 여지가 있다. 뒤의 공용 작업대 질문이 이를 보완하므로 감점하지 않았으나, 여는 문장만 보고 돌아서는 독자에게는 교차오염 수준의 기준이 전달되지 않는다.",
+          "fix": "셀리악 독자용으로 「저는 셀리악(자가면역질환)이라 아주 적은 양도 안 됩니다」 취지의 한 줄을 선택지로 함께 제시할 것."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23950,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 7965,
+        "output_tokens_details": {
+          "thinking_tokens": 6339
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23950,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7965,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 23950,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 23950
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 9/9.5"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "slug": "korean-fruit-mochi-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "3d72b43f939649b1481b4fbb3356e49efcd022854dba499cfe36fc20bb5e1665",
+  "judged_at": "2026-12-29T08:42:42.794Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening sentence answers the keyword question directly and the first three bullets immediately explain the exceptions, well inside 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 32 chars (52 with the appended ' | Gluten-Free Korea'), description is 152 chars, the keyword sits in the title, and the two share no repeated phrasing.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than labelling it — a skim of 'Dunkin: looks like mochi, declares wheat', 'Yoajung: the allergen table leaves them out', 'Why a chain has an allergen table and a small shop may not' and 'What this is based on, and what it can't tell you' reproduces the whole case.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Seven internal links (phrases guide, tteok guide, Monil2 House place page, Seoul bakery guide, label-reading guide, convenience-store snacks, pillar guide), each placed where a reader would actually want the next step.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four frontmatter FAQ answers are directly supported by body passages (seven Dunkin flavors all declaring wheat, kataifi in both Dubai-style Hanjungsun items, no allergen info found on Hanjungsun's site on 29 Dec 2026) and each reads as a complete standalone answer.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete but thin on the actual topic: dates, counts and a six-visit record exist, but every fruit mochi claim comes from reading pages rather than from being in a shop.",
+          "evidence_quote": "It isn't a fruit mochi shop, and what we were told is the shop's word, not a certificate."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean terms are given with romanisation and brand identification (과일 찹쌀떡/fruit chapssaltteok, 한정선/Hanjungsun, 노티드/Knotted, 요아정/Yoajung, 소맥분, 시행규칙 별표 2) and figures are checkable (301 rows, 54 doughnut/munchkin items, 99% fig and 1% wheat flour, 50-outlet threshold).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary and secondary sources are linked with publication or access dates throughout (ftoday 10 Dec 2026, Segye Ilbo 12 Oct 2026, Newsis 20 Oct 2026, KorMedi 9 Mar 2026, Financial News 8 Mar 2026, Coeliac NZ June 2019, 시행규칙 별표 2 in force 1 Jan 2026), plus a blanket access date for the menu pages.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated section states what the method cannot establish, celiac limits are repeated at each decision point, the household's own condition is disclosed as non-celiac, and there are no affiliate or commercial links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "**We read menus, labels, allergen tables and news reports.** This isn't a tasting report, and we haven't confirmed any of these kitchens.",
+          "why": "The piece is honest that it is desk research, but that means the first-hand signal on the actual subject (fruit mochi shops) is absent. The only in-person encounter described — Monil2 House, six visits, June 2025 to October 2026 — is explicitly not a fruit mochi shop, so a reader gets no observed detail about ordering, asking or being refused at a 찹쌀떡 counter.",
+          "fix": "Add one dated, located observation from an actual fruit mochi purchase or counter conversation — e.g. which branch was visited, what month, what the staff said about the dusting powder or the kataifi workbench, and what went wrong (a staffer who couldn't answer, a frozen GS25 packet whose label you photographed). Even one such paragraph would turn the research into experience."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 24271,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4575,
+        "output_tokens_details": {
+          "thinking_tokens": 3036
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 24271,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4575,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 24271,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 24271
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 20,
+      "max_points": 20,
+      "score": 10,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 4,
+          "max": 4,
+          "note": "Every load-bearing claim is either linked to a named source (allergen tables, menu pages, news reports, the 시행규칙 별표 2 text) or explicitly marked as the authors' own reading or household experience.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "Product names, counts (301 rows, 54 items, seven flavors, eight shops) and dates are specific, linked, and internally consistent between the FAQ and the body.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "The piece states exactly how it knows (pages opened 29 December 2026, tables read row by row), labels the name-based count as a name match rather than ingredient analysis, and names what it cannot establish.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "No absolute guarantees, shared-counter cross-contamination asked about directly, and celiac risk is explicitly held to a stricter standard than the authors' own non-celiac gluten sensitivity.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "Read dates are given for every live page, the 100→50 franchise threshold change is dated and flagged as something older pages get wrong, and recipe drift is stated as a limit.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "Korean product names, 소맥분/원재료명/알레르기 표시 usage and the category descriptions are correct, and the load-bearing labelling fact (wheat mandatory, barley and rye not) is stated accurately.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "The reader gets direct links to the allergen tables and the statute, copyable counter questions, and a worked example of why both the ingredient line and the allergen line must be read.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "celiac_safety_framing",
+          "severity": "major",
+          "quote": "떡 반죽이나 겉에 묻힌 가루에 밀가루 들어가나요?",
+          "why": "The dough question asks only about 밀가루. Korean 강력쌀가루 (strong rice flour) is rice flour with added vital wheat gluten, so a shop can answer \"no wheat flour\" truthfully while the tteok still contains gluten. A celiac reader taking that \"no\" at face value could eat gluten; the article's other hedges reduce but do not close this gap.",
+          "fix": "Add one more line to the table and to the counter script, e.g. 「글루텐을 따로 넣은 쌀가루(강력쌀가루) 쓰세요?」 / \"Do you use rice flour with added gluten?\", and note in the dough row that some Korean rice flours are sold with wheat gluten added."
+        },
+        {
+          "criterion": "source_recency",
+          "severity": "minor",
+          "quote": "(June 2019) names glutinous rice as gluten-free",
+          "why": "The only source for the central botanical claim is seven and a half years old and its age is not flagged. The claim itself does not go stale, but the site's own rule is to state elapsed time, and a reader checking the PDF may find a superseded version.",
+          "fix": "Add \"(June 2019, the current version at the time of reading)\" or pair it with a current coeliac-society list so the reader sees the age is deliberate rather than overlooked."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 32701,
+        "cache_read_input_tokens": 151451,
+        "output_tokens": 9565,
+        "output_tokens_details": {
+          "thinking_tokens": 6301
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 32701,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1468,
+            "cache_read_input_tokens": 87861,
+            "cache_creation_input_tokens": 8430,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 8430
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": true,
+    "reason": null
+  }
+}

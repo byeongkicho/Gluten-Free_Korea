@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-fruit-mochi-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "17f17673e8dc3b85f3612961103f948b5158efcd2c45c8b1d822ce3885805603",
+  "judged_at": "2026-12-29T08:40:06.766Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The opening bolded sentence answers the keyword question directly and the three bullets plus the 'ask vs skip' table deliver the actionable answer well inside the first 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title with the appended suffix is ~53 chars, description ~150 chars, keyword present in the title, and the two share no duplicated phrasing.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the argument rather than labelling it ('Yoajung: the allergen table leaves them out', 'Why a chain has an allergen table and a small shop may not'), so a skim reconstructs the whole case.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Seven internal links, each placed where the reader would want it (phrases guide after the counter-script, tteok guide after the glutinous-rice explainer, place page for the one shop they did ask).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 2,
+          "max": 2,
+          "note": "All four FAQ answers are traceable to body passages (Dunkin's seven wheat-declaring flavors, Hanjungsun's two kataifi items, the absent allergen text) and each stands alone as a rich result.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete but thin on the actual subject: the dated, quantified work is desk research (301 rows, 54 products) and the only visit anecdote is a bakery that isn't a fruit mochi shop.",
+          "evidence_quote": "This isn't a tasting report, and we haven't confirmed any of these kitchens."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean names with romanisation throughout (과일 찹쌀떡/fruit chapssaltteok, 요아정/Yoajung, 소맥분), named products, and checkable figures like '99% fig and 1% wheat flour' and the 50-outlet franchise threshold.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary and near-primary sources are linked with dates — the 시행규칙 별표 2 in force 1 January 2026, Coeliac New Zealand (June 2019), KorMedi (9 March 2026), plus a blanket 'read 29 December 2026' access date.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated limits section plus an early disclaimer state what the method cannot establish, the household's own sensitivity is disclosed, and there are no commercial or affiliate links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "This isn't a tasting report, and we haven't confirmed any of these kitchens.",
+          "why": "For a query about a specific dessert category, the piece carries no first-hand encounter with any fruit mochi shop — no counter visit, no answer received, no packet actually read in hand. The first-hand signal that exists (six visits to Monil2 House) belongs to a bakery the article itself says is not a fruit mochi shop, so the experience dimension reads as research rather than lived checking.",
+          "fix": "Add one dated, located micro-anecdote from an actual chapssaltteok purchase or counter exchange — e.g. which branch, which month, what the staff said or failed to say, or a packet whose ingredient line contradicted its allergen line when read in the store."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "[Newsis](https://www.newsis.com/view/NISX20261021_0003835124) (22 October)",
+          "why": "The cited article ID encodes 21 October while the parenthetical date says 22 October, and the launch is separately dated 20 October. A reader checking the source hits a mismatch, which weakens an otherwise carefully dated sourcing pattern.",
+          "fix": "Verify the Newsis publication date against the page itself and align the parenthetical with it, or state both the launch date and the report date explicitly so the one-day gap is clearly intentional."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 24210,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 3902,
+        "output_tokens_details": {
+          "thinking_tokens": 2436
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 24210,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 3902,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 24210,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 24210
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 4,
+          "max": 4,
+          "note": "모든 사실 주장이 1차 링크(알레르기표, 메뉴, 제품 상세, 보도, 법령)로 뒷받침되거나 저자 관찰로 명시된다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "no_fabrication",
+          "points": 2,
+          "max": 3,
+          "note": "제품명·수치는 일관되나 Newsis 인용의 표기 날짜가 해당 URL의 날짜와 하루 어긋나는 경미한 불일치가 있다.",
+          "evidence_quote": "[Newsis](https://www.newsis.com/view/NISX20261021_0003835124) (22 October)"
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "읽은 자료의 종류와 열람일을 밝히고, 이름 대조를 성분 분석으로 포장하지 않으며 주방 미확인·표본 한계까지 명시한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "어떤 매장도 셀리악용으로 승인하지 않았음을 반복 고지하고, 교차오염 질문과 셀리악/비셀리악 민감증 구분을 명확히 한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "열람일(29 December 2026)과 보도·법령 시행일이 붙어 있고 레시피 변경 가능성도 경고한다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 1,
+          "max": 2,
+          "note": "의무표시가 밀만 포함한다는 핵심 사실은 정확하지만 프랜차이즈 의무표시 점포 수 기준(50개)이 통상 인용되는 100개 기준과 달라 재확인이 필요하다.",
+          "evidence_quote": "when the seller belongs to a franchise with [50 or more outlets](https://www.easylaw.go.kr/CSA/template/hwp/csm/1113/2-2-1-6/parsed/content.view.html)"
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "알레르기표·제품 상세·법령 원문 링크와 매장에서 쓸 한국어 문장을 함께 줘 독자가 스스로 확인할 수 있다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "korean_accuracy",
+          "severity": "major",
+          "quote": "Korea requires allergen labeling for bakery items, ice cream, burgers and pizza when the seller belongs to a franchise with [50 or more outlets]",
+          "why": "조리식품 알레르기 유발물질 의무표시의 가맹점 수 기준은 통상 100개 이상으로 인용된다. 숫자가 틀리면 독자가 중간 규모 체인에 표시 의무가 있다고 오판해, 표가 없는 매장을 '법 위반이니 물어보면 알려줄 것'으로 잘못 기대할 수 있다.",
+          "fix": "식품표시광고법 시행규칙(또는 어린이 식생활안전관리 특별법 시행령)의 해당 조문 원문으로 점포 수 기준을 재확인하고, 조문 번호와 열람일을 함께 적는다. 확인 전에는 '소규모 매장에는 의무가 없다'는 결론만 남기고 숫자를 뺀다."
+        },
+        {
+          "criterion": "no_fabrication",
+          "severity": "minor",
+          "quote": "[Newsis](https://www.newsis.com/view/NISX20261021_0003835124) (22 October)",
+          "why": "본문 표기 날짜(22 October)와 기사 URL에 박힌 날짜(20261021)가 어긋나 인용 날짜의 검증 가능성이 떨어진다.",
+          "fix": "해당 기사 페이지의 표기 발행일시를 열어 확인하고 본문 날짜를 그에 맞춘다(수정일이 다르면 '보도 10/21, 수정 10/22'처럼 둘 다 남긴다)."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "[Coeliac New Zealand's ingredient list](https://coeliac.org.nz/wp-content/uploads/2019/06/List-of-Gluten-Free-grains-flours-and-baking-ingredients.pdf) (June 2019)",
+          "why": "출처와 날짜는 붙어 있으나 2019년 자료라 경과 시간이 명시되지 않았다. 찹쌀 자체는 변하지 않는 사실이라 안전 판단을 바꾸지는 않는다.",
+          "fix": "'2019년 목록이며 곡물 분류는 이후 변경 없음' 한 줄을 덧붙이거나, 더 최근의 셀리악 단체 목록을 병기한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 27841,
+        "cache_read_input_tokens": 151390,
+        "output_tokens": 8425,
+        "output_tokens_details": {
+          "thinking_tokens": 5972
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 27841,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4922,
+            "cache_read_input_tokens": 87800,
+            "cache_creation_input_tokens": 3631,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 3631
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: accuracy-safety 9/9.5"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "slug": "korean-fruit-mochi-gluten-free",
+  "source_ref": "working-tree",
+  "content_sha256": "762ae6f7a89927e08ad4a1fe76832e02ad64f8bd5e265c555f64d62910f578ef",
+  "judged_at": "2026-12-29T08:34:39.284Z",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "provenance": "claude-cli",
+  "claude_version": "2.1.358 (Claude Code)",
+  "runs": 1,
+  "axes": {
+    "seo_eeat": {
+      "rubric_id": "seo-eeat",
+      "rubric_version": 1,
+      "points": 18,
+      "max_points": 20,
+      "score": 9,
+      "pass_at": 9.5,
+      "passed": false,
+      "criteria": [
+        {
+          "id": "search_intent",
+          "points": 3,
+          "max": 3,
+          "note": "The first sentence answers the keyword question directly and the table of which kinds to skip or ask about follows well inside 200 words.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "title_meta",
+          "points": 2,
+          "max": 2,
+          "note": "Title is 33 chars (53 with the appended suffix), description ~150 chars, keyword present, and no phrase is repeated between the two.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "structure",
+          "points": 2,
+          "max": 2,
+          "note": "Headings carry the finding rather than label a topic (\"Dunkin: looks like mochi, declares wheat\", \"Yoajung: the allergen table leaves them out\"), so a skim yields the whole argument.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "internal_links",
+          "points": 2,
+          "max": 2,
+          "note": "Six-plus internal links, each placed where a reader would actually want the next step (phrases, tteok guide, Monil2 House, Seoul cafe guide, pillar).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "faq_alignment",
+          "points": 1,
+          "max": 2,
+          "note": "Three of four FAQ answers are fully carried by the body, but the Dunkin answer adds soy, milk, egg and pork, which the body never states.",
+          "evidence_quote": "along with soy, milk, egg and pork (read 29 December 2026)"
+        },
+        {
+          "id": "experience",
+          "points": 2,
+          "max": 3,
+          "note": "Concrete but thin: one dated, quantified visit record plus a household-condition disclosure, and no observed interaction at any fruit mochi shop.",
+          "evidence_quote": "This isn't a tasting report, and we haven't confirmed any of these kitchens."
+        },
+        {
+          "id": "expertise",
+          "points": 2,
+          "max": 2,
+          "note": "Korean product names with romanisation and checkable figures throughout (54 products, seven flavors, 99% fig and 1% 소맥분, eight shops, 50-outlet threshold).",
+          "evidence_quote": ""
+        },
+        {
+          "id": "authoritativeness",
+          "points": 2,
+          "max": 2,
+          "note": "Primary sources (Dunkin allergen table, Hanjungsun menu, law.go.kr 별표 2, easylaw guide, Coeliac New Zealand PDF) are linked, with in-force and access dates given.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "trust",
+          "points": 2,
+          "max": 2,
+          "note": "A dedicated section states what the method cannot establish, celiac limits are repeated at each claim, and there are no commercial or affiliate links.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "faq_alignment",
+          "severity": "minor",
+          "quote": "Dunkin Korea's own allergen table lists seven flavors, and all seven declare wheat, along with soy, milk, egg and pork (read 29 December 2026).",
+          "why": "The body establishes the seven flavors and the wheat declaration, but never states that the same items declare soy, milk, egg and pork. Structured-data markup must match visible on-page content, so a rich result would carry a claim the page does not support.",
+          "fix": "Either add the other declared allergens to the Dunkin section of the body (\"all seven also declare soy, milk, egg and pork\"), or trim the FAQ answer back to the wheat declaration the body actually documents."
+        },
+        {
+          "criterion": "experience",
+          "severity": "minor",
+          "quote": "This isn't a tasting report, and we haven't confirmed any of these kitchens.",
+          "why": "The first-hand layer is a single dated data point (Monil2 House, six visits) that is explicitly not a fruit mochi shop; nothing in the article records a counter conversation at a chapssaltteok shop, a refusal, or anything that went wrong on site.",
+          "fix": "Add one observed episode from a fruit mochi counter — branch, month, exactly what was asked and what the staff said (including \"they didn't know\") — so the \"how to ask\" section rests on a visit, not only on menu reading."
+        },
+        {
+          "criterion": "authoritativeness",
+          "severity": "minor",
+          "quote": "Dunkin took its Mochi Cream Munchkin (모찌 크림 먼치킨) [nationwide in December 2026](https://www.ftoday.co.kr/news/articleView.html?idxno=371701).",
+          "why": "Most sources carry a date, but a few product-page and news links are dated only by the blanket \"we opened every page ... on 29 December 2026\" rather than by their own publication date, which weakens verifiability for a reader checking a specific figure.",
+          "fix": "Add the publication date inline for each news link (e.g. \"ftoday, 8 December 2026\") in addition to the access date, matching the treatment already given to Coeliac New Zealand (June 2019)."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23820,
+        "cache_read_input_tokens": 63631,
+        "output_tokens": 4548,
+        "output_tokens_details": {
+          "thinking_tokens": 2922
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23820,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 4548,
+            "cache_read_input_tokens": 63631,
+            "cache_creation_input_tokens": 23820,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 23820
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    },
+    "accuracy_safety": {
+      "rubric_id": "accuracy-safety",
+      "rubric_version": 1,
+      "points": 19,
+      "max_points": 20,
+      "score": 9.5,
+      "pass_at": 9.5,
+      "passed": true,
+      "criteria": [
+        {
+          "id": "claim_verifiability",
+          "points": 3,
+          "max": 4,
+          "note": "거의 모든 사실 주장에 링크·열람일·자체 관찰 표기가 붙어 있으나, 체인 규모 판단의 근거가 되는 '8개 매장'은 링크 없이 제시된다.",
+          "evidence_quote": "Hanjungsun's site lists eight shops."
+        },
+        {
+          "id": "no_fabrication",
+          "points": 3,
+          "max": 3,
+          "note": "제품명·수치·날짜(기사 URL의 20261012·NISX20261021, Coeliac NZ 2019/06, 열람일 29 December 2026)가 서로 일관되고 검증 가능한 형태다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "method_transparency",
+          "points": 3,
+          "max": 3,
+          "note": "무엇을 읽었는지와 그것이 증명하지 못하는 것('we haven't confirmed any of these kitchens', 'That's a gap, not an all-clear', 'not a survey')을 명시했고, 표기 부재를 안전으로 바꿔 쓰지 않았다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "celiac_safety_framing",
+          "points": 4,
+          "max": 4,
+          "note": "절대 안전 선언이 없고('We haven't cleared any fruit mochi shop for celiac disease'), 공유 작업대·공용 설비·제분 교차오염을 다루며, 비셀리악 민감증과 셀리악을 명확히 구분해 더 엄격한 기준이 필요하다고 적시했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "source_recency",
+          "points": 2,
+          "max": 2,
+          "note": "모든 1차 출처에 열람일이 붙고, 2019년 자료는 날짜를 명시했으며 제조사 레시피 변경 가능성('so can recipes. The label or the answer in front of you beats ours')을 별도로 경고했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "korean_accuracy",
+          "points": 2,
+          "max": 2,
+          "note": "한국어 품목명·용어(소맥분·엿기름·두바이st)가 정확하고, 핵심 사실인 '시행규칙 별표 2는 밀만 지정하고 보리·호밀은 아님'을 링크와 함께 바르게 서술했다.",
+          "evidence_quote": ""
+        },
+        {
+          "id": "reader_verification",
+          "points": 2,
+          "max": 2,
+          "note": "알레르기 표·법령 원문 링크, 열람일, 포장 원재료명/알레르기 표시 두 줄을 모두 읽으라는 지시, 매장에서 쓸 한국어 문장까지 독자가 직접 확인할 경로를 제공한다.",
+          "evidence_quote": ""
+        }
+      ],
+      "findings": [
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "Hanjungsun's site lists eight shops.",
+          "why": "매장 수는 '50개 이상 가맹점' 표시 의무 적용 여부를 가르는 근거로 쓰이는데, 이 문장에만 링크나 열람일이 없다. 독자가 이 추론을 스스로 확인하려면 다른 절의 링크로 되돌아가야 한다.",
+          "fix": "해당 문장에 매장 목록 페이지 링크와 열람일을 붙이거나, '우리가 2026-12-29에 센 바로는 8곳'처럼 자체 관찰임을 표기한다."
+        },
+        {
+          "criterion": "claim_verifiability",
+          "severity": "minor",
+          "quote": "a shredded pastry normally made from wheat flour",
+          "why": "'normally'라는 일반화의 유일한 근거가 미국 브랜드 라벨 한 건(Athens Foods)이라, 한국에서 쓰이는 카다이프 전반에 대한 근거로는 약하다. 결론이 회피 쪽이라 안전 위험은 없으나 주장 강도와 근거가 맞지 않는다.",
+          "fix": "한국 유통 카다이프 제품의 원재료명 한 건을 추가하거나, '우리가 확인한 라벨은 미국 브랜드 한 건'이라고 근거 범위를 명시한다."
+        }
+      ],
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23820,
+        "cache_read_input_tokens": 63590,
+        "output_tokens": 7773,
+        "output_tokens_details": {
+          "thinking_tokens": 6306
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23820,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 7773,
+            "cache_read_input_tokens": 63590,
+            "cache_creation_input_tokens": 23820,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 23820
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      }
+    }
+  },
+  "spread": null,
+  "gate": {
+    "passed": false,
+    "reason": "below threshold: seo-eeat 9/9.5"
+  }
+}
