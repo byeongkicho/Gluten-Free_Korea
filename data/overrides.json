@@ -214,16 +214,22 @@
     "visits": "Two visits: October 2025 at the old Sangsu shop, and December 2026 at the current address.",
     "visits_ko": "두 번 방문: 2025년 10월(상수 옛 매장), 2026년 12월(지금 매장).",
     "details": [
+      "On the December 2026 visit we had a breakfast sandwich, which came with a hash brown. At the old shop in October 2025 it was a waffle and a sandwich.",
+      "Thick cookies sit in the glass case at the counter, labelled in Korean and English. Sprinkle and cinnamon were among them in December 2026.",
       "In a November 2025 Instagram video, the owner explained why the cafe uses some ingredients labelled \"may contain wheat\": in their experience, factories in Korea often print that warning even when there is no real cross-contact.",
       "In the same video, the owner said they check new ingredients with the manufacturer, and ask for paperwork or a lab test when the answer is not clear. We have not seen those results.",
       "If you avoid \"may contain\" products, ask which items use them.",
-      "Oat milk is one of the milk options on the drinks menu (December 2026)."
+      "The milk alternatives on the drinks menu in December 2026 were oat, soy and almond. If you avoid oats, name the milk you want, and ask whether the oat milk is certified gluten-free.",
+      "Coffee was 4,000 to 6,000 won on that menu. For matcha drinks you choose how strong and how sweet you want them."
     ],
     "details_ko": [
+      "2026년 12월에는 해시브라운이 함께 나오는 아침 샌드위치를 먹었습니다. 2025년 10월 옛 매장에서는 와플과 샌드위치를 먹었습니다.",
+      "계산대 진열장에 두툼한 쿠키가 있고 이름이 한국어와 영어로 적혀 있습니다. 2026년 12월에는 스프링클과 시나몬 맛이 있었습니다.",
       "사장님은 2025년 11월 인스타그램 영상에서 「밀이 들어 있을 수 있음」 표시가 붙은 재료를 쓰는 이유를 설명했습니다. 한국 공장은 실제로 섞일 일이 없어도 그 문구를 넣는 경우가 많다는 것입니다.",
       "같은 영상에서 새 재료는 제조사에 먼저 확인하고, 분명하지 않으면 서류를 받거나 검사를 맡긴다고 했습니다. 그 결과를 우리가 직접 보지는 못했습니다.",
       "그런 표시가 있는 제품을 피하신다면 어떤 메뉴에 쓰는지 물어보세요.",
-      "음료 메뉴의 우유 선택지에 귀리 우유가 있습니다(2026년 12월)."
+      "2026년 12월 음료 메뉴의 대체 우유는 귀리·두유·아몬드였습니다. 귀리를 피하신다면 원하는 우유를 말해 주시고, 귀리 우유가 글루텐프리 인증 제품인지 물어보세요.",
+      "그 메뉴에서 커피는 4,000~6,000원이었습니다. 말차 음료는 진하기와 단맛을 고를 수 있습니다."
     ],
     "sources": [
       "Naver Place 1142091847",
@@ -239,7 +245,9 @@
       "places/sunny-bread/hot-chocolate-2026-12",
       "places/sunny-bread/waffle-2025-10",
       "places/sunny-bread/sandwich-2025-10"
-    ]
+    ],
+    "verified": "visited",
+    "indexable": true
   },
   "1218176536": {
     "nameEn": "Minimize Itaewon",
@@ -305,7 +313,9 @@
     "sources": [
       "naver-place-instagram",
       "Shop Instagram @cafe_rebirth (captions read 2026-12-05): 'all products gluten-free' https://www.instagram.com/p/DPUEIC_Ek2d/ (2025-10-02) · oat flour in the blend https://www.instagram.com/p/CbjPiIivkLj/ (2022-03-26), https://www.instagram.com/p/Csu84sVL7Bx/ (2023-05-27) · oatmeal pudding https://www.instagram.com/p/DSb0FpVEg12/ (2025-12-19)",
-      "On-site photos 2026-02-14 (EXIF capture time, GPS about 21 m from the shop) + site operator's answer 2026-12-07: visited, told it is gluten-free"
+      "On-site photos 2026-02-14 (EXIF capture time, GPS about 21 m from the shop) + site operator's answer 2026-12-07: visited, told it is gluten-free",
+      "On-site photos 2026-05-09: shop notice on flours, item cards marked (GF)",
+      "Shop Instagram: eight gluten-free cakes, four with oat balls or oatmeal — https://www.instagram.com/p/DK_9YsAyrR3/ (2025-06)"
     ],
     "tags": [
       "Cafe"
@@ -318,7 +328,27 @@
       "places/cafe-rebirths/01",
       "places/cafe-rebirths/02",
       "places/cafe-rebirths/shop-notice-2026-05"
-    ]
+    ],
+    "verified": "visited",
+    "visits": "Two visits: February and May 2026.",
+    "visits_ko": "두 번 방문했습니다: 2026년 2월과 5월.",
+    "details": [
+      "A notice we photographed in the shop on 9 May 2026 says it uses no wheat flour of any kind, whole wheat included, and bakes with gluten-free rice, oat, almond and brown rice flours. That is the shop's word, not a certificate.",
+      "Items carry their own \"(GF)\" cards. In May 2026 we saw one on a black sesame and peanut cake (8,500 won) and one on a walnut and chocolate chip rice cookie (4,500 won).",
+      "Oats are a regular ingredient here. In a June 2025 post introducing eight gluten-free cakes, four were made with oat balls or oatmeal.",
+      "If you have celiac disease, ask which items have no oats, and whether they share trays, ovens and utensils with the ones that do.",
+      "The same notice says the jam is made in the shop, the cream is dairy, and some items are vegan.",
+      "It is about an hour south of Seoul, near Camp Humphreys, and has a large parking lot."
+    ],
+    "details_ko": [
+      "2026년 5월 9일 매장에서 찍은 안내문에는 통밀을 포함한 모든 밀가루를 쓰지 않고, 글루텐이 없는 쌀가루·귀리가루·아몬드가루·현미가루로 만든다고 적혀 있습니다. 가게의 말이며 인증은 아닙니다.",
+      "제품마다 「(GF)」 가 적힌 이름표가 있습니다. 2026년 5월에는 흑임자 우도 땅콩 케이크(8,500원)와 월넛 & 초코칩 쌀쿠키(4,500원)에서 보았습니다.",
+      "이곳에서 귀리는 자주 쓰는 재료입니다. 글루텐프리 케이크 여덟 가지를 소개한 2025년 6월 게시물에서 네 가지에 오트볼이나 오트밀이 들어갔습니다.",
+      "셀리악병이 있다면 귀리가 들어가지 않는 제품이 무엇인지, 귀리 제품과 틀·오븐·도구를 같이 쓰는지 물어보세요.",
+      "같은 안내문에 따르면 잼은 매장에서 직접 만들고 크림은 동물성이며, 비건 제품도 있습니다.",
+      "서울에서 남쪽으로 한 시간 정도 거리이고 캠프 험프리스와 가깝습니다. 주차장이 넓습니다."
+    ],
+    "indexable": true
   },
   "1372911437": {
     "name": "프랑스와",
@@ -341,8 +371,8 @@
     "coverImage": "02.webp",
     "location": "Seoul, Seodaemun-gu (Yeonhui-dong)",
     "addressEn": "2F, 53 Yeonhui-ro 11ga-gil, Seodaemun-gu, Seoul",
-    "note": "Sinchon-area restaurant with gluten-free brunch options (including pancakes). Staff are attentive to allergies, but confirm specific menu items and kitchen cross-contact handling before ordering. Located on the 2nd floor with no elevator.",
-    "note_ko": "신촌 인근 레스토랑으로 팬케이크 포함 글루텐프리 브런치 옵션 제공. 알레르기에 대해 직원이 친절하게 응대하지만, 방문 시 구체적인 메뉴 항목과 교차오염 여부를 꼭 확인하세요. 2층이며 엘리베이터 없음.",
+    "note": "Brunch restaurant in Yeonhui-dong, near Sinchon, with some gluten-free items marked on its menu. Staff are attentive to allergies, but confirm specific menu items and kitchen cross-contact handling before ordering. Located on the 2nd floor with no elevator.",
+    "note_ko": "신촌 근처 연희동의 브런치 식당으로, 메뉴판에 글루텐프리 표시가 붙은 메뉴가 있습니다. 알레르기에 대해 직원이 친절하게 응대하지만, 방문 시 구체적인 메뉴 항목과 교차오염 여부를 꼭 확인하세요. 2층이며 엘리베이터 없음.",
     "tags": [
       "Restaurant"
     ],
@@ -350,11 +380,28 @@
     "visits": "Two visits: January and March 2026.",
     "visits_ko": "두 번 방문했습니다: 2026년 1월과 3월.",
     "details": [
-      "One of the easier gluten-free brunches in the city — but confirm the specific items and cross-contact handling before you order."
+      "Two dishes carry a [GF] mark on the menu we have, from March 2026: the oatmeal pancake (16,000 won) and the fries (9,500 won). The chocolate oatmeal pancake has no mark.",
+      "The menu lists a gluten-free bread, and says the sourdough can be changed to it.",
+      "You can build your own brunch: 14,000 won for four items, 17,500 for five, 21,000 for six. Eggs, avocado, smoked salmon and roasted mushrooms are on the list. So are sourdough, a croissant and a tomato barley soup (토마토 보리스프), which contain gluten.",
+      "The oatmeal pancake, the yogurt and the honey grapefruit all come with muesli. Ask what is in it, and whether the oats are certified gluten-free.",
+      "If you have celiac disease, also ask whether the gluten-free bread shares a toaster with the sourdough, and whether the fries have their own fryer.",
+      "Its Instagram bio lists 9:00-17:30, last orders at 16:00 and no reservations. Weekends can mean a wait.",
+      "One of the easier gluten-free brunches we have had in Seoul."
     ],
     "details_ko": [
-      "서울에서 글루텐프리 브런치를 먹기 쉬운 편에 속하는 곳입니다. 다만 주문 전에 구체적인 메뉴와 교차 접촉 처리 방식은 확인하세요."
-    ]
+      "저희가 가진 2026년 3월 메뉴판에서 [GF] 표시가 붙은 것은 두 가지입니다. 오트밀 팬케이크(16,000원)와 감자튀김(9,500원)입니다. 초코 오트밀 팬케이크에는 표시가 없습니다.",
+      "메뉴에 글루텐프리 빵이 있고, 사워도우를 이 빵으로 바꿀 수 있다고 적혀 있습니다.",
+      "원하는 것을 골라 브런치를 만들 수 있습니다. 4가지 14,000원, 5가지 17,500원, 6가지 21,000원입니다. 달걀, 아보카도, 훈제연어, 구운 버섯 등을 고를 수 있습니다. 같은 목록의 사워도우, 크루아상, 토마토 보리스프에는 글루텐이 들어 있습니다.",
+      "오트밀 팬케이크, 요거트, 허니 자몽에는 모두 뮤즐리가 함께 나옵니다. 뮤즐리에 무엇이 들어가는지, 귀리가 글루텐프리 인증 제품인지 물어보세요.",
+      "셀리악병이 있다면 글루텐프리 빵을 사워도우와 같은 토스터에 굽는지, 감자튀김 전용 튀김기가 있는지도 물어보세요.",
+      "인스타그램 소개에 적힌 시간은 9:00~17:30, 주문 마감은 16:00이고 예약은 받지 않습니다. 주말에는 기다릴 수 있습니다.",
+      "저희가 서울에서 먹어 본 글루텐프리 브런치 중에 먹기 쉬운 편이었습니다."
+    ],
+    "sources": [
+      "Shop menu, copy from March 2026: [GF] marks, gluten-free bread, prices"
+    ],
+    "indexable": true,
+    "address": "서울 서대문구 연희로11가길 53 2층"
   },
   "1434476104": {
     "nameEn": "Ssal Tongdak (Rice Fried Chicken) Dangsan",
@@ -501,12 +548,34 @@
     "nameEn": "Cafe Pepper",
     "location": "Seoul, Songpa-gu (Songridangil)",
     "addressEn": "12 Baekjegobun-ro 45-gil, Songpa-gu, Seoul",
-    "note": "Gluten-free cafe in Songridan-gil (near Lotte World) with gluten-free cakes (often rice-flour based). Expect waiting on weekends/holidays. Located on the 2nd floor with no elevator. Confirm current labels, cross-contact handling, and item availability with staff on visit.",
-    "note_ko": "송리단길(롯데월드 인근)의 글루텐프리 카페로 쌀가루 기반 케이크를 판매합니다. 주말·공휴일 대기 가능성이 있고 2층이며 엘리베이터는 없습니다. 방문 시 현재 메뉴, 교차오염 여부, 재고를 직원에게 확인하세요.",
+    "note": "Dessert cafe in Songridan-gil (near Lotte World). Its Instagram calls it a gluten-free bakery, but what staff told us in the shop was narrower: see what we found below before you order. Expect waiting on weekends/holidays. Located on the 2nd floor with no elevator.",
+    "note_ko": "송리단길(롯데월드 인근)의 디저트 카페입니다. 인스타그램에서는 글루텐프리 베이커리라고 소개하지만, 매장에서 들은 답은 그보다 좁았습니다. 주문 전에 아래 「우리가 확인한 것」 을 읽어 보세요. 주말·공휴일에는 기다릴 수 있고, 2층이며 엘리베이터는 없습니다.",
     "tags": [
       "Cafe",
       "Dessert"
-    ]
+    ],
+    "verified": "visited",
+    "visits": "Two visits: July and November 2025.",
+    "visits_ko": "두 번 방문했습니다: 2025년 7월과 11월.",
+    "details": [
+      "Staff told us the matcha pound cake, our pick, was wheat-free but made in a shared kitchen. We did not note on which visit. It sat fine with my wife, which is one person's experience and not a test.",
+      "A few other items were labelled \"low-gluten\" (저글루텐), and we skip those. Korean food labelling rules set no definition or limit for that word, so expect gluten in them.",
+      "Its Instagram marks products gluten-free one at a time, such as a butter tteok in March 2026 and a chestnut Mont Blanc tart made with rice flour in November 2026. Ask about the item you want, not the shop as a whole.",
+      "If you have celiac disease, ask what the kitchen is shared with and whether the rice flour has gluten added.",
+      "You can book on the CatchTable app or walk in. Its Instagram bio lists 12:00-21:00, and it had 7,991 visitor reviews on Naver on 4 December 2026, so expect company."
+    ],
+    "details_ko": [
+      "저희가 고른 말차 파운드케이크는 밀이 들어가지 않지만 공유 주방에서 만든다고 직원에게 들었습니다. 어느 방문 때 들었는지는 적어 두지 않았습니다. 아내는 먹고 괜찮았지만 한 사람의 경험일 뿐 검사 결과는 아닙니다.",
+      "「저글루텐」 이라고 표시된 제품도 몇 가지 있었고, 저희는 먹지 않습니다. 한국 식품 표시 규정에는 이 말의 정의나 기준치가 없으니 글루텐이 들어 있다고 보세요.",
+      "인스타그램에서는 제품마다 글루텐프리라고 표시합니다. 2026년 3월 버터떡, 11월 쌀가루 밤 몽블랑 타르트가 그 예입니다. 가게 전체가 아니라 드시려는 제품을 물어보세요.",
+      "셀리악병이 있다면 주방을 무엇과 같이 쓰는지, 글루텐을 넣은 쌀가루는 아닌지 물어보세요.",
+      "캐치테이블 앱으로 예약하거나 바로 가도 됩니다. 인스타그램 소개에 적힌 시간은 12:00~21:00입니다. 2026년 12월 4일 기준 네이버 방문자 리뷰가 7,991개일 만큼 찾는 사람이 많습니다."
+    ],
+    "sources": [
+      "Operator visits: on-site photos 2025-07-19 and 2025-11-09",
+      "Shop Instagram: butter tteok — https://www.instagram.com/p/DV2WEOFE6mn/ (2026-03) · chestnut Mont Blanc tart — https://www.instagram.com/p/DfjB_BImNWP/ (2026-11-10)"
+    ],
+    "indexable": true
   },
   "1930937320": {
     "nameEn": "Sisemdal Atelier",
@@ -544,7 +613,10 @@
       "User curated Naver save list (2026-03-23)",
       "Naver Place 2065218107",
       "Owner confirmation (2026-09-08) + Instagram @angbear.bake bio",
-      "Shop Instagram: sells only gluten-free desserts — https://www.instagram.com/p/DV7tZdYEi6-/ (2026-03-16)"
+      "Shop Instagram: sells only gluten-free desserts — https://www.instagram.com/p/DV7tZdYEi6-/ (2026-03-16)",
+      "On-site photos: signs 2025-07-24 and 2026-07-10, desserts 2026-06-03, 2026-07-10, 2026-11-10",
+      "Shop Instagram: rice-flour sponge — https://www.instagram.com/p/DSAazt0kkZC/ (2025-12-08)",
+      "Shop Instagram: morning egg scones sold out, back at 2 pm — https://www.instagram.com/p/DMrW8kqSXbo/ (2025-07-29)"
     ],
     "instagram": "https://instagram.com/angbear.bake",
     "images": [
@@ -554,6 +626,26 @@
       "places/ang-bear-bake/mango-roll-cake-2026-11",
       "places/ang-bear-bake/all-gluten-free-sign-2025-07",
       "places/ang-bear-bake/01"
-    ]
+    ],
+    "verified": "visited",
+    "visits": "Three visits: June, July and November 2026.",
+    "visits_ko": "세 번 방문했습니다: 2026년 6월, 7월, 11월.",
+    "details": [
+      "The sign by the stairs read \"ALL GLUTEN-FREE\" in a photo we took in July 2025, before those three visits. In July 2026 it advertised gluten-free egg scones \"made with rice flour, not wheat\". Those are the shop's words, not a certificate.",
+      "The egg scone looks more like a custard tart than a scone: a thick crust with a browned egg filling. The July 2026 sign listed six kinds: original, cream cheese, salted caramel, sweet corn, cinnamon honey and chocolate.",
+      "We had the mango roll cake in June 2026 and again in November 2026.",
+      "For its whole cakes, the shop's December 2025 post describes a sponge made with Korean rice flour.",
+      "Egg scones can sell out. On 29 July 2025 the shop posted that the morning batch was gone and more would be out at 2 pm, so check its Instagram before you go for one.",
+      "If you have celiac disease, ask about oats, shared equipment, and whether the rice flour has gluten added. \"Not wheat\" on a sign speaks only for wheat."
+    ],
+    "details_ko": [
+      "세 번의 방문에 앞서 2025년 7월에 찍은 계단 옆 입간판에는 「ALL GLUTEN-FREE」 라고 적혀 있었습니다. 2026년 7월에는 「밀이 아닌 쌀가루로 만든」 글루텐프리 에그 스콘을 알리고 있었습니다. 가게의 말이며 인증은 아닙니다.",
+      "에그 스콘은 스콘보다 에그타르트에 가까운 모양입니다. 두툼한 겉면 안에 겉을 그을린 달걀 필링이 들어 있습니다. 2026년 7월 입간판에는 오리지널, 크림치즈, 솔티드 캐러멜, 옥수수, 시나몬 허니, 초콜릿 여섯 가지가 적혀 있었습니다.",
+      "망고 롤케이크는 2026년 6월과 11월에 두 번 먹었습니다.",
+      "홀케이크는 국내산 쌀가루로 만든 시트를 쓴다고 가게의 2025년 12월 게시물에 적혀 있습니다.",
+      "에그 스콘은 품절될 수 있습니다. 2025년 7월 29일에는 오전 물량이 다 팔려 2시에 다시 나온다는 글이 올라왔습니다. 스콘이 목적이라면 가기 전에 인스타그램을 확인하세요.",
+      "셀리악병이 있다면 귀리를 쓰는지, 도구를 같이 쓰는지, 글루텐을 넣은 쌀가루는 아닌지 물어보세요. 「밀이 아니다」 라는 말은 밀에 대해서만 알려 줍니다."
+    ],
+    "indexable": true
   }
 }
